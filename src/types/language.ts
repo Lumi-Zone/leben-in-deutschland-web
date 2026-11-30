@@ -1,17 +1,6 @@
-export const SUPPORTED_LANGUAGES = [
-    'de',
-    'en',
-    'tr',
-    'ar',
-    'ua',
-    'ru',
-    'pl',
-    'fa',
-    'ps',
-    'ro',
-    'it',
-    'es',
-] as const;
+import { SUPPORTED_LANGUAGES } from './language-values.js';
+
+export { SUPPORTED_LANGUAGES };
 
 export type SupportedLang = (typeof SUPPORTED_LANGUAGES)[number];
 

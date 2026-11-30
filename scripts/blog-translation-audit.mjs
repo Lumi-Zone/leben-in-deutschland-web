@@ -1,7 +1,7 @@
 import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { SUPPORTED_LANGUAGES } from '../src/types/language.ts';
+import { SUPPORTED_LANGUAGES } from '../src/types/language-values.js';
 
 const DEFAULT_BLOG_DIRECTORY = path.resolve('src/content/blog');
 
