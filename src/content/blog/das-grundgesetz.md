@@ -3,8 +3,16 @@ title: "Grundgesetz einfach erklärt: Wichtig für den Einbürgerungstest"
 description: "Was ist das Grundgesetz? Die wichtigsten Grundrechte und Begriffe einfach erklärt für den Einbürgerungstest."
 pubDate: 2026-03-12
 updatedDate: 2026-05-27
+reviewedAt: 2026-11-16
 author: "Lern-Coach Team"
 image: "https://images.unsplash.com/photo-1708685889312-5d651c262b36?auto=format&fit=crop&w=1600&q=80"
+sources:
+  - name: "Bundesministerium der Justiz: Grundgesetz für die Bundesrepublik Deutschland"
+    url: "https://www.gesetze-im-internet.de/gg/BJNR000010949.html"
+  - name: "Bundesministerium der Justiz: Artikel 1 Grundgesetz"
+    url: "https://www.gesetze-im-internet.de/gg/art_1.html"
+  - name: "Bundesministerium der Justiz: Artikel 20 Grundgesetz"
+    url: "https://www.gesetze-im-internet.de/gg/art_20.html"
 tags: ["Grundgesetz", "Recht", "Demokratie"]
 ---
 

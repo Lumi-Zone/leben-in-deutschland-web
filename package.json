@@ -6,7 +6,7 @@
     "prebuild": "npm run instagram:cards",
     "dev": "astro dev",
     "build": "astro build",
-    "postbuild": "npm run sitemap:dates && npm run sitemap:test && npm run share:test && npm run exam:test && npm run growth:test && npm run pdf:test && npm run seo:audit && npm run links:audit && npm run indexnow:manifest",
+    "postbuild": "npm run sitemap:dates && npm run sitemap:test && npm run share:test && npm run exam:test && npm run growth:test && npm run pdf:test && npm run seo:audit && npm run links:audit && npm run blog:translations:test && npm run indexnow:manifest",
     "seo:audit": "node scripts/seo-audit.mjs",
     "sitemap:dates": "node scripts/sitemap-lastmod.mjs",
     "sitemap:test": "node --test scripts/sitemap-lastmod.test.mjs",
@@ -36,9 +36,12 @@
     "pdf:catalog": "node scripts/pdf/generate-catalog.mjs",
     "pdf:test": "node --test scripts/pdf/catalog.test.mjs",
     "links:audit": "node scripts/link-audit.mjs",
+    "blog:translations": "node scripts/blog-translation-audit.mjs",
+    "blog:translations:test": "node --test scripts/blog-translation-audit.test.mjs",
     "indexnow:manifest": "node scripts/indexnow.mjs manifest",
     "indexnow:test": "node --test scripts/indexnow.test.mjs",
-    "instagram:test": "node --test scripts/social/instagram-series.test.mjs scripts/social/instagram-growth.test.mjs",
+    "instagram:reels:pack": "node scripts/social/generate-instagram-reels.mjs",
+    "instagram:test": "node --test scripts/social/instagram-series.test.mjs scripts/social/instagram-growth.test.mjs scripts/social/instagram-reels.test.mjs",
     "video:render": "node scripts/video/render-video.mjs"
   },
   "dependencies": {

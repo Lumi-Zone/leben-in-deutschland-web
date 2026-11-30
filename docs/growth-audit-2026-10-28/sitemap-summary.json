@@ -1,0 +1,35 @@
+{
+  "count": 6302,
+  "languages": {
+    "ar": 514,
+    "de": 581,
+    "en": 553,
+    "es": 513,
+    "fa": 513,
+    "it": 513,
+    "pl": 513,
+    "ps": 513,
+    "ro": 513,
+    "ru": 513,
+    "tr": 550,
+    "ua": 513
+  },
+  "groups": {
+    "home": 12,
+    "app": 12,
+    "state": 192,
+    "blog": 501,
+    "einbuergerungstest-online": 12,
+    "exam": 12,
+    "frage": 5520,
+    "fragen": 12,
+    "leben-in-deutschland-online": 12,
+    "support": 4,
+    "datenschutz": 2,
+    "fuer-kurse-und-beratung": 3,
+    "impressum": 1,
+    "redaktionsrichtlinien": 3,
+    "subscription-terms": 2,
+    "terms-of-service": 2
+  }
+}

@@ -42,84 +42,101 @@ Pankow ve Treptow-Köpenick için merkezî dizin ile kurum sayfasında farklı g
 
 ## İlk üç kuruma özel taslaklar
 
-Taslaklar yerel metindir; e-posta hesabında oluşturulmadı veya gönderilmedi. İmza, sitenin Impressum'undaki yayıncı adına göre hazırlandı. Gönderimden hemen önce bağlantıların canlı sürümü kontrol edilir ve [mevcut tanıtım kuralları](./authority-outreach.md) uygulanır.
+Taslaklar yerel metindir; e-posta hesabında oluşturulmadı veya gönderilmedi. İmza, sitenin Impressum'undaki yayıncı bilgisine göre hazırlandı. Gönderim, Impressum'daki proje adresinden yapılır; iş yeri (kamu kurumu) adresi kullanılmaz, çünkü resmî bir bağlantı izlenimi verir. [Mevcut tanıtım kuralları](./authority-outreach.md) uygulanır.
+
+**8 Kasım 2026 yeniden kontrol:** Üç alıcı adresi kurumların kendi iletişim sayfalarında hâlâ yayımlanıyor. Taslaklardaki bütün bağlantılar canlı sitede 200 dönüyor, `index, follow` ve kendi canonical adreslerini taşıyor. "460 soruya DE/EN/TR açıklama", "12 dil", "33 soruluk deneme" ve "eyalet başına 10 soru" iddiaları `/de/fuer-kurse-und-beratung/` ve eyalet sayfalarıyla uyumlu. VHS Frankfurt'un aylık Einbürgerungstest tarihleri [kendi sayfasında](https://vhs.frankfurt.de/de/einbuergerung) yayımlanıyor. Taslaklar aynı gün revize edildi: açıklama dilleri netleştirildi, sitenin kurum materyalinde veya web sitesinde anılabileceği isteğe bağlı bir cümle eklendi, Caritas taslağına Berlin rehberi eklendi, imza Impressum'a göre tamamlandı.
 
 ### 01 — VHS Frankfurt
 
 **Alıcı:** vhs@frankfurt.de  
-**Konu:** Kostenlose Hessen-Fragen für Ihre Teilnehmenden am Einbürgerungstest
+**Konu:** Kostenlose Übungshilfe zum Einbürgerungstest mit den Hessen-Fragen
 
 Sehr geehrtes Team der VHS Frankfurt,
 
-auf Ihrer Website informieren Sie über Termine zum Einbürgerungstest. Für Teilnehmende, die bis zum Termin selbstständig üben möchten, betreue ich eine kostenlose Lernhilfe im Browser.
+Sie bieten jeden Monat Termine zum Einbürgerungstest an. Für Teilnehmende, die sich bis zum Prüfungstermin selbstständig vorbereiten möchten, betreue ich eine kostenlose Lernhilfe im Browser.
 
-Sie enthält die 300 allgemeinen Fragen, die 10 Hessen-Fragen und eine Probeprüfung mit 33 Fragen. Zu den Fragen gibt es Erklärungen auf Deutsch, Englisch und Türkisch; die Nutzung ist ohne Registrierung möglich.
+Sie enthält die 300 allgemeinen Fragen, die 10 Hessen-Fragen und eine Probeprüfung mit 33 Fragen. Zu allen Fragen gibt es Erklärungen auf Deutsch, Englisch und Türkisch. Eine Anmeldung ist nicht nötig.
 
-Die Hessen-Übung finden Sie hier:
+Die Hessen-Fragen:  
 https://lid-einbuergerung.de/de/hessen-fragen/?utm_source=vhs_frankfurt&utm_medium=partner&utm_campaign=kurs_pilot_2026_10
 
-Eine Übersicht für Kursleitungen:
+Eine Übersicht für Kursleitungen und Beratung:  
 https://lid-einbuergerung.de/de/fuer-kurse-und-beratung/?utm_source=vhs_frankfurt&utm_medium=partner&utm_campaign=kurs_pilot_2026_10
 
-Wenn das Material zu Ihren Kursen passt, freue ich mich über eine kurze Rückmeldung nach einer Erprobung. Das Angebot ist unabhängig; es besteht keine Verbindung zum BAMF oder zur VHS Frankfurt.
+Wenn das Material passt, können Sie es gern in Ihren Hinweisen zur Vorbereitung nennen, zum Beispiel im Kurs oder auf Ihrer Website. Über eine kurze Rückmeldung oder Hinweise auf Fehler freue ich mich.
+
+Das Angebot ist unabhängig. Es besteht keine Verbindung zum BAMF oder zur VHS Frankfurt.
 
 Mit freundlichen Grüßen  
 Mehmet Karakaya  
-lid-einbuergerung.de
+Leben in Deutschland – lid-einbuergerung.de  
+Hannover  
+Impressum: https://lid-einbuergerung.de/de/impressum/
 
 ### 02 — Hamburger Volkshochschule
 
 **Alıcı:** service@vhs-hamburg.de  
-**Konu:** Kostenlose Hamburg-Fragen als ergänzende Lernhilfe
+**Konu:** Kostenlose Hamburg-Fragen als Lernhilfe zum Einbürgerungstest
 
 Sehr geehrtes Team der Hamburger Volkshochschule,
 
-Ihre Kontaktseite verweist bei Deutschkursen und Einbürgerungstests auf den zuständigen Bereich. Könnten Sie diese Nachricht bitte an das Team für Orientierungskurse beziehungsweise Einbürgerungstests weiterleiten?
+könnten Sie diese Nachricht bitte an den Bereich weiterleiten, der für Orientierungskurse und den Einbürgerungstest zuständig ist? Vielen Dank.
 
-Ich betreue eine kostenlose Lernhilfe für den Test „Leben in Deutschland“ und den Einbürgerungstest. Teilnehmende können die 10 Hamburg-Fragen und die 300 allgemeinen Fragen im Browser üben und anschließend eine Probeprüfung mit 33 Fragen starten. Ein Konto ist nicht erforderlich.
+Ich betreue eine kostenlose Lernhilfe für den Test „Leben in Deutschland“ und den Einbürgerungstest. Teilnehmende können die 300 allgemeinen Fragen und die 10 Hamburg-Fragen im Browser üben und danach eine Probeprüfung mit 33 Fragen machen. Zu allen Fragen gibt es Erklärungen auf Deutsch, Englisch und Türkisch. Ein Konto ist nicht nötig.
 
-Hamburg-Fragen:
+Die Hamburg-Fragen:  
 https://lid-einbuergerung.de/de/hamburg-fragen/?utm_source=vhs_hamburg&utm_medium=partner&utm_campaign=kurs_pilot_2026_10
 
-Übersicht mit Quellen und Einordnung für Kursleitungen:
+Übersicht mit Quellen und Einordnung für Kursleitungen:  
 https://lid-einbuergerung.de/de/fuer-kurse-und-beratung/?utm_source=vhs_hamburg&utm_medium=partner&utm_campaign=kurs_pilot_2026_10
 
-Falls Sie das Material in einer Lerngruppe ausprobieren möchten, freue ich mich über Hinweise zur Verständlichkeit und zu fehlenden Funktionen. Es handelt sich um eine unabhängige Lernhilfe, nicht um eine offizielle Prüfungs- oder Anmeldeseite.
+Falls Sie das Material in einer Lerngruppe ausprobieren, freue ich mich über Hinweise zur Verständlichkeit oder zu Fehlern. Wenn es passt, können Sie die Seite gern in Ihren Hinweisen zur Testvorbereitung nennen.
+
+Es handelt sich um eine unabhängige Lernhilfe, nicht um eine offizielle Prüfungs- oder Anmeldeseite.
 
 Mit freundlichen Grüßen  
 Mehmet Karakaya  
-lid-einbuergerung.de
+Leben in Deutschland – lid-einbuergerung.de  
+Hannover  
+Impressum: https://lid-einbuergerung.de/de/impressum/
 
 ### 06 — Caritas Berlin, Mehringdamm
 
 **Alıcı:** mbe-am-Mehringdamm@caritas-berlin.de  
-**Konu:** Kostenlose mehrsprachige Lernhilfe für Ratsuchende am Mehringdamm
+**Konu:** Kostenlose mehrsprachige Lernhilfe zum Einbürgerungstest für Ratsuchende
 
 Sehr geehrtes Team des Migrationszentrums Friedrichshain-Kreuzberg,
 
-Ihre Beratungsstelle am Mehringdamm begleitet zugewanderte Menschen bei der Integration. Wenn Ratsuchende eine Möglichkeit suchen, sich selbstständig auf den Einbürgerungstest vorzubereiten, könnte diese kostenlose Lernhilfe eine Ergänzung sein.
+Ihre Beratungsstelle am Mehringdamm begleitet zugewanderte Menschen bei der Integration. Für Ratsuchende, die sich selbstständig auf den Einbürgerungstest vorbereiten möchten, könnte diese kostenlose Lernhilfe eine Ergänzung sein.
 
-Die Website bietet die allgemeinen Fragen und die Berlin-Fragen, eine Probeprüfung im Browser und unterstützende Übersetzungen in 12 Sprachen. Sie kann ohne Registrierung genutzt werden. Die anerkannte Prüfung selbst findet auf Deutsch bei einer zugelassenen Prüfstelle statt.
+Die Website enthält die 300 allgemeinen Fragen und die 10 Berlin-Fragen mit Erklärungen auf Deutsch, Englisch und Türkisch sowie eine Probeprüfung im Browser. Sie ist in insgesamt 12 Sprachen nutzbar; die Übersetzungen sind eine Verständnishilfe. Eine Registrierung ist nicht nötig. Die Prüfung selbst findet auf Deutsch bei einer zugelassenen Prüfstelle statt.
 
-Eine Übersicht für Beratungsstellen:
+Übersicht für Beratungsstellen:  
 https://lid-einbuergerung.de/de/fuer-kurse-und-beratung/?utm_source=caritas_berlin_mehringdamm&utm_medium=partner&utm_campaign=kurs_pilot_2026_10
 
-Direkt zu den Berlin-Fragen:
+Die Berlin-Fragen:  
 https://lid-einbuergerung.de/de/berlin-fragen/?utm_source=caritas_berlin_mehringdamm&utm_medium=partner&utm_campaign=kurs_pilot_2026_10
 
-Ich freue mich über Rückmeldungen, falls Sie die Lernhilfe mit Ratsuchenden erproben. Das Angebot ist unabhängig und keine Website des BAMF oder der Caritas.
+Anmeldung, Kosten und Zuständigkeit in Berlin:  
+https://lid-einbuergerung.de/de/blog/einbuergerungstest-berlin/?utm_source=caritas_berlin_mehringdamm&utm_medium=partner&utm_campaign=kurs_pilot_2026_10
+
+Wenn das Angebot passt, können Sie es gern an Ratsuchende weitergeben oder in Ihren Informationen nennen. Über Rückmeldungen aus der Beratung freue ich mich.
+
+Das Angebot ist unabhängig und keine Website des BAMF oder der Caritas.
 
 Mit freundlichen Grüßen  
 Mehmet Karakaya  
-lid-einbuergerung.de
+Leben in Deutschland – lid-einbuergerung.de  
+Hannover  
+Impressum: https://lid-einbuergerung.de/de/impressum/
 
 ## Gönderim ve sonuç takibi
 
 | ID | Durum | İlk gönderim | Yanıt | Kullanım denemesi | En fazla bir hatırlatma |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Taslak hazır; gönderilmedi | — | — | — | — |
-| 02 | Taslak hazır; gönderilmedi | — | — | — | — |
-| 06 | Taslak hazır; gönderilmedi | — | — | — | — |
+| 01 | 08.11 revize; onay bekliyor | — | — | — | — |
+| 02 | 08.11 revize; onay bekliyor | — | — | — | — |
+| 06 | 08.11 revize; onay bekliyor | — | — | — | — |
 | Diğer 17 aday | Araştırıldı; gönderilmedi | — | — | — | — |
 
 Umami'de `utm_campaign=kurs_pilot_2026_10`, `utm_medium=partner` ve kurum bazında `utm_source` ile ziyaretler ayrıştırılır. E-posta güvenlik tarayıcılarının açtığı bağlantılar gerçek öğrenen trafiği sayılmaz; `question-answered` veya `exam-started` gibi öğrenme olaylarına da bakılır. UTM parametreleri yalnızca dışarıdan paylaşılan bağlantılarda kullanılır.

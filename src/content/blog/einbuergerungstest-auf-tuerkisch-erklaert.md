@@ -4,6 +4,7 @@ description: "Einbürgerungstest Türkçe anlatım: 33 soru, 17 doğru cevap, 60
 pubDate: 2026-05-11
 updatedDate: 2026-05-11
 author: "Redaktion LiD"
+translationRequired: false
 image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80"
 tags: ["Einbürgerungstest", "Türkisch", "Türkçe", "Vorbereitung", "BAMF"]
 ---

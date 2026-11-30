@@ -14,6 +14,7 @@ const blogCollection = defineCollection({
         /** Language of the article body when it differs from the route language, e.g. a Persian explainer under /de/blog/. */
         contentLang: z.enum(['ar', 'fa', 'ps', 'ru', 'uk']).optional(),
         translationKey: z.string().optional(),
+        translationRequired: z.boolean().default(true),
         sources: z.array(z.object({
             name: z.string(),
             url: z.string().url(),

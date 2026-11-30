@@ -1,0 +1,876 @@
+{
+  "observed_on": "2026-10-28",
+  "timezone_for_custom_umami_ranges": "Europe/Berlin",
+  "method": "Authenticated Chrome UI, public live HTTP responses, repository inspection. Manually transcribed aggregates; not an API export. No personal session identifiers retained.",
+  "gsc": {
+    "property": "sc-domain:lid-einbuergerung.de",
+    "available_performance_dates": [
+      "2026-10-13",
+      "2026-10-26"
+    ],
+    "periods": {
+      "last_7_days": {
+        "start": "2026-10-20",
+        "end": "2026-10-26",
+        "clicks": 1,
+        "impressions": 13,
+        "ctr_percent": 7.7,
+        "average_position": 28.3
+      },
+      "last_28_days": {
+        "clicks": 2,
+        "impressions": 29,
+        "ctr_percent": 6.9,
+        "average_position": 45.3
+      },
+      "last_3_months": {
+        "clicks": 2,
+        "impressions": 29,
+        "ctr_percent": 6.9,
+        "average_position": 45.3
+      },
+      "last_16_months": {
+        "clicks": 2,
+        "impressions": 29,
+        "ctr_percent": 6.9,
+        "average_position": 45.3
+      }
+    },
+    "queries_columns": [
+      "query",
+      "clicks",
+      "impressions",
+      "ctr_percent",
+      "average_position"
+    ],
+    "queries": [
+      [
+        "berlin test",
+        0,
+        2,
+        0,
+        80.5
+      ],
+      [
+        "y cuáles son los requisitos",
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        "app leben in deutschland 2026",
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        "leben in deutschland app 2026",
+        0,
+        1,
+        0,
+        3
+      ],
+      [
+        "in deutschland können eltern bis zum 14. lebensjahr ihres kindes entscheiden ob es in der schule am",
+        0,
+        1,
+        0,
+        28
+      ],
+      [
+        "leben in deutschland test berlin termin",
+        0,
+        1,
+        0,
+        53
+      ],
+      [
+        "سوالات امتحان تابعیت",
+        0,
+        1,
+        0,
+        53
+      ],
+      [
+        "leben in deutschland test 33 fragen",
+        0,
+        1,
+        0,
+        58
+      ],
+      [
+        "leben in deutschland test berlin",
+        0,
+        1,
+        0,
+        58
+      ],
+      [
+        "einbürgerungstest bremen termine",
+        0,
+        1,
+        0,
+        61
+      ],
+      [
+        "leben in deutschland",
+        0,
+        1,
+        0,
+        62
+      ],
+      [
+        "einbürgerungstest schleswig-holstein termine",
+        0,
+        1,
+        0,
+        76
+      ],
+      [
+        "einbürgerung baden württemberg",
+        0,
+        1,
+        0,
+        77
+      ],
+      [
+        "leben in deutschland test nrw",
+        0,
+        1,
+        0,
+        78
+      ],
+      [
+        "baden württemberg einbürgerung",
+        0,
+        1,
+        0,
+        83
+      ]
+    ],
+    "pages_columns": [
+      "path",
+      "clicks",
+      "impressions",
+      "ctr_percent",
+      "average_position"
+    ],
+    "pages": [
+      [
+        "/en/berlin-fragen/",
+        1,
+        5,
+        20,
+        66.2
+      ],
+      [
+        "/",
+        1,
+        3,
+        33.3,
+        2
+      ],
+      [
+        "/es/",
+        0,
+        5,
+        0,
+        2.6
+      ],
+      [
+        "/fa/",
+        0,
+        5,
+        0,
+        16.2
+      ],
+      [
+        "/ua/",
+        0,
+        5,
+        0,
+        18.8
+      ],
+      [
+        "/ps/",
+        0,
+        4,
+        0,
+        1
+      ],
+      [
+        "/tr/",
+        0,
+        4,
+        0,
+        2
+      ],
+      [
+        "/pl/",
+        0,
+        4,
+        0,
+        4
+      ],
+      [
+        "/de/",
+        0,
+        4,
+        0,
+        5
+      ],
+      [
+        "/en/",
+        0,
+        4,
+        0,
+        6
+      ],
+      [
+        "/ru/",
+        0,
+        4,
+        0,
+        9
+      ],
+      [
+        "/it/",
+        0,
+        4,
+        0,
+        10
+      ],
+      [
+        "/de/baden-wuerttemberg-fragen/",
+        0,
+        3,
+        0,
+        78.7
+      ],
+      [
+        "/en/schleswig-holstein-fragen/",
+        0,
+        2,
+        0,
+        76.5
+      ],
+      [
+        "/it/exam/",
+        0,
+        2,
+        0,
+        80.5
+      ],
+      [
+        "/ar/",
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        "/de/frage/6/",
+        0,
+        1,
+        0,
+        3
+      ],
+      [
+        "/es/frage/2/",
+        0,
+        1,
+        0,
+        28
+      ],
+      [
+        "/es/exam/",
+        0,
+        1,
+        0,
+        58
+      ],
+      [
+        "/en/bremen-fragen/",
+        0,
+        1,
+        0,
+        61
+      ],
+      [
+        "/en/nordrhein-westfalen-fragen/",
+        0,
+        1,
+        0,
+        78
+      ],
+      [
+        "/ps/frage/310/",
+        0,
+        1,
+        0,
+        78
+      ]
+    ],
+    "countries_columns": [
+      "country",
+      "clicks",
+      "impressions",
+      "ctr_percent",
+      "average_position"
+    ],
+    "countries": [
+      [
+        "Germany",
+        2,
+        16,
+        12.5,
+        48.4
+      ],
+      [
+        "United States",
+        0,
+        4,
+        0,
+        14
+      ],
+      [
+        "Brazil",
+        0,
+        2,
+        0,
+        65.5
+      ],
+      [
+        "Italy",
+        0,
+        2,
+        0,
+        80.5
+      ],
+      [
+        "Colombia",
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        "Jordan",
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        "Nepal",
+        0,
+        1,
+        0,
+        59
+      ],
+      [
+        "Ukraine",
+        0,
+        1,
+        0,
+        62
+      ],
+      [
+        "Pakistan",
+        0,
+        1,
+        0,
+        69
+      ]
+    ],
+    "devices_columns": [
+      "device",
+      "clicks",
+      "impressions",
+      "ctr_percent",
+      "average_position"
+    ],
+    "devices": [
+      [
+        "Desktop",
+        1,
+        23,
+        4.3,
+        53.4
+      ],
+      [
+        "Tablet",
+        1,
+        1,
+        100,
+        1
+      ],
+      [
+        "Mobile",
+        0,
+        5,
+        0,
+        17
+      ]
+    ],
+    "search_appearance": "No data",
+    "image_search": {
+      "period": "last_28_days",
+      "clicks": 0,
+      "impressions": 0
+    },
+    "query_app_mapping": {
+      "app leben in deutschland 2026": {
+        "path": "/",
+        "clicks": 0,
+        "impressions": 1,
+        "average_query_position": 2
+      },
+      "in deutschland können eltern bis zum 14. lebensjahr ihres kindes entscheiden ob es in der schule am": {
+        "path": "/es/frage/2/",
+        "clicks": 0,
+        "impressions": 1,
+        "average_query_position": 28
+      }
+    },
+    "indexing_updated_on": "2026-10-23",
+    "indexed": 1042,
+    "not_indexed": 9472,
+    "exclusions": {
+      "noindex": 2144,
+      "redirect": 1673,
+      "404": 1,
+      "discovered_not_indexed": 3669,
+      "crawled_not_indexed": 1980,
+      "google_selected_different_canonical": 5
+    },
+    "sitemap": {
+      "submitted": "2026-10-14",
+      "last_read": "2026-10-26",
+      "status": "Success",
+      "discovered_pages": 6302
+    },
+    "cwv": {
+      "updated_on": "2026-10-26",
+      "mobile": "Insufficient usage data for last 90 days",
+      "desktop": "Insufficient usage data for last 90 days"
+    },
+    "notes": [
+      "Query rows contain 16 impressions and no clicks, versus property totals of 29 impressions and 2 clicks. Missing query data must not be inferred.",
+      "Page impressions are not additive to property impressions.",
+      "Average position is an aggregate, not a fixed rank."
+    ]
+  },
+  "umami": {
+    "website_id": "44695de0-fce5-49b9-b5f4-61767b8568df",
+    "periods": {
+      "last_7_days_UI": {
+        "visitors": 24,
+        "visits": 29,
+        "views": 418,
+        "bounce_percent_rounded": 38,
+        "duration_seconds": 423
+      },
+      "last_30_days_UI": {
+        "visitors": 695,
+        "visits": 1366,
+        "views": 11464,
+        "bounce_percent": 61.566617862371885,
+        "duration_seconds": 333.5453879941435
+      },
+      "last_90_days_UI": {
+        "visitors_display": "1.72k",
+        "visits_display": "3.06k",
+        "views_display": "15.9k",
+        "bounce_percent_rounded": 74,
+        "duration_seconds": 198
+      },
+      "all_time_UI": {
+        "displayed_start": "2026-05-27",
+        "displayed_end": "2026-10-21",
+        "visitors_display": "2.57k",
+        "visits_display": "4.18k",
+        "views_display": "17.3k",
+        "bounce_percent_rounded": 79,
+        "duration_seconds": 149
+      },
+      "2026-10-13_to_2026-10-19": {
+        "visitors": 262,
+        "visits": 364,
+        "views_display": "3.80k",
+        "bounce_percent_rounded": 48,
+        "duration_seconds": 442
+      },
+      "2026-10-20_to_2026-10-26": {
+        "visitors": 51,
+        "visits": 63,
+        "views": 540,
+        "bounce_percent_rounded": 44,
+        "duration_seconds": 308
+      },
+      "2026-10-22_to_2026-10-26": {
+        "visitors": 0,
+        "visits": 0,
+        "views": 0
+      }
+    },
+    "channels_30d_visitors": {
+      "Direct": 578,
+      "Organic search": 90,
+      "Organic social": 20,
+      "Referral": 12,
+      "LLM": 5
+    },
+    "referrers_30d_visitors": {
+      "bing.com": 66,
+      "duckduckgo.com": 16,
+      "de.search.yahoo.com": 9,
+      "facebook.com": 9,
+      "m.facebook.com": 5,
+      "google.com": 5,
+      "chatgpt.com": 4,
+      "l.instagram.com": 3,
+      "lm.facebook.com": 2
+    },
+    "countries_30d_visitors": {
+      "Germany": 521,
+      "China": 102,
+      "United States": 36
+    },
+    "devices_30d_visitors": {
+      "Laptop": 326,
+      "Mobile": 316,
+      "Desktop": 51,
+      "Tablet": 3
+    },
+    "pages_30d_columns": [
+      "path",
+      "visitors",
+      "visits",
+      "views"
+    ],
+    "pages_30d": [
+      [
+        "/de/",
+        147,
+        175,
+        242
+      ],
+      [
+        "/de/frage/1/",
+        95,
+        113,
+        150
+      ],
+      [
+        "/de/frage/2/",
+        60,
+        65,
+        74
+      ],
+      [
+        "/de/fragen/",
+        58,
+        69,
+        93
+      ],
+      [
+        "/de/frage/4/",
+        42,
+        45,
+        50
+      ],
+      [
+        "/de/frage/3/",
+        42,
+        44,
+        50
+      ],
+      [
+        "/de/frage/5/",
+        40,
+        40,
+        46
+      ],
+      [
+        "/de/exam/",
+        37,
+        47,
+        65
+      ],
+      [
+        "/de/frage/6/",
+        36,
+        37,
+        41
+      ],
+      [
+        "/de/frage/7/",
+        35,
+        36,
+        39
+      ],
+      [
+        "/de/frage/10/",
+        34,
+        35,
+        37
+      ],
+      [
+        "/de/frage/8/",
+        34,
+        35,
+        41
+      ],
+      [
+        "/de/blog/einbuergerungstest-ergebnis-wartezeit-bescheinigung/",
+        33,
+        36,
+        46
+      ],
+      [
+        "/de/frage/9/",
+        33,
+        34,
+        37
+      ],
+      [
+        "/de/frage/18/",
+        32,
+        34,
+        36
+      ],
+      [
+        "/de/frage/20/",
+        32,
+        33,
+        35
+      ],
+      [
+        "/de/frage/19/",
+        32,
+        32,
+        32
+      ],
+      [
+        "/de/frage/11/",
+        31,
+        32,
+        32
+      ],
+      [
+        "/de/frage/16/",
+        31,
+        31,
+        33
+      ],
+      [
+        "/de/frage/17/",
+        30,
+        30,
+        32
+      ],
+      [
+        "/de/app/",
+        12,
+        13,
+        13
+      ],
+      [
+        "/tr/",
+        2,
+        2,
+        2
+      ]
+    ],
+    "entry_pages_30d_visitors": {
+      "/de/": 120,
+      "/de/fragen/": 51,
+      "/de/blog/einbuergerungstest-ergebnis-wartezeit-bescheinigung/": 33,
+      "/ar/fragen/": 13,
+      "/de/terms-of-service/": 11,
+      "/fa/fragen/": 11,
+      "/de/blog/kanzler-und-praesident/": 10,
+      "/en/fragen/": 10,
+      "/de/blog/einbuergerungstest-befreiung-krankheit-behinderung/": 9,
+      "/ru/": 8
+    },
+    "events_30d": {
+      "all_events": 18940,
+      "distinct_event_names": 39,
+      "event_visitors": 265,
+      "event_visits": 465,
+      "question-answered_display": "9.00k",
+      "question-next-click_display": "8.55k",
+      "favorite-added": 369,
+      "language-changed": 130,
+      "start-quiz-click": 88,
+      "exam-started": 62,
+      "exam-finished": 37,
+      "practice-app-click": 51,
+      "app-store-click": 10,
+      "play-store-click": 7,
+      "app-page-opened": 7,
+      "chatgpt-referral-landing": 53,
+      "smart-banner-dismissed": 5
+    },
+    "app_store_click_30d": {
+      "events": 10,
+      "distinct_analytics_session_ids": 4,
+      "by_path": {
+        "/de/": {
+          "events": 3,
+          "distinct_session_ids": 3
+        },
+        "/de/app/": {
+          "events": 2,
+          "distinct_session_ids": 2
+        },
+        "/tr/": {
+          "events": 5,
+          "distinct_session_ids": 1
+        }
+      },
+      "properties": [
+        "location",
+        "lang"
+      ]
+    },
+    "practice_app_click_30d": {
+      "events": 51,
+      "distinct_analytics_session_ids": 35,
+      "platform_event_counts": {
+        "android": 27,
+        "ios": 18,
+        "desktop": 6
+      },
+      "ios_distinct_session_ids": 16,
+      "by_language": {
+        "de": {
+          "events": 40,
+          "ios_events": 13,
+          "ios_distinct_session_ids": 11
+        },
+        "ru": {
+          "events": 3,
+          "ios_events": 2,
+          "ios_distinct_session_ids": 2
+        },
+        "en": {
+          "events": 3,
+          "ios_events": 0,
+          "ios_distinct_session_ids": 0
+        },
+        "ar": {
+          "events": 5,
+          "ios_events": 3,
+          "ios_distinct_session_ids": 3
+        }
+      },
+      "properties": [
+        "question_id",
+        "destination",
+        "platform",
+        "lang"
+      ]
+    },
+    "direct_practice_overlap_session_ids": 0,
+    "utm_source_views_30d": {
+      "chatgpt.com": 132,
+      "copilot.com": 1
+    },
+    "utm_campaign_30d": "No data available",
+    "goals_view": "No data available; Goal opens a blank creation form; no saved definition verified",
+    "funnels_view": "No data available for selected view; no saved definition verified",
+    "performance_all_time": {
+      "sample_size": 0,
+      "displayed_lcp_ms": 0,
+      "displayed_inp_ms": 0,
+      "displayed_cls": 0,
+      "interpretation": "No evidence of good performance: empty sample"
+    },
+    "notes": [
+      "Visitors are analytics identifiers, not known people; do not sum across days, countries, paths, or channels to manufacture a person total.",
+      "Recent zero records and all-time end on October 21 require collection-health validation before interpreting a traffic decline.",
+      "Click session IDs were used only transiently for aggregation and were not saved."
+    ]
+  },
+  "adapty": {
+    "overview_scope": {
+      "app": "einb",
+      "store": "App Store",
+      "date_label": "Last month",
+      "start": "2026-09-29",
+      "end": "2026-10-28"
+    },
+    "overview_metrics": {
+      "revenue_usd": 462.69,
+      "revenue_deduction_mode": "Not independently verified; do not call this net revenue",
+      "mrr_usd": 199.82,
+      "installs_display": "1.3k",
+      "new_trials": 73,
+      "new_subscriptions": 38,
+      "active_subscriptions": 164,
+      "new_non_subscriptions": 15,
+      "install_to_trial_percent": 5.07,
+      "install_to_paid_percent": 3.17,
+      "trial_to_paid_percent": 40.32,
+      "refund_events": 2,
+      "refund_money_usd": 16.77
+    },
+    "campaign_breakdown_scope": {
+      "app": "einb",
+      "store": "All stores",
+      "start": "2026-09-29",
+      "end": "2026-10-28",
+      "revenue_usd": 470.3,
+      "campaign_revenue_usd": {
+        "2143418065": 174.56,
+        "No Data": 161.24,
+        "2143417273": 127.32,
+        "2142945798": 7.17
+      }
+    },
+    "notes": [
+      "Campaign IDs in this view do not demonstrate attribution to website ct tokens.",
+      "No Data is not equivalent to website, Google organic, or all organic users.",
+      "New non-subscriptions must not be equated with a particular lifetime product without product-level inspection."
+    ]
+  },
+  "app_store_connect": {
+    "status": "Persistent loading screen, including after reload. No acquisition, campaign, or proceeds report could be read."
+  },
+  "mobile_observations": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "de_home": {
+      "document_scroll_width": 375,
+      "direct_store_cta_top_px": 6658.6640625
+    },
+    "de_app": {
+      "document_scroll_width": 638,
+      "hero_store_cta_top_px": 633.1875,
+      "sticky_store_cta_top_px": 769,
+      "overflow_evidence": "Comparison table min-width 620px expands grid article to 622px"
+    },
+    "ar_questions": {
+      "document_scroll_width": 375,
+      "direction": "rtl"
+    },
+    "fa_questions": {
+      "document_scroll_width": 375,
+      "direction": "rtl"
+    },
+    "viewport_reset": true
+  },
+  "user_clarification_2026_10_28": {
+    "umami_limit_monthly_units": 100000,
+    "cause_of_missing_records": "User confirmed the free-account quota was exhausted; collection stopped from October 21.",
+    "existing_changes": "User removed unnecessary events. Do not re-enable them.",
+    "scope": "Historical observed metrics unchanged; live ingestion after quota renewal not yet verified."
+  }
+}

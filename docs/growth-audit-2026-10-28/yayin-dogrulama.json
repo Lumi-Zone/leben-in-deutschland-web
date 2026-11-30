@@ -1,0 +1,54 @@
+{
+  "pages": [
+    {
+      "url": "https://lid-einbuergerung.de/tr/",
+      "title": "Leben in Deutschland testi Türkçe | Ücretsiz online hazırlık",
+      "canonical_hreflang_match": true
+    },
+    {
+      "url": "https://lid-einbuergerung.de/tr/fragen/",
+      "title": "300 vatandaşlık sorusu ve cevapları Türkçe | Leben in Deutschland",
+      "canonical_hreflang_match": true
+    },
+    {
+      "url": "https://lid-einbuergerung.de/ru/",
+      "title": "Leben in Deutschland на русском | Подготовка к тесту",
+      "canonical_hreflang_match": true
+    },
+    {
+      "url": "https://lid-einbuergerung.de/ru/fragen/",
+      "title": "300 вопросов с ответами на русском | Leben in Deutschland",
+      "canonical_hreflang_match": true
+    },
+    {
+      "url": "https://lid-einbuergerung.de/ua/",
+      "title": "Leben in Deutschland українською | Підготовка до тесту",
+      "canonical_hreflang_match": true
+    },
+    {
+      "url": "https://lid-einbuergerung.de/ua/fragen/",
+      "title": "300 запитань з відповідями українською | Leben in Deutschland",
+      "canonical_hreflang_match": true
+    }
+  ],
+  "app_mobile_wrapper": true,
+  "tracked_reviews": 2,
+  "banner_budget_limiter_live": true,
+  "question_component": "/_astro/QuestionCard.CDjAqS0b.js",
+  "release": "a277c6ef1f338aa2bbf063c072e1bbdf04262622",
+  "workflow_url": "https://github.com/Lumi-Zone/leben-in-deutschland-web/actions/runs/40857835331",
+  "github_jobs": {
+    "build": "success",
+    "deploy": "success",
+    "indexnow": "success"
+  },
+  "mobile_browser": {
+    "viewport": 390,
+    "document_scroll_width": 375,
+    "document_client_width": 375,
+    "table_width": 620,
+    "table_container_width": 343,
+    "overflow_x": "auto"
+  },
+  "umami_ingestion": "Pending monthly quota renewal; not verified by this release"
+}
