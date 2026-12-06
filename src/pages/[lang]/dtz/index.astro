@@ -1,0 +1,99 @@
+---
+// Support- und Infoseite der iOS-App "DTZ B1 Prüfung: AI Trainer" (Support-URL in App Store Connect).
+import Layout from '../../../layouts/Layout.astro';
+import Header from '../../../components/Header.astro';
+import { getPath } from '../../../utils/navigation';
+
+export function getStaticPaths() {
+  return (['de', 'en'] as const).map((lang) => ({ params: { lang }, props: { lang } }));
+}
+
+const { lang } = Astro.props as { lang: 'de' | 'en' };
+const email = 'cfstechmobile@gmail.com';
+const eula = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
+
+const copy = {
+  de: {
+    title: 'DTZ B1 Prüfung: AI Trainer – Support',
+    description: 'Hilfe, Kontakt und rechtliche Informationen zur iOS-App DTZ B1 Prüfung: AI Trainer.',
+    intro: 'Die iOS-App zur Vorbereitung auf den Deutsch-Test für Zuwanderer (DTZ): Modelltests für Hören und Lesen sowie Schreiben und Sprechen mit Bewertung durch einen AI-Lehrer.',
+    disclaimer: 'Unabhängige Lern-App – keine Verbindung zu BAMF, g.a.s.t. oder telc.',
+    contactTitle: 'Kontakt und Feedback',
+    contactText: 'Fragen, Fehler oder Wünsche? Schreib uns. Wir antworten in der Regel innerhalb weniger Tage.',
+    faqTitle: 'Häufige Fragen',
+    faq: [
+      { q: 'Wie stelle ich einen Kauf wieder her?', a: 'Öffne in der App den Tab „Ich“ und tippe auf „Käufe wiederherstellen“. Verwende dieselbe Apple-ID wie beim Kauf.' },
+      { q: 'Wie kündige ich das Abo?', a: 'Abos verwaltest du in den iOS-Einstellungen unter deinem Namen → Abonnements. Der Exam Pass ist eine Einmalzahlung und verlängert sich nicht.' },
+      { q: 'Werden meine Briefe und Aufnahmen gespeichert?', a: 'Nein. Sie werden nur für die Bewertung an den KI-Dienst geschickt und nicht gespeichert. Details stehen in der Datenschutzerklärung.' },
+      { q: 'Ist die AI-Bewertung ein offizielles Ergebnis?', a: 'Nein. Sie ist eine Einschätzung, die dir beim Üben hilft. Das offizielle Ergebnis bekommst du nur in der echten Prüfung.' },
+    ],
+    legalTitle: 'Rechtliches',
+    privacy: 'Datenschutzerklärung',
+    terms: 'Nutzungsbedingungen (Apple-Standard-EULA)',
+    imprint: 'Impressum',
+  },
+  en: {
+    title: 'DTZ B1 Prüfung: AI Trainer – Support',
+    description: 'Help, contact and legal information for the iOS app DTZ B1 Prüfung: AI Trainer.',
+    intro: 'The iOS app to prepare for the German test for immigrants (DTZ): mock tests for listening and reading, plus writing and speaking graded by an AI teacher.',
+    disclaimer: 'Independent learning app – not affiliated with BAMF, g.a.s.t. or telc.',
+    contactTitle: 'Contact and feedback',
+    contactText: 'Questions, bugs or ideas? Write to us. We usually reply within a few days.',
+    faqTitle: 'Frequently asked questions',
+    faq: [
+      { q: 'How do I restore a purchase?', a: 'In the app, open the "Ich" tab and tap "Käufe wiederherstellen" (restore purchases). Use the same Apple ID you bought with.' },
+      { q: 'How do I cancel my subscription?', a: 'Manage subscriptions in the iOS Settings under your name → Subscriptions. The Exam Pass is a one-time payment and does not renew.' },
+      { q: 'Are my letters and recordings stored?', a: 'No. They are sent to the AI service only for grading and are not stored. See the privacy policy for details.' },
+      { q: 'Is the AI grading an official result?', a: 'No. It is an estimate that helps you practise. You only get an official result in the real exam.' },
+    ],
+    legalTitle: 'Legal',
+    privacy: 'Privacy policy',
+    terms: 'Terms of use (Apple standard EULA)',
+    imprint: 'Legal notice (Impressum)',
+  },
+}[lang];
+---
+
+<Layout
+  title={copy.title}
+  description={copy.description}
+  image="/logo.png"
+  canonical={getPath(`${lang}/dtz/`)}
+  alternateLangs={['de', 'en']}
+  lang={lang}
+>
+  <Header lang={lang} alternateLangs={['de', 'en']} />
+
+  <main class="container mx-auto px-4 py-12 max-w-3xl text-gray-700">
+    <h1 class="text-3xl md:text-4xl font-bold mb-4 text-gray-900">DTZ B1 Prüfung: AI Trainer</h1>
+    <p class="text-lg mb-2">{copy.intro}</p>
+    <p class="text-sm text-gray-500 mb-10">{copy.disclaimer}</p>
+
+    <section class="mb-10">
+      <h2 class="text-xl font-semibold text-gray-900 mb-2">{copy.contactTitle}</h2>
+      <p class="mb-2">{copy.contactText}</p>
+      <a href={`mailto:${email}?subject=DTZ%20B1%20Trainer`} class="text-blue-600 hover:text-blue-800 font-medium">{email}</a>
+    </section>
+
+    <section class="mb-10">
+      <h2 class="text-xl font-semibold text-gray-900 mb-4">{copy.faqTitle}</h2>
+      <div class="space-y-3">
+        {copy.faq.map((item) => (
+          <details class="rounded-lg border border-gray-200 p-4">
+            <summary class="font-medium text-gray-900 cursor-pointer">{item.q}</summary>
+            <p class="mt-2">{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <section>
+      <h2 class="text-xl font-semibold text-gray-900 mb-2">{copy.legalTitle}</h2>
+      <ul class="space-y-1">
+        <li><a href={getPath(`${lang}/dtz/datenschutz/`)} class="text-blue-600 hover:text-blue-800">{copy.privacy}</a></li>
+        <li><a href={eula} target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-800">{copy.terms}</a></li>
+        <li><a href={getPath('de/impressum/')} class="text-blue-600 hover:text-blue-800">{copy.imprint}</a></li>
+      </ul>
+    </section>
+  </main>
+</Layout>
