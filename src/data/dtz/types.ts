@@ -25,10 +25,10 @@ export type DtzGuideLang = (typeof DTZ_GUIDE_LANGS)[number];
 export const DTZ_PAGE_LANGS: Record<DtzPageKey, readonly DtzHubLang[]> = {
   hub: DTZ_HUB_LANGS,
   vorbereitung: DTZ_HUB_LANGS,
-  pruefung: DTZ_GUIDE_LANGS,
-  punkte: DTZ_GUIDE_LANGS,
-  brief: DTZ_GUIDE_LANGS,
-  sprechen: DTZ_GUIDE_LANGS,
+  pruefung: DTZ_HUB_LANGS,
+  punkte: DTZ_HUB_LANGS,
+  brief: DTZ_HUB_LANGS,
+  sprechen: DTZ_HUB_LANGS,
 };
 
 export interface DtzBlock {

@@ -3,6 +3,10 @@ import * as en from './en';
 import * as tr from './tr';
 import * as hubs from './hubs';
 import * as vorbereitung from './vorbereitung';
+import * as guidesAr from './guidesAr';
+import * as guidesUa from './guidesUa';
+import * as guidesRu from './guidesRu';
+import * as guidesFa from './guidesFa';
 import {
   DTZ_PAGE_LANGS,
   DTZ_SLUGS,
@@ -18,6 +22,7 @@ const full = { de, en, tr } as const;
 type FullLang = keyof typeof full;
 type HubOnlyLang = 'ar' | 'ua' | 'ru' | 'fa';
 const isFull = (lang: DtzHubLang): lang is FullLang => lang in full;
+const intlGuides = { ar: guidesAr, ua: guidesUa, ru: guidesRu, fa: guidesFa } as const;
 
 export function getDtzUi(lang: DtzHubLang): DtzUiCopy {
   return isFull(lang) ? full[lang].ui : hubs[lang as HubOnlyLang].ui;
@@ -26,8 +31,7 @@ export function getDtzUi(lang: DtzHubLang): DtzUiCopy {
 export function getDtzPage(key: DtzPageKey, lang: DtzHubLang): DtzPageCopy {
   if (key === 'hub') return isFull(lang) ? full[lang].hub : hubs[lang as HubOnlyLang].hub;
   if (key === 'vorbereitung') return vorbereitung[lang];
-  if (!isFull(lang)) throw new Error(`DTZ guide ${key} has no ${lang} version`);
-  return full[lang].guides[key];
+  return isFull(lang) ? full[lang].guides[key] : intlGuides[lang as HubOnlyLang][key];
 }
 
 /** Languages a DTZ page exists in: drives getStaticPaths and hreflang. */
