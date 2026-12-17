@@ -10,6 +10,7 @@ export const ar: { ui: DtzUiCopy; hub: DtzPageCopy } = {
     breadcrumbDtz: 'DTZ B1',
     guidesTitle: 'أدلة DTZ',
     guideLabels: {
+      vorbereitung: 'كيف تستعد لامتحان DTZ B1',
       pruefung: 'كيف يجري امتحان DTZ',
       punkte: 'نقاط DTZ: متى B1 ومتى A2؟',
       brief: 'رسالة DTZ: أمثلة ونقاط المحتوى',
@@ -82,6 +83,7 @@ export const ua: { ui: DtzUiCopy; hub: DtzPageCopy } = {
     breadcrumbDtz: 'DTZ B1',
     guidesTitle: 'Посібники DTZ',
     guideLabels: {
+      vorbereitung: 'Як підготуватися до DTZ B1',
       pruefung: 'Як проходить іспит DTZ',
       punkte: 'Бали DTZ: коли B1, а коли A2?',
       brief: 'Лист у DTZ: приклади та пункти змісту',
@@ -154,6 +156,7 @@ export const ru: { ui: DtzUiCopy; hub: DtzPageCopy } = {
     breadcrumbDtz: 'DTZ B1',
     guidesTitle: 'Руководства по DTZ',
     guideLabels: {
+      vorbereitung: 'Как подготовиться к DTZ B1',
       pruefung: 'Как проходит экзамен DTZ',
       punkte: 'Баллы DTZ: когда B1, когда A2?',
       brief: 'Письмо на DTZ: примеры и пункты',
@@ -226,6 +229,7 @@ export const fa: { ui: DtzUiCopy; hub: DtzPageCopy } = {
     breadcrumbDtz: 'DTZ B1',
     guidesTitle: 'راهنماهای DTZ',
     guideLabels: {
+      vorbereitung: 'چطور برای DTZ B1 آماده شویم',
       pruefung: 'امتحان DTZ چطور برگزار می‌شود',
       punkte: 'امتیازهای DTZ: کی B1، کی A2؟',
       brief: 'نامهٔ DTZ: نمونه‌ها و نکات محتوا',

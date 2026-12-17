@@ -40,6 +40,7 @@ export type DtzChannel = 'web_dtz_badge' | 'web_dtz_qr' | 'web_dtz_banner' | 'we
  */
 export const DTZ_PAGE_PRODUCT_PAGE: Record<DtzPageKey, DtzProductPage> = {
   hub: 'integration',
+  vorbereitung: 'integration',
   pruefung: 'modelltest',
   punkte: 'modelltest',
   brief: 'brief',

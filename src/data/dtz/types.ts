@@ -1,14 +1,15 @@
 import type { SupportedLang } from '../../types/language';
 
-/** The DTZ section: one hub (/[lang]/dtz/) plus four guides. */
-export type DtzPageKey = 'hub' | 'pruefung' | 'punkte' | 'brief' | 'sprechen';
+/** The DTZ section: one hub (/[lang]/dtz/) plus five guides. */
+export type DtzPageKey = 'hub' | 'vorbereitung' | 'pruefung' | 'punkte' | 'brief' | 'sprechen';
 
-export const DTZ_GUIDE_KEYS = ['pruefung', 'punkte', 'brief', 'sprechen'] as const;
+export const DTZ_GUIDE_KEYS = ['vorbereitung', 'pruefung', 'punkte', 'brief', 'sprechen'] as const;
 export type DtzGuideKey = (typeof DTZ_GUIDE_KEYS)[number];
 
 /** URL slug under /[lang]/dtz/. Slugs avoid "fragen" so the LiD app's universal links never claim them. */
 export const DTZ_SLUGS: Record<DtzPageKey, string> = {
   hub: '',
+  vorbereitung: 'vorbereitung',
   pruefung: 'pruefung',
   punkte: 'punkte',
   brief: 'brief-beispiele',

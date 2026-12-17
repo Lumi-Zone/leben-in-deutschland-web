@@ -33,13 +33,13 @@ const blogLanguage = getBlogLanguages(await getCollection('blog')).includes(lang
 
 type DtzHeaderCopy = { cta: string; nav: Record<DtzGuideKey, string> };
 const DTZ_HEADER_COPY: Record<string, DtzHeaderCopy> = {
-  de: { cta: 'DTZ-App laden', nav: { pruefung: 'Ablauf', punkte: 'Punkte', brief: 'Brief', sprechen: 'Sprechen' } },
-  en: { cta: 'Get the DTZ app', nav: { pruefung: 'Exam', punkte: 'Scores', brief: 'Letter', sprechen: 'Speaking' } },
-  tr: { cta: 'DTZ uygulamasını indir', nav: { pruefung: 'Sınav', punkte: 'Puanlar', brief: 'Mektup', sprechen: 'Konuşma' } },
-  ar: { cta: 'حمّل تطبيق DTZ', nav: { pruefung: 'الامتحان', punkte: 'النقاط', brief: 'الرسالة', sprechen: 'المحادثة' } },
-  ua: { cta: 'Завантажити застосунок DTZ', nav: { pruefung: 'Іспит', punkte: 'Бали', brief: 'Лист', sprechen: 'Говоріння' } },
-  ru: { cta: 'Скачать приложение DTZ', nav: { pruefung: 'Экзамен', punkte: 'Баллы', brief: 'Письмо', sprechen: 'Устная часть' } },
-  fa: { cta: 'دانلود اپ DTZ', nav: { pruefung: 'امتحان', punkte: 'امتیازها', brief: 'نامه', sprechen: 'گفتار' } },
+  de: { cta: 'DTZ-App laden', nav: { vorbereitung: 'Lernplan', pruefung: 'Ablauf', punkte: 'Punkte', brief: 'Brief', sprechen: 'Sprechen' } },
+  en: { cta: 'Get the DTZ app', nav: { vorbereitung: 'Study plan', pruefung: 'Exam', punkte: 'Scores', brief: 'Letter', sprechen: 'Speaking' } },
+  tr: { cta: 'DTZ uygulamasını indir', nav: { vorbereitung: 'Çalışma planı', pruefung: 'Sınav', punkte: 'Puanlar', brief: 'Mektup', sprechen: 'Konuşma' } },
+  ar: { cta: 'حمّل تطبيق DTZ', nav: { vorbereitung: 'خطة الدراسة', pruefung: 'الامتحان', punkte: 'النقاط', brief: 'الرسالة', sprechen: 'المحادثة' } },
+  ua: { cta: 'Завантажити застосунок DTZ', nav: { vorbereitung: 'План навчання', pruefung: 'Іспит', punkte: 'Бали', brief: 'Лист', sprechen: 'Говоріння' } },
+  ru: { cta: 'Скачать приложение DTZ', nav: { vorbereitung: 'План подготовки', pruefung: 'Экзамен', punkte: 'Баллы', brief: 'Письмо', sprechen: 'Устная часть' } },
+  fa: { cta: 'دانلود اپ DTZ', nav: { vorbereitung: 'برنامهٔ مطالعه', pruefung: 'امتحان', punkte: 'امتیازها', brief: 'نامه', sprechen: 'گفتار' } },
 };
 const dtzCopy = DTZ_HEADER_COPY[lang] ?? DTZ_HEADER_COPY.en;
 

@@ -229,7 +229,7 @@ const breadcrumbSchema = {
             <Content />
           </div>
           {post.data.practice && <GuidePractice guide={routeSlug} lang={lang} placement="bottom" practice={post.data.practice} />}
-          {mentionsB1 && <DtzCrossLink lang={lang} location="blog-post" />}
+          {mentionsB1 && <DtzCrossLink lang={lang} location="blog-post" guide={/vorbereitung|lernplan|lernen/.test(post.data.translationKey ?? post.id) ? 'vorbereitung' : undefined} />}
 
           <section class="mt-10 rounded-xl border border-blue-100 bg-blue-50/70 p-5" aria-labelledby="official-sources-title">
             <h2 id="official-sources-title" class="text-lg font-bold text-slate-950">{labels.sources}</h2>

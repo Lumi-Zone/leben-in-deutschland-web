@@ -1,4 +1,5 @@
 import type { DtzGuideKey, DtzPageCopy, DtzUiCopy } from './types';
+import * as vorbereitung from './vorbereitung';
 import { brief as deBrief, sprechen as deSprechen, punkte as dePunkte, pruefung as dePruefung } from './de';
 
 // German model texts stay German: the exam is in German.
@@ -9,6 +10,7 @@ export const ui: DtzUiCopy = {
   breadcrumbDtz: 'DTZ B1',
   guidesTitle: 'DTZ guides',
   guideLabels: {
+    vorbereitung: 'How to prepare for the DTZ B1',
     pruefung: 'How the DTZ exam works',
     punkte: 'DTZ points: when B1, when A2?',
     brief: 'DTZ letter: examples and key points',
@@ -293,4 +295,4 @@ export const sprechen: DtzPageCopy = {
   sources: deSprechen.sources,
 };
 
-export const guides: Record<DtzGuideKey, DtzPageCopy> = { pruefung, punkte, brief, sprechen };
+export const guides: Record<DtzGuideKey, DtzPageCopy> = { vorbereitung: vorbereitung.en, pruefung, punkte, brief, sprechen };

@@ -1,10 +1,12 @@
 import type { DtzGuideKey, DtzPageCopy, DtzUiCopy } from './types';
+import * as vorbereitung from './vorbereitung';
 
 export const ui: DtzUiCopy = {
   breadcrumbHome: 'Startseite',
   breadcrumbDtz: 'DTZ B1',
   guidesTitle: 'DTZ-Ratgeber',
   guideLabels: {
+    vorbereitung: 'DTZ B1 vorbereiten: Lernplan und Tipps',
     pruefung: 'Ablauf der DTZ-Prüfung',
     punkte: 'DTZ Punkte: wann B1, wann A2?',
     brief: 'DTZ Brief: Beispiele und Leitpunkte',
@@ -383,4 +385,4 @@ export const sprechen: DtzPageCopy = {
   sources: ['gast', 'bamf'],
 };
 
-export const guides: Record<DtzGuideKey, DtzPageCopy> = { pruefung, punkte, brief, sprechen };
+export const guides: Record<DtzGuideKey, DtzPageCopy> = { vorbereitung: vorbereitung.de, pruefung, punkte, brief, sprechen };

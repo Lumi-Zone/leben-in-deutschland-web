@@ -1,4 +1,5 @@
 import type { DtzGuideKey, DtzPageCopy, DtzUiCopy } from './types';
+import * as vorbereitung from './vorbereitung';
 import { brief as deBrief, sprechen as deSprechen, punkte as dePunkte, pruefung as dePruefung } from './de';
 
 // Almanca örnek metinler Almanca kalır: sınav Almanca.
@@ -9,6 +10,7 @@ export const ui: DtzUiCopy = {
   breadcrumbDtz: 'DTZ B1',
   guidesTitle: 'DTZ rehberleri',
   guideLabels: {
+    vorbereitung: 'DTZ B1’e nasıl hazırlanılır',
     pruefung: 'DTZ sınavı nasıl işler?',
     punkte: 'DTZ puanları: ne zaman B1, ne zaman A2?',
     brief: 'DTZ mektup örnekleri ve Leitpunkte',
@@ -293,4 +295,4 @@ export const sprechen: DtzPageCopy = {
   sources: deSprechen.sources,
 };
 
-export const guides: Record<DtzGuideKey, DtzPageCopy> = { pruefung, punkte, brief, sprechen };
+export const guides: Record<DtzGuideKey, DtzPageCopy> = { vorbereitung: vorbereitung.tr, pruefung, punkte, brief, sprechen };
