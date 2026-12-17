@@ -1,6 +1,7 @@
 ---
 import { dtzPath } from '../../data/dtz';
 import Layout from '../../layouts/Layout.astro';
+import DtzCrossLink from '../../components/DtzCrossLink.astro';
 import questions from '../../data/questions.json';
 import { useTranslations } from '../../i18n/ui';
 import { fillState, homeSearchCopy, searchCopy, stateCopy, QUESTION_SOURCE_URL } from '../../i18n/seo';
@@ -291,6 +292,7 @@ const homeSchemaGraph = {
                     <p class="mode-meta">{mode.meta}</p><h3>{mode.title}</h3><p class="mode-description">{mode.description}</p><span class="mode-link">{mode.label}<span aria-hidden="true">↗</span></span>
                 </a>)}
             </div>
+            <DtzCrossLink lang={lang} location="home-modes" variant="home" />
         </section>
 
         <section class="home-section home-shell" id="beispiel-fragen">
