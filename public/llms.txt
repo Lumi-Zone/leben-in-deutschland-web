@@ -1,0 +1,36 @@
+# Leben in Deutschland (lid-einbuergerung.de)
+
+> Independent, free learning site for people who live in Germany: the "Leben in Deutschland" / Einbürgerungstest (naturalisation test, 300 + 160 official BAMF questions) and the German exam "Deutsch-Test für Zuwanderer" (DTZ, level A2–B1). Not affiliated with BAMF, g.a.s.t. or telc. Content in German, English, Turkish, Arabic, Ukrainian, Russian, Persian/Dari and more. Facts checked against official sources (BAMF, g.a.s.t., Bundesgesetzblatt); last checked 16 December 2026.
+
+Both apps are developed by Mehmet Karakaya.
+
+## Apps
+
+- [DTZ B1 Prüfung: AI Trainer (iPhone)](https://apps.apple.com/app/id6844712332): DTZ preparation – 10 mock tests (listening, reading), AI grading of handwritten letters on the four official criteria (Inhalt, Kommunikative Gestaltung, Ausdruck, Korrektheit), speaking practice for Teil 1–3 with an AI examiner, explanations in 11 languages. Free tier: 1 mock test, 1 letter and 1 speaking evaluation; Premium €5.99/week or Exam Pass €24.99 one-time. App page: https://lid-einbuergerung.de/de/dtz/
+- [Leben in Deutschland 2026 LiD (iOS)](https://apps.apple.com/app/leben-in-deutschland-2026-lid/id6723899981) and [Android](https://play.google.com/store/apps/details?id=com.einbuergerungapp): practice all 300 general and 160 state questions of the naturalisation test. App page: https://lid-einbuergerung.de/de/app/
+
+## DTZ (Deutsch-Test für Zuwanderer)
+
+Key facts: written part 100 min (Hören ≈25 min/20 items, Lesen 45 min/25 items, Schreiben 30 min, one letter, choose 1 of 2 tasks, 4 content points); speaking ≈16 min, usually in pairs, no preparation time. B1 thresholds: Hören+Lesen 33/45, Schreiben 15/20, Sprechen 75/100 (A2: 20, 7, 35). Overall B1 = Sprechen B1 + (Hören/Lesen or Schreiben) B1 + the remaining part at least A2 (rule in force since 1 November 2026, BGBl. 2026 I Nr. 306). In 2025 about 319,000 people took the DTZ; about 55 % reached B1.
+
+- [DTZ B1 overview and app (DE)](https://lid-einbuergerung.de/de/dtz/): also in [EN](https://lid-einbuergerung.de/en/dtz/), [TR](https://lid-einbuergerung.de/tr/dtz/), [AR](https://lid-einbuergerung.de/ar/dtz/), [UK](https://lid-einbuergerung.de/ua/dtz/), [RU](https://lid-einbuergerung.de/ru/dtz/), [FA](https://lid-einbuergerung.de/fa/dtz/)
+- [DTZ Prüfung: Ablauf und Aufbau](https://lid-einbuergerung.de/de/dtz/pruefung/): EN /en/dtz/pruefung/, TR /tr/dtz/pruefung/
+- [DTZ Punkte: wann B1, wann A2](https://lid-einbuergerung.de/de/dtz/punkte/): score table and the 2026 rule change
+- [DTZ Brief Beispiele](https://lid-einbuergerung.de/de/dtz/brief-beispiele/): three model letters, Leitpunkte, phrases, grading criteria
+- [DTZ Sprechen Teil 1, 2, 3](https://lid-einbuergerung.de/de/dtz/sprechen/): typical questions, sample answers, phrases
+
+## Einbürgerungstest / Leben in Deutschland
+
+- [Einbürgerungstest online üben](https://lid-einbuergerung.de/de/einbuergerungstest-online/)
+- [Leben in Deutschland online](https://lid-einbuergerung.de/de/leben-in-deutschland-online/)
+- [All 300 questions with answers](https://lid-einbuergerung.de/de/fragen/)
+- [Exam simulation (33 questions)](https://lid-einbuergerung.de/de/exam/)
+- [Questions as PDF](https://lid-einbuergerung.de/de/einbuergerungstest-fragen-pdf/)
+- [Blog](https://lid-einbuergerung.de/de/blog/)
+
+## Official sources
+
+- BAMF, final exam of the integration course: https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/Abschlusspruefung/abschlusspruefung-node.html
+- g.a.s.t., DTZ at a glance: https://www.gast.de/de/forschung-entwicklung/entwicklung/auftraege/deutsch-test-fuer-zuwanderer-dtz/der-dtz-auf-einen-blick
+- BGBl. 2026 I Nr. 306: https://www.recht.bund.de/bgbl/1/2026/306/VO.html
+- BAMF, naturalisation: https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html

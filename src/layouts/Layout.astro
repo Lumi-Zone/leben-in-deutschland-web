@@ -5,6 +5,7 @@ import { getPath } from '../utils/navigation';
 import { getSeoLanguageMeta, serializeJsonLd } from '../utils/seo';
 import { ANDROID_PACKAGE_ID, APP_STORE_URL, IOS_APP_ID, MOBILE_APP_NAME, PLAY_STORE_URL, buildStoreUrls } from '../utils/appLinks';
 import { FACEBOOK_URL } from '../utils/social';
+import { DTZ_APP, dtzStoreUrl } from '../utils/dtzApp';
 
 interface Props {
   title: string;
@@ -28,6 +29,8 @@ interface Props {
   jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
   prevHref?: string;
   nextHref?: string;
+  /** Which of the two apps this page promotes. DTZ pages are iOS-only. */
+  app?: 'lid' | 'dtz';
 }
 
 const {
@@ -52,6 +55,7 @@ const {
 	jsonLd,
 	prevHref,
 	nextHref,
+	app = 'lid',
 } = Astro.props;
 const siteUrl = Astro.site || 'https://lid-einbuergerung.de';
 const currentPath = Astro.url.pathname;
@@ -107,7 +111,13 @@ const umamiWebsiteId = import.meta.env.PUBLIC_UMAMI_WEBSITE_ID?.trim() || defaul
 const umamiScriptUrl = import.meta.env.PUBLIC_UMAMI_SCRIPT_URL?.trim() || 'https://cloud.umami.is/script.js';
 const umamiDomains = import.meta.env.PUBLIC_UMAMI_DOMAINS?.trim() || 'lid-einbuergerung.de';
 const bannerTranslate = useTranslations(lang as Parameters<typeof useTranslations>[0]);
-const bannerStore = buildStoreUrls({ source: 'smart-banner', lang });
+const isDtz = app === 'dtz';
+const bannerStore = isDtz
+	? { ios: dtzStoreUrl('web_dtz_banner'), android: '' }
+	: buildStoreUrls({ source: 'smart-banner', lang });
+const bannerAppName = isDtz ? DTZ_APP.name : MOBILE_APP_NAME;
+const bannerSubtitle = isDtz ? DTZ_APP.developer : 'Lumi-Zone';
+const bannerIcon = isDtz ? DTZ_APP.icon : 'logo.png';
 const bannerGetLabel = bannerTranslate('banner.get');
 const bannerDismissLabel = bannerTranslate('banner.dismiss');
 ---
@@ -122,17 +132,27 @@ const bannerDismissLabel = bannerTranslate('banner.dismiss');
 		<link rel="alternate icon" href={getPath("favicon.ico")} sizes="32x32" />
 		<link rel="apple-touch-icon" href={getPath("logo.png")} />
 		<meta name="generator" content={Astro.generator} />
-		<meta name="application-name" content={MOBILE_APP_NAME} />
+		<meta name="application-name" content={bannerAppName} />
 		<meta name="theme-color" content="#182d26" />
 		<meta name="format-detection" content="telephone=no" />
-        <meta name="apple-itunes-app" content={`app-id=${IOS_APP_ID}, app-argument=${canonicalHref}`} />
-        <meta name="google-play-app" content={`app-id=${ANDROID_PACKAGE_ID}`} />
-        <meta property="al:ios:app_name" content={MOBILE_APP_NAME} />
-        <meta property="al:ios:app_store_id" content={IOS_APP_ID} />
-        <meta property="al:ios:url" content={canonicalHref} />
-        <meta property="al:android:app_name" content={MOBILE_APP_NAME} />
-        <meta property="al:android:package" content={ANDROID_PACKAGE_ID} />
-        <meta property="al:android:url" content={canonicalHref} />
+        {isDtz ? (
+            <>
+                <meta name="apple-itunes-app" content={`app-id=${DTZ_APP.appId}`} />
+                <meta property="al:ios:app_name" content={DTZ_APP.name} />
+                <meta property="al:ios:app_store_id" content={DTZ_APP.appId} />
+            </>
+        ) : (
+            <>
+                <meta name="apple-itunes-app" content={`app-id=${IOS_APP_ID}, app-argument=${canonicalHref}`} />
+                <meta name="google-play-app" content={`app-id=${ANDROID_PACKAGE_ID}`} />
+                <meta property="al:ios:app_name" content={MOBILE_APP_NAME} />
+                <meta property="al:ios:app_store_id" content={IOS_APP_ID} />
+                <meta property="al:ios:url" content={canonicalHref} />
+                <meta property="al:android:app_name" content={MOBILE_APP_NAME} />
+                <meta property="al:android:package" content={ANDROID_PACKAGE_ID} />
+                <meta property="al:android:url" content={canonicalHref} />
+            </>
+        )}
         <meta property="al:web:url" content={canonicalHref} />
         
         <!-- Primary Meta Tags -->
@@ -177,12 +197,12 @@ const bannerDismissLabel = bannerTranslate('banner.dismiss');
         <meta name="twitter:description" content={description} />
         <meta name="twitter:image" content={socialImageURL} />
         <meta name="twitter:image:alt" content={imageAlt} />
-        <meta name="twitter:app:name:iphone" content={MOBILE_APP_NAME} />
-        <meta name="twitter:app:id:iphone" content={IOS_APP_ID} />
-        <meta name="twitter:app:url:iphone" content={APP_STORE_URL} />
-        <meta name="twitter:app:name:googleplay" content={MOBILE_APP_NAME} />
-        <meta name="twitter:app:id:googleplay" content={ANDROID_PACKAGE_ID} />
-        <meta name="twitter:app:url:googleplay" content={PLAY_STORE_URL} />
+        <meta name="twitter:app:name:iphone" content={bannerAppName} />
+        <meta name="twitter:app:id:iphone" content={isDtz ? DTZ_APP.appId : IOS_APP_ID} />
+        <meta name="twitter:app:url:iphone" content={isDtz ? DTZ_APP.storeUrl : APP_STORE_URL} />
+        {!isDtz && <meta name="twitter:app:name:googleplay" content={MOBILE_APP_NAME} />}
+        {!isDtz && <meta name="twitter:app:id:googleplay" content={ANDROID_PACKAGE_ID} />}
+        {!isDtz && <meta name="twitter:app:url:googleplay" content={PLAY_STORE_URL} />}
         
         <!-- Hreflang for Internationalization -->
         {!disableAlternates && <link rel="alternate" hreflang="x-default" href={xDefaultHref} />}
@@ -213,18 +233,18 @@ const bannerDismissLabel = bannerTranslate('banner.dismiss');
 			</button>
 
 			<div class="smart-banner-icon" aria-hidden="true">
-				<img src={getPath("logo.png")} alt="" class="w-full h-full object-cover" loading="lazy" decoding="async" />
+				<img src={getPath(bannerIcon)} alt="" class="w-full h-full object-cover" loading="lazy" decoding="async" />
 			</div>
 
 			<div class="smart-banner-content">
-				<h3>{MOBILE_APP_NAME}</h3>
-				<p>Lumi-Zone</p>
+				<h3>{bannerAppName}</h3>
+				<p>{bannerSubtitle}</p>
 			</div>
 
 			<a
 				id="smart-banner-open"
 				class="smart-banner-open"
-				href={bannerStore.android}
+				href={bannerStore.android || bannerStore.ios}
 				rel="noopener noreferrer"
 			>
 				{bannerGetLabel}
@@ -256,6 +276,8 @@ const bannerDismissLabel = bannerTranslate('banner.dismiss');
 				const isIOS = /iPad|iPhone|iPod/.test(ua)
 					|| (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
 				if (!isAndroid && !isIOS) return;
+				// The DTZ app is iOS-only: Android visitors get no banner on its pages.
+				if (isAndroid && !androidStoreUrl) return;
 
 				// Social apps render pages in their own webview, where neither Apple's
 				// Smart App Banner nor Chrome's native prompt appears. That is exactly

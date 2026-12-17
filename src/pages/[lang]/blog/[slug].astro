@@ -7,6 +7,7 @@ import type { SupportedLang } from '../../../types/language';
 import Header from '../../../components/Header.astro';
 import GuidePractice from '../../../components/GuidePractice.astro';
 import BlogStudyPaths from '../../../components/BlogStudyPaths.astro';
+import DtzCrossLink from '../../../components/DtzCrossLink.astro';
 import { getAuthorByName, getLocalizedAuthor } from '../../../data/blogAuthors';
 import { blogCopy, blogLocales, getEditorialPolicyLang } from '../../../i18n/blog';
 import { languages } from '../../../i18n/ui';
@@ -30,6 +31,8 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
+// Posts about German B1 / naturalisation requirements point readers to the DTZ guides.
+const mentionsB1 = /\bB1\b/.test(post.body ?? '');
 const lang = Astro.props.lang as SupportedLang;
 const t = useTranslations(lang);
 const { Content } = await post.render();
@@ -226,6 +229,7 @@ const breadcrumbSchema = {
             <Content />
           </div>
           {post.data.practice && <GuidePractice guide={routeSlug} lang={lang} placement="bottom" practice={post.data.practice} />}
+          {mentionsB1 && <DtzCrossLink lang={lang} location="blog-post" />}
 
           <section class="mt-10 rounded-xl border border-blue-100 bg-blue-50/70 p-5" aria-labelledby="official-sources-title">
             <h2 id="official-sources-title" class="text-lg font-bold text-slate-950">{labels.sources}</h2>

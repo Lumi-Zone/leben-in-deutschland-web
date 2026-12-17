@@ -105,6 +105,12 @@ function serializeSitemapItem(item) {
     return { ...item, priority: 0.8, changefreq: WEEKLY };
   }
 
+  if (route === 'dtz') {
+    return pathname.endsWith('/datenschutz')
+      ? { ...item, priority: 0.2, changefreq: YEARLY }
+      : { ...item, priority: 0.8, changefreq: MONTHLY };
+  }
+
   if (route === 'app') {
     return { ...item, priority: 0.85, changefreq: MONTHLY };
   }

@@ -1,0 +1,42 @@
+import * as de from './de';
+import * as en from './en';
+import * as tr from './tr';
+import * as hubs from './hubs';
+import {
+  DTZ_GUIDE_LANGS,
+  DTZ_HUB_LANGS,
+  DTZ_SLUGS,
+  type DtzHubLang,
+  type DtzPageCopy,
+  type DtzPageKey,
+  type DtzUiCopy,
+} from './types';
+
+export * from './types';
+
+const full = { de, en, tr } as const;
+type FullLang = keyof typeof full;
+type HubOnlyLang = 'ar' | 'ua' | 'ru' | 'fa';
+const isFull = (lang: DtzHubLang): lang is FullLang => lang in full;
+
+export function getDtzUi(lang: DtzHubLang): DtzUiCopy {
+  return isFull(lang) ? full[lang].ui : hubs[lang as HubOnlyLang].ui;
+}
+
+export function getDtzPage(key: DtzPageKey, lang: DtzHubLang): DtzPageCopy {
+  if (key === 'hub') return isFull(lang) ? full[lang].hub : hubs[lang as HubOnlyLang].hub;
+  if (!isFull(lang)) throw new Error(`DTZ guide ${key} has no ${lang} version`);
+  return full[lang].guides[key];
+}
+
+/** Languages a DTZ page exists in: drives getStaticPaths and hreflang. */
+export function dtzPageLangs(key: DtzPageKey): readonly DtzHubLang[] {
+  return key === 'hub' ? DTZ_HUB_LANGS : DTZ_GUIDE_LANGS;
+}
+
+/** Path of a DTZ page, falling back to German where a guide is not translated. */
+export function dtzPath(key: DtzPageKey, lang: string): { lang: DtzHubLang; path: string } {
+  const target = (dtzPageLangs(key) as readonly string[]).includes(lang) ? (lang as DtzHubLang) : 'de';
+  const slug = DTZ_SLUGS[key];
+  return { lang: target, path: `${target}/dtz/${slug ? `${slug}/` : ''}` };
+}

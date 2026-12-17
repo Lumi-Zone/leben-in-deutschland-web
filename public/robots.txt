@@ -3,8 +3,40 @@ Allow: /
 # Searchers should land on the PDF pages, which carry measurement and the app links.
 Disallow: /downloads/
 
-# ChatGPT Search discovery. This does not change GPTBot training access.
+# AI search and assistant crawlers: explicitly allowed. A named group replaces
+# the * group for that bot, so each one repeats the /downloads/ rule.
+
+# ChatGPT Search discovery.
 User-agent: OAI-SearchBot
+Allow: /
+Disallow: /downloads/
+
+# OpenAI model training crawler.
+User-agent: GPTBot
+Allow: /
+Disallow: /downloads/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /downloads/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /downloads/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /downloads/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /downloads/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /downloads/
+
+User-agent: Claude-User
 Allow: /
 Disallow: /downloads/
 

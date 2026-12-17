@@ -1,0 +1,234 @@
+---
+// Shared template for the DTZ hub (/[lang]/dtz/) and its guides. Answer-first:
+// direct answer under the H1, short facts, then detail, FAQ and official sources.
+import Layout from '../layouts/Layout.astro';
+import Header from './Header.astro';
+import DtzAppCta from './DtzAppCta.astro';
+import { getPath } from '../utils/navigation';
+import { DTZ_APP, dtzMobileAppSchema } from '../utils/dtzApp';
+import {
+  DTZ_GUIDE_KEYS,
+  DTZ_PUBLISHED_ISO,
+  DTZ_SOURCES,
+  DTZ_UPDATED_ISO,
+  dtzPageLangs,
+  dtzPath,
+  getDtzPage,
+  getDtzUi,
+  type DtzHubLang,
+  type DtzPageKey,
+} from '../data/dtz';
+
+interface Props { pageKey: DtzPageKey; lang: DtzHubLang }
+const { pageKey, lang } = Astro.props;
+const copy = getDtzPage(pageKey, lang);
+const ui = getDtzUi(lang);
+const siteUrl = Astro.site ?? new URL('https://lid-einbuergerung.de');
+const canonicalPath = getPath(dtzPath(pageKey, lang).path);
+const pageUrl = new URL(canonicalPath, siteUrl).href;
+const hubUrl = new URL(getPath(dtzPath('hub', lang).path), siteUrl).href;
+const homeUrl = new URL(getPath(`${lang}/`), siteUrl).href;
+const isHub = pageKey === 'hub';
+const email = 'cfstechmobile@gmail.com';
+const privacyLang = lang === 'de' ? 'de' : 'en';
+
+const guideLinks = DTZ_GUIDE_KEYS.map((key) => {
+  const target = dtzPath(key, lang);
+  return {
+    href: getPath(target.path),
+    label: ui.guideLabels[key],
+    note: target.lang !== lang ? ui.germanOnly : undefined,
+    current: key === pageKey,
+  };
+});
+
+const breadcrumb = [
+  { name: ui.breadcrumbHome, item: homeUrl },
+  { name: ui.breadcrumbDtz, item: hubUrl },
+  ...(isHub ? [] : [{ name: copy.h1, item: pageUrl }]),
+];
+
+const appDescription = 'iPhone app to prepare for the German test for immigrants (DTZ): mock tests, AI grading of handwritten letters on the four official criteria and speaking practice with an AI examiner. Explanations in 11 languages.';
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': isHub ? 'WebPage' : 'Article',
+      '@id': `${pageUrl}#${isHub ? 'webpage' : 'article'}`,
+      ...(isHub ? { name: copy.title } : { headline: copy.h1 }),
+      description: copy.description,
+      url: pageUrl,
+      inLanguage: lang,
+      datePublished: DTZ_PUBLISHED_ISO,
+      dateModified: DTZ_UPDATED_ISO,
+      author: { '@type': 'Person', name: DTZ_APP.developer },
+      about: { '@type': 'Thing', name: 'Deutsch-Test für Zuwanderer (DTZ)' },
+      mentions: { '@id': DTZ_APP.entityId },
+      citation: copy.sources.map((key) => DTZ_SOURCES[key].url),
+      ...(isHub ? { mainEntity: { '@id': DTZ_APP.entityId } } : { mainEntityOfPage: pageUrl }),
+    },
+    dtzMobileAppSchema(appDescription),
+    {
+      '@type': 'FAQPage',
+      '@id': `${pageUrl}#faq`,
+      mainEntity: copy.faq.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: { '@type': 'Answer', text: item.a },
+      })),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${pageUrl}#breadcrumb`,
+      itemListElement: breadcrumb.map((crumb, index) => ({ '@type': 'ListItem', position: index + 1, name: crumb.name, item: crumb.item })),
+    },
+  ],
+};
+const alternateLangs = [...dtzPageLangs(pageKey)];
+---
+
+<Layout
+  title={copy.title}
+  description={copy.description}
+  canonical={canonicalPath}
+  lang={lang}
+  alternateLangs={alternateLangs}
+  jsonLd={schema}
+  imageAlt={DTZ_APP.name}
+  keywords="dtz b1, deutsch test für zuwanderer, dtz prüfung, dtz punkte b1, dtz brief beispiel, dtz sprechen teil 1 2 3, b1 prüfung brief schreiben"
+  ogType={isHub ? 'website' : 'article'}
+  app="dtz"
+>
+  <Header lang={lang} alternateLangs={alternateLangs} />
+  <main class="bg-slate-50 text-slate-800">
+    <section class="border-b border-slate-200 bg-white">
+      <div class="container mx-auto max-w-4xl px-4 pb-8 pt-6 md:pb-10">
+        <nav aria-label="Breadcrumb" class="mb-5 text-sm text-slate-500">
+          <ol class="flex flex-wrap gap-1">
+            {breadcrumb.map((crumb, index) => (
+              <li class="flex gap-1">
+                {index > 0 && <span aria-hidden="true">›</span>}
+                {index < breadcrumb.length - 1
+                  ? <a class="hover:text-emerald-800 hover:underline" href={crumb.item}>{crumb.name}</a>
+                  : <span aria-current="page">{crumb.name}</span>}
+              </li>
+            ))}
+          </ol>
+        </nav>
+        <p class="mb-2 text-xs font-bold uppercase tracking-widest text-emerald-800">{copy.eyebrow}</p>
+        <h1 class="text-3xl font-extrabold tracking-tight text-slate-950 md:text-5xl">{copy.h1}</h1>
+        <p class="mt-5 text-lg leading-relaxed text-slate-700">{copy.answer}</p>
+        <p class="mt-3 text-sm text-slate-500"><time datetime={DTZ_UPDATED_ISO}>{ui.updated}</time></p>
+        <div class="mt-6">
+          <DtzAppCta lang={lang} location={`dtz-${pageKey}`} />
+        </div>
+      </div>
+    </section>
+
+    <section class="container mx-auto max-w-4xl px-4 py-8">
+      <h2 class="text-xl font-bold text-slate-950">{ui.factsTitle}</h2>
+      <ul class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {copy.facts.map((fact) => (
+          <li class="rounded-xl border border-slate-200 bg-white p-4">
+            <strong class="block text-2xl text-emerald-800">{fact.value}</strong>
+            <span class="mt-1 block text-sm leading-snug text-slate-600">{fact.label}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <div class="container mx-auto max-w-4xl space-y-10 px-4 pb-10">
+      {copy.blocks.map((block) => (
+        <section>
+          <h2 class="text-2xl font-extrabold text-slate-950">{block.h2}</h2>
+          {block.paragraphs?.map((paragraph) => <p class="mt-3 leading-relaxed">{paragraph}</p>)}
+          {block.table && (
+            <div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white">
+              <table class="w-full text-start text-sm">
+                <thead class="bg-slate-100 text-slate-900">
+                  <tr>{block.table.head.map((cell) => <th scope="col" class="px-4 py-3 text-start font-bold">{cell}</th>)}</tr>
+                </thead>
+                <tbody>
+                  {block.table.rows.map((row) => (
+                    <tr class="border-t border-slate-200">
+                      {row.map((cell, index) => index === 0
+                        ? <th scope="row" class="px-4 py-3 text-start font-semibold text-slate-900">{cell}</th>
+                        : <td class="px-4 py-3">{cell}</td>)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+          {block.list && (block.ordered
+            ? <ol class="mt-4 list-decimal space-y-2 ps-6 leading-relaxed">{block.list.map((item) => <li>{item}</li>)}</ol>
+            : <ul class="mt-4 list-disc space-y-2 ps-6 leading-relaxed">{block.list.map((item) => <li>{item}</li>)}</ul>)}
+          {block.examples?.map((example) => (
+            <figure class="mt-5 rounded-xl border-s-4 border-emerald-700 bg-white p-5 shadow-sm" lang="de" dir="ltr">
+              <figcaption class="mb-3 text-sm font-bold uppercase tracking-wide text-emerald-800">{example.title}</figcaption>
+              <div class="space-y-2 font-serif text-[1.02rem] leading-relaxed text-slate-900">
+                {example.lines.map((line) => <p>{line}</p>)}
+              </div>
+              {example.note && <p class="mt-4 text-sm text-slate-600">{example.note}</p>}
+            </figure>
+          ))}
+        </section>
+      ))}
+    </div>
+
+    <section class="border-y border-slate-200 bg-white">
+      <div class="container mx-auto max-w-4xl px-4 py-8">
+        <h2 class="text-xl font-bold text-slate-950">{ui.guidesTitle}</h2>
+        <ul class="mt-4 grid gap-3 sm:grid-cols-2">
+          {guideLinks.map((link) => (
+            <li>
+              {link.current
+                ? <span class="block rounded-xl border border-emerald-300 bg-emerald-50 p-4 font-semibold text-emerald-900" aria-current="page">{link.label}</span>
+                : <a class="block rounded-xl border border-slate-200 p-4 font-semibold text-slate-900 hover:border-emerald-400 hover:text-emerald-800" href={link.href}>
+                    {link.label} {link.note && <span class="text-sm font-normal text-slate-500">{link.note}</span>} →
+                  </a>}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <section class="container mx-auto max-w-4xl px-4 py-10">
+      <h2 class="text-2xl font-extrabold text-slate-950">{ui.faqTitle}</h2>
+      <div class="mt-4 space-y-3">
+        {copy.faq.map((item) => (
+          <details class="rounded-xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-bold text-slate-950">{item.q}</summary>
+            <p class="mt-3 leading-relaxed">{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    {isHub && (
+      <section class="container mx-auto max-w-4xl px-4 pb-10">
+        <h2 class="text-xl font-bold text-slate-950">{ui.supportTitle}</h2>
+        <p class="mt-2">{ui.supportText}</p>
+        <ul class="mt-3 space-y-1">
+          <li><a class="font-medium text-emerald-800 hover:underline" href={`mailto:${email}?subject=DTZ%20B1%20Trainer`}>{email}</a></li>
+          <li><a class="text-emerald-800 hover:underline" href={getPath(`${privacyLang}/dtz/datenschutz/`)}>{ui.privacy}</a></li>
+          <li><a class="text-emerald-800 hover:underline" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Apple EULA</a></li>
+          <li><a class="text-emerald-800 hover:underline" href={getPath('de/impressum/')}>Impressum</a></li>
+        </ul>
+      </section>
+    )}
+
+    <section class="border-t border-slate-200 bg-white">
+      <div class="container mx-auto max-w-4xl px-4 py-8 text-sm">
+        <h2 class="text-base font-bold text-slate-950">{ui.sourcesTitle}</h2>
+        <ul class="mt-3 space-y-2">
+          {copy.sources.map((key) => (
+            <li><a class="text-emerald-800 hover:underline" href={DTZ_SOURCES[key].url} target="_blank" rel="noopener noreferrer">{DTZ_SOURCES[key].label} ↗</a></li>
+          ))}
+        </ul>
+        <p class="mt-5 text-slate-500">{ui.disclaimer}</p>
+        <p class="mt-2 text-slate-500">{DTZ_APP.name} · {DTZ_APP.developer} · iPhone</p>
+      </div>
+    </section>
+  </main>
+</Layout>

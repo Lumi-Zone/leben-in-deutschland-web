@@ -1,0 +1,11 @@
+---
+// DTZ sprechen: content in src/data/dtz, template in DtzGuidePage.astro.
+import DtzGuidePage from '../../../components/DtzGuidePage.astro';
+import { dtzPageLangs, type DtzHubLang } from '../../../data/dtz';
+
+export function getStaticPaths() {
+  return dtzPageLangs('sprechen').map((lang) => ({ params: { lang }, props: { lang } }));
+}
+const { lang } = Astro.props as { lang: DtzHubLang };
+---
+<DtzGuidePage pageKey="sprechen" lang={lang} />

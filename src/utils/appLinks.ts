@@ -68,7 +68,7 @@ export interface StoreLinkOptions {
  * secret.
  */
 const DEFAULT_APPLE_PROVIDER_TOKEN = '127350173';
-const APPLE_PROVIDER_TOKEN =
+export const APPLE_PROVIDER_TOKEN =
   (typeof import.meta.env !== 'undefined'
     ? import.meta.env.PUBLIC_APPLE_PROVIDER_TOKEN?.trim()
     : undefined) || DEFAULT_APPLE_PROVIDER_TOKEN;

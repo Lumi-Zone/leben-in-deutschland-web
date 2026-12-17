@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import Header from './Header.astro';
 import ExplainedQuestionPreview from './ExplainedQuestionPreview.astro';
+import DtzCrossLink from './DtzCrossLink.astro';
 import { buildStoreUrls } from '../utils/appLinks';
 import { getPath } from '../utils/navigation';
 import {
@@ -98,6 +99,7 @@ const schema = {
           <div class="mt-6 flex flex-col gap-2">
             {guideLinks.map((guide) => <a class="text-sm font-semibold text-blue-700 hover:underline" href={guide.href}>{guide.label} →</a>)}
           </div>
+          <DtzCrossLink lang={lang} location={`seo-${variant}`} />
         </article>
         <aside class="rounded-2xl border border-emerald-200 bg-emerald-50 p-6">
           <h2 class="text-xl font-bold text-slate-950">{copy.sourceTitle}</h2>
