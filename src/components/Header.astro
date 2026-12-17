@@ -6,31 +6,66 @@ import { getPath } from '../utils/navigation';
 import { getCollection } from 'astro:content';
 import { getBlogLanguages } from '../utils/blogTranslations';
 import type { SupportedLang } from '../types/language';
+import { dtzStoreUrl } from '../utils/dtzApp';
+import { DTZ_GUIDE_KEYS, dtzPath, type DtzGuideKey } from '../data/dtz';
 
 interface Props {
   lang: SupportedLang;
   disableAlternates?: boolean;
   alternateLangs?: string[];
+  /**
+   * Which app the page belongs to. DTZ pages get their own navigation and a
+   * button straight to the DTZ app in the App Store: the default button goes to
+   * /[lang]/app/, which the Einbürgerungstest app claims as a universal link, so
+   * on an iPhone with that app installed it would open the wrong app.
+   */
+  app?: 'lid' | 'dtz';
 }
 
-const { lang, disableAlternates = false, alternateLangs } = Astro.props as Props;
+const { lang, disableAlternates = false, alternateLangs, app = 'lid' } = Astro.props as Props;
 const t = useTranslations(lang as UiLanguage);
 const currentPath = Astro.url.pathname;
-const appDownloadHref = getPath(`${lang}/app`);
+const isDtz = app === 'dtz';
 const blogLanguage = getBlogLanguages(await getCollection('blog')).includes(lang) ? lang : 'de';
 
-const navLinks = [
-  { href: getPath(`${lang}/frage/1`), label: t('home.start_quiz'), destination: 'questions' },
-  { href: getPath(`${lang}/exam`), label: t('features.exam.title'), destination: 'exam' },
-  { href: getPath(`${lang}/support`), label: t('nav.support'), destination: 'support' },
-  { href: getPath(`${blogLanguage}/blog`), label: t('nav.blog'), destination: 'blog', featured: true },
-];
+type DtzHeaderCopy = { cta: string; nav: Record<DtzGuideKey, string> };
+const DTZ_HEADER_COPY: Record<string, DtzHeaderCopy> = {
+  de: { cta: 'DTZ-App laden', nav: { pruefung: 'Ablauf', punkte: 'Punkte', brief: 'Brief', sprechen: 'Sprechen' } },
+  en: { cta: 'Get the DTZ app', nav: { pruefung: 'Exam', punkte: 'Scores', brief: 'Letter', sprechen: 'Speaking' } },
+  tr: { cta: 'DTZ uygulamasını indir', nav: { pruefung: 'Sınav', punkte: 'Puanlar', brief: 'Mektup', sprechen: 'Konuşma' } },
+  ar: { cta: 'حمّل تطبيق DTZ', nav: { pruefung: 'الامتحان', punkte: 'النقاط', brief: 'الرسالة', sprechen: 'المحادثة' } },
+  ua: { cta: 'Завантажити застосунок DTZ', nav: { pruefung: 'Іспит', punkte: 'Бали', brief: 'Лист', sprechen: 'Говоріння' } },
+  ru: { cta: 'Скачать приложение DTZ', nav: { pruefung: 'Экзамен', punkte: 'Баллы', brief: 'Письмо', sprechen: 'Устная часть' } },
+  fa: { cta: 'دانلود اپ DTZ', nav: { pruefung: 'امتحان', punkte: 'امتیازها', brief: 'نامه', sprechen: 'گفتار' } },
+};
+const dtzCopy = DTZ_HEADER_COPY[lang] ?? DTZ_HEADER_COPY.en;
 
-const isActive = (href: string) => {
+const appCta = isDtz
+  ? { href: dtzStoreUrl('web_dtz_header'), label: dtzCopy.cta, event: 'dtz-app-store-click', external: true }
+  : { href: getPath(`${lang}/app`), label: t('question.practice_app'), event: 'app-page-opened', external: false };
+
+type NavLink = { href: string; label: string; destination: string; featured?: boolean; exact?: boolean };
+const navLinks: NavLink[] = isDtz
+  ? [
+      { href: getPath(dtzPath('hub', lang).path), label: 'DTZ B1', destination: 'dtz-hub', exact: true },
+      ...DTZ_GUIDE_KEYS.map((key) => ({
+        href: getPath(dtzPath(key, lang).path),
+        label: dtzCopy.nav[key],
+        destination: `dtz-${key}`,
+      })),
+    ]
+  : [
+      { href: getPath(`${lang}/frage/1`), label: t('home.start_quiz'), destination: 'questions' },
+      { href: getPath(`${lang}/exam`), label: t('features.exam.title'), destination: 'exam' },
+      { href: getPath(`${lang}/support`), label: t('nav.support'), destination: 'support' },
+      { href: getPath(`${blogLanguage}/blog`), label: t('nav.blog'), destination: 'blog', featured: true },
+    ];
+
+const isActive = (href: string, exact = false) => {
   const path = currentPath.replace(/\/+$/, '');
   const target = href.replace(/\/+$/, '');
   const home = getPath(`${lang}/`).replace(/\/+$/, '');
-  return path === target || (target !== home && path.startsWith(`${target}/`));
+  return path === target || (!exact && target !== home && path.startsWith(`${target}/`));
 };
 ---
 
@@ -53,17 +88,17 @@ const isActive = (href: string) => {
           {navLinks.map((link) => (
             <a
               href={link.href}
-              aria-current={isActive(link.href) ? 'page' : undefined}
+              aria-current={isActive(link.href, link.exact) ? 'page' : undefined}
               data-umami-event="nav-link-click"
               data-umami-event-location="desktop-header"
               data-umami-event-destination={link.destination}
               data-umami-event-lang={lang}
               class={`px-2.5 py-2 rounded-lg whitespace-nowrap transition-colors ${
                 link.featured
-                  ? isActive(link.href)
+                  ? isActive(link.href, link.exact)
                     ? 'text-white bg-gradient-to-r from-blue-700 to-cyan-600 shadow-sm'
                     : 'text-blue-700 bg-blue-50 border border-blue-200 hover:bg-blue-100'
-                  : isActive(link.href)
+                  : isActive(link.href, link.exact)
                     ? 'text-blue-700 bg-blue-50'
                     : 'hover:text-blue-600 hover:bg-gray-50'
               }`}
@@ -75,13 +110,15 @@ const isActive = (href: string) => {
 
       <div class="header-actions flex items-center gap-2.5">
         <a
-          href={appDownloadHref}
-          data-umami-event="app-page-opened"
+          href={appCta.href}
+          target={appCta.external ? '_blank' : undefined}
+          rel={appCta.external ? 'noopener noreferrer' : undefined}
+          data-umami-event={appCta.event}
           data-umami-event-location="desktop-header"
           data-umami-event-lang={lang}
           class="hidden sm:inline-flex items-center rounded-xl border border-[#302821] bg-[#3f352c] px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-[#2f2822] hover:shadow-md"
         >
-          {t('question.practice_app')}
+          {appCta.label}
         </a>
         <LanguageSwitcher lang={lang} disableAlternates={disableAlternates} alternateLangs={alternateLangs} />
         <button
@@ -130,28 +167,30 @@ const isActive = (href: string) => {
 
     <div class="px-4 py-5 space-y-2">
       <a
-        href={appDownloadHref}
-        data-umami-event="app-page-opened"
+        href={appCta.href}
+        target={appCta.external ? '_blank' : undefined}
+        rel={appCta.external ? 'noopener noreferrer' : undefined}
+        data-umami-event={appCta.event}
         data-umami-event-location="mobile-drawer"
         data-umami-event-lang={lang}
         class="block rounded-xl border border-[#302821] bg-[#3f352c] px-4 py-3 font-semibold text-white shadow-sm transition-colors hover:bg-[#2f2822]"
       >
-        {t('question.practice_app')}
+        {appCta.label}
       </a>
       {navLinks.map((link) => (
         <a
           href={link.href}
-          aria-current={isActive(link.href) ? 'page' : undefined}
+          aria-current={isActive(link.href, link.exact) ? 'page' : undefined}
           data-umami-event="nav-link-click"
           data-umami-event-location="mobile-drawer"
           data-umami-event-destination={link.destination}
           data-umami-event-lang={lang}
           class={`block px-4 py-3 rounded-xl font-medium transition-colors ${
             link.featured
-              ? isActive(link.href)
+              ? isActive(link.href, link.exact)
                 ? 'text-white bg-gradient-to-r from-blue-700 to-cyan-600'
                 : 'text-blue-700 bg-blue-50 border border-blue-200 hover:bg-blue-100'
-              : isActive(link.href)
+              : isActive(link.href, link.exact)
                 ? 'text-blue-700 bg-blue-50'
                 : 'text-gray-700 hover:text-blue-600 hover:bg-gray-50'
           }`}

@@ -27,7 +27,7 @@ export const DTZ_APP = {
  * Einbürgerungstest app). Tokens stay coarse on purpose: Apple hides campaigns
  * with fewer than five installs.
  */
-export type DtzChannel = 'web_dtz_badge' | 'web_dtz_qr' | 'web_dtz_banner';
+export type DtzChannel = 'web_dtz_badge' | 'web_dtz_qr' | 'web_dtz_banner' | 'web_dtz_header';
 
 export function dtzStoreUrl(channel: DtzChannel): string {
   const params = new URLSearchParams({ ct: channel });
