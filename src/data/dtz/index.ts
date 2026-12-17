@@ -2,9 +2,9 @@ import * as de from './de';
 import * as en from './en';
 import * as tr from './tr';
 import * as hubs from './hubs';
+import * as vorbereitung from './vorbereitung';
 import {
-  DTZ_GUIDE_LANGS,
-  DTZ_HUB_LANGS,
+  DTZ_PAGE_LANGS,
   DTZ_SLUGS,
   type DtzHubLang,
   type DtzPageCopy,
@@ -25,13 +25,14 @@ export function getDtzUi(lang: DtzHubLang): DtzUiCopy {
 
 export function getDtzPage(key: DtzPageKey, lang: DtzHubLang): DtzPageCopy {
   if (key === 'hub') return isFull(lang) ? full[lang].hub : hubs[lang as HubOnlyLang].hub;
+  if (key === 'vorbereitung') return vorbereitung[lang];
   if (!isFull(lang)) throw new Error(`DTZ guide ${key} has no ${lang} version`);
   return full[lang].guides[key];
 }
 
 /** Languages a DTZ page exists in: drives getStaticPaths and hreflang. */
 export function dtzPageLangs(key: DtzPageKey): readonly DtzHubLang[] {
-  return key === 'hub' ? DTZ_HUB_LANGS : DTZ_GUIDE_LANGS;
+  return DTZ_PAGE_LANGS[key];
 }
 
 /** Path of a DTZ page, falling back to German where a guide is not translated. */

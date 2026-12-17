@@ -21,6 +21,16 @@ export const DTZ_GUIDE_LANGS = ['de', 'en', 'tr'] as const satisfies readonly Su
 export type DtzHubLang = (typeof DTZ_HUB_LANGS)[number];
 export type DtzGuideLang = (typeof DTZ_GUIDE_LANGS)[number];
 
+/** Languages each page exists in. The study plan is the one guide translated into every hub language. */
+export const DTZ_PAGE_LANGS: Record<DtzPageKey, readonly DtzHubLang[]> = {
+  hub: DTZ_HUB_LANGS,
+  vorbereitung: DTZ_HUB_LANGS,
+  pruefung: DTZ_GUIDE_LANGS,
+  punkte: DTZ_GUIDE_LANGS,
+  brief: DTZ_GUIDE_LANGS,
+  sprechen: DTZ_GUIDE_LANGS,
+};
+
 export interface DtzBlock {
   h2: string;
   paragraphs?: string[];

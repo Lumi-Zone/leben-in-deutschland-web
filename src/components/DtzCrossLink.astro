@@ -2,7 +2,7 @@
 // Cross-link from Einbürgerungstest content to the DTZ section: naturalisation
 // also needs German at B1, so the audience is the same.
 import { getPath } from '../utils/navigation';
-import { DTZ_GUIDE_LANGS, DTZ_HUB_LANGS } from '../data/dtz/types';
+import { DTZ_HUB_LANGS, DTZ_PAGE_LANGS } from '../data/dtz/types';
 import type { SupportedLang } from '../types/language';
 
 interface Props {
@@ -28,8 +28,12 @@ const studyPlan: Record<string, { text: string; cta: string }> = {
   de: { text: 'Für den Deutsch-Test für Zuwanderer (DTZ) gibt es einen eigenen Lernplan: 8 Wochen, mit Tipps für Sprechen, Brief, Hören und Lesen und kostenlosen Übungssätzen.', cta: 'Zum DTZ-Lernplan' },
   en: { text: 'There is a dedicated study plan for the DTZ (German test for immigrants): 8 weeks, with tips for speaking, the letter, listening and reading, plus free practice tests.', cta: 'See the DTZ study plan' },
   tr: { text: 'DTZ (göçmenler için Almanca sınavı) için ayrı bir çalışma planı var: 8 hafta, Sprechen, mektup, Hören ve Lesen ipuçları ve ücretsiz deneme setleriyle.', cta: 'DTZ çalışma planına git' },
+  ar: { text: 'لامتحان DTZ خطة دراسة خاصة: 8 أسابيع مع نصائح للمحادثة والرسالة والاستماع والقراءة ونماذج امتحان مجانية.', cta: 'خطة الدراسة لامتحان DTZ' },
+  ua: { text: 'Для іспиту DTZ є окремий план навчання: 8 тижнів, поради для говоріння, листа, аудіювання й читання та безкоштовні пробні тести.', cta: 'План навчання до DTZ' },
+  ru: { text: 'Для экзамена DTZ есть отдельный план подготовки: 8 недель, советы для устной части, письма, аудирования и чтения и бесплатные пробные тесты.', cta: 'План подготовки к DTZ' },
+  fa: { text: 'برای امتحان DTZ یک برنامهٔ مطالعهٔ جداگانه هست: ۸ هفته، با نکته‌هایی برای گفتار، نامه، شنیدن و خواندن و آزمون‌های تمرینی رایگان.', cta: 'برنامهٔ مطالعهٔ DTZ' },
 };
-const useStudyPlan = guide === 'vorbereitung' && (DTZ_GUIDE_LANGS as readonly string[]).includes(lang);
+const useStudyPlan = guide === 'vorbereitung' && (DTZ_PAGE_LANGS.vorbereitung as readonly string[]).includes(lang);
 const t = useStudyPlan ? { ...copy[lang], ...studyPlan[lang] } : copy[target];
 const href = useStudyPlan ? `${lang}/dtz/vorbereitung/` : `${target}/dtz/`;
 ---
