@@ -1,0 +1,161 @@
+---
+// iPhone/iPad-only bar at the bottom of DTZ pages. It appears once the visitor has
+// scrolled past the first App Store call to action, stays out of the way while
+// another one is on screen, and is not shown while the site's own top banner is
+// (in-app browsers), so a visitor never sees two install prompts at once.
+// Also reveals the "iPhone only" notes for Android visitors.
+import { getPath } from '../utils/navigation';
+import { DTZ_APP, dtzStoreUrl } from '../utils/dtzApp';
+import type { DtzProductPage } from '../data/dtz/appStore';
+import type { SupportedLang } from '../types/language';
+
+interface Props {
+  lang: SupportedLang;
+  location: string;
+  productPage: DtzProductPage;
+}
+
+const { lang, location, productPage } = Astro.props;
+const copy: Record<string, { sub: string; get: string; close: string }> = {
+  de: { sub: 'Kostenlos im App Store', get: 'Laden', close: 'Schließen' },
+  en: { sub: 'Free on the App Store', get: 'Get', close: 'Close' },
+  tr: { sub: 'App Store’da ücretsiz', get: 'İndir', close: 'Kapat' },
+  ar: { sub: 'مجانًا في App Store', get: 'تحميل', close: 'إغلاق' },
+  ua: { sub: 'Безкоштовно в App Store', get: 'Завантажити', close: 'Закрити' },
+  ru: { sub: 'Бесплатно в App Store', get: 'Загрузить', close: 'Закрыть' },
+  fa: { sub: 'رایگان در App Store', get: 'دانلود', close: 'بستن' },
+};
+const t = copy[lang] ?? copy.en;
+const storeUrl = dtzStoreUrl('web_dtz_sticky', productPage);
+---
+
+<div class="dtz-sticky" data-dtz-sticky hidden>
+  <img src={getPath(DTZ_APP.icon)} alt="" width="40" height="40" class="dtz-sticky-icon" loading="lazy" decoding="async" />
+  <div class="dtz-sticky-text">
+    <p class="dtz-sticky-name">{DTZ_APP.name}</p>
+    <p class="dtz-sticky-sub">{t.sub}</p>
+  </div>
+  <a
+    href={storeUrl}
+    class="dtz-sticky-get"
+    target="_blank"
+    rel="noopener noreferrer"
+    data-umami-event="dtz-app-store-click"
+    data-umami-event-location={`${location}-sticky`}
+    data-umami-event-channel="sticky"
+    data-umami-event-lang={lang}
+  >{t.get}</a>
+  <button type="button" class="dtz-sticky-close" aria-label={t.close} data-dtz-sticky-close>×</button>
+</div>
+
+<script is:inline>
+  (() => {
+    const ua = navigator.userAgent || '';
+    if (/android/i.test(ua)) {
+      document.querySelectorAll('[data-dtz-android-note]').forEach((note) => { note.hidden = false; });
+      return;
+    }
+    const isIOS = /iPad|iPhone|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    const bar = document.querySelector('[data-dtz-sticky]');
+    if (!isIOS || !bar || !('IntersectionObserver' in window)) return;
+    const KEY = 'dtz-sticky-closed';
+    try { if (sessionStorage.getItem(KEY)) return; } catch { /* storage blocked: still show */ }
+
+    const ctas = Array.from(document.querySelectorAll('[data-dtz-cta]'));
+    const firstCta = ctas[0];
+    const topBanner = document.getElementById('smart-app-banner');
+    const visible = new Set();
+    let pastFirst = false;
+    let closed = false;
+
+    const update = () => {
+      const show = !closed && pastFirst && visible.size === 0 && (!topBanner || topBanner.hidden);
+      bar.hidden = !show;
+      document.body.classList.toggle('dtz-sticky-open', show);
+    };
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) visible.add(entry.target);
+        else visible.delete(entry.target);
+        // "Past" the first CTA means it has left the viewport upwards.
+        if (entry.target === firstCta) pastFirst = !entry.isIntersecting && entry.boundingClientRect.top < 0;
+      }
+      update();
+    });
+    ctas.forEach((cta) => observer.observe(cta));
+    if (!firstCta) { pastFirst = true; update(); }
+
+    bar.querySelector('[data-dtz-sticky-close]')?.addEventListener('click', () => {
+      closed = true;
+      update();
+      try { sessionStorage.setItem(KEY, '1'); } catch { /* no-op */ }
+      try { window.umami?.track?.('dtz-sticky-dismissed', { lang: document.documentElement.lang }); } catch { /* no-op */ }
+    });
+  })();
+</script>
+
+<style>
+  .dtz-sticky {
+    position: fixed;
+    inset-inline: 0;
+    bottom: 0;
+    z-index: 45;
+    display: flex;
+    gap: 0.65rem;
+    align-items: center;
+    padding: 0.6rem 0.75rem calc(0.6rem + env(safe-area-inset-bottom));
+    border-top: 1px solid #b9d8cc;
+    background: rgba(255, 255, 255, 0.97);
+    box-shadow: 0 -6px 20px rgba(16, 35, 29, 0.12);
+    backdrop-filter: blur(8px);
+  }
+  .dtz-sticky[hidden] {
+    display: none;
+  }
+  .dtz-sticky-icon {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 9px;
+  }
+  .dtz-sticky-text {
+    min-width: 0;
+    flex: 1;
+  }
+  .dtz-sticky-name {
+    margin: 0;
+    overflow: hidden;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #10231d;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  .dtz-sticky-sub {
+    margin: 0;
+    font-size: 0.75rem;
+    color: #5b716b;
+  }
+  .dtz-sticky-get {
+    flex-shrink: 0;
+    padding: 0.5rem 1.1rem;
+    border-radius: 999px;
+    background: #0a7aff;
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 700;
+  }
+  .dtz-sticky-close {
+    flex-shrink: 0;
+    width: 2rem;
+    height: 2rem;
+    border: 0;
+    background: transparent;
+    color: #5b716b;
+    font-size: 1.4rem;
+    line-height: 1;
+  }
+  :global(body.dtz-sticky-open) {
+    padding-bottom: calc(4.25rem + env(safe-area-inset-bottom));
+  }
+</style>

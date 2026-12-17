@@ -6,6 +6,7 @@ import { getSeoLanguageMeta, serializeJsonLd } from '../utils/seo';
 import { ANDROID_PACKAGE_ID, APP_STORE_URL, IOS_APP_ID, MOBILE_APP_NAME, PLAY_STORE_URL, buildStoreUrls } from '../utils/appLinks';
 import { FACEBOOK_URL } from '../utils/social';
 import { DTZ_APP, dtzStoreUrl } from '../utils/dtzApp';
+import type { DtzProductPage } from '../data/dtz/appStore';
 
 interface Props {
   title: string;
@@ -31,6 +32,8 @@ interface Props {
   nextHref?: string;
   /** Which of the two apps this page promotes. DTZ pages are iOS-only. */
   app?: 'lid' | 'dtz';
+  /** DTZ pages: the App Store product page the banner opens (see DTZ_PAGE_PRODUCT_PAGE). */
+  dtzProductPage?: DtzProductPage;
 }
 
 const {
@@ -56,6 +59,7 @@ const {
 	prevHref,
 	nextHref,
 	app = 'lid',
+	dtzProductPage,
 } = Astro.props;
 const siteUrl = Astro.site || 'https://lid-einbuergerung.de';
 const currentPath = Astro.url.pathname;
@@ -113,7 +117,7 @@ const umamiDomains = import.meta.env.PUBLIC_UMAMI_DOMAINS?.trim() || 'lid-einbue
 const bannerTranslate = useTranslations(lang as Parameters<typeof useTranslations>[0]);
 const isDtz = app === 'dtz';
 const bannerStore = isDtz
-	? { ios: dtzStoreUrl('web_dtz_banner'), android: '' }
+	? { ios: dtzStoreUrl('web_dtz_banner', dtzProductPage), android: '' }
 	: buildStoreUrls({ source: 'smart-banner', lang });
 const bannerAppName = isDtz ? DTZ_APP.name : MOBILE_APP_NAME;
 const bannerSubtitle = isDtz ? DTZ_APP.developer : 'Lumi-Zone';
@@ -254,7 +258,7 @@ const bannerDismissLabel = bannerTranslate('banner.dismiss');
 			<slot />
 		</div>
 
-		<script is:inline define:vars={{ iosStoreUrl: bannerStore.ios, androidStoreUrl: bannerStore.android }}>
+		<script is:inline define:vars={{ iosStoreUrl: bannerStore.ios, androidStoreUrl: bannerStore.android, bannerApp: app }}>
 			(() => {
 				const banner = document.getElementById('smart-app-banner');
 				const closeButton = document.getElementById('smart-banner-close');
@@ -299,13 +303,15 @@ const bannerDismissLabel = bannerTranslate('banner.dismiss');
 
 				// A dismissal silences the banner for 30 days rather than forever, so a
 				// visitor returning months later is still offered the app.
-				const DISMISS_KEY = 'smart-banner-dismissed-at';
+				// Each app has its own key: closing the Einbürgerungstest banner must not
+				// silence the DTZ banner for 30 days, and the other way round.
+				const DISMISS_KEY = bannerApp === 'dtz' ? 'dtz-smart-banner-dismissed-at' : 'smart-banner-dismissed-at';
 				const DISMISS_DAYS = 30;
 				let dismissedAt = 0;
 				try {
 					const stored = localStorage.getItem(DISMISS_KEY);
 					// Migrate the previous boolean flag so existing dismissals are honoured.
-					if (stored === null && localStorage.getItem('smart-banner-closed') === 'true') {
+					if (stored === null && bannerApp !== 'dtz' && localStorage.getItem('smart-banner-closed') === 'true') {
 						dismissedAt = Date.now();
 						localStorage.setItem(DISMISS_KEY, String(dismissedAt));
 						localStorage.removeItem('smart-banner-closed');
@@ -325,17 +331,17 @@ const bannerDismissLabel = bannerTranslate('banner.dismiss');
 				// 30 minutes. Storage failure skips this optional impression event.
 				// Store clicks are still recorded on every deliberate click below.
 				try {
-					const shownKey = `smart-banner-shown-at:${platform}:${context}`;
+					const shownKey = `smart-banner-shown-at:${bannerApp}:${platform}:${context}`;
 					const lastShown = Number(sessionStorage.getItem(shownKey)) || 0;
 					if (Date.now() - lastShown >= 30 * 60 * 1000 && typeof window.umami?.track === 'function') {
 						sessionStorage.setItem(shownKey, String(Date.now()));
-						track('smart-banner-shown', { platform, context });
+						track('smart-banner-shown', { platform, context, app: bannerApp });
 					}
 				} catch { /* Optional impressions must not consume quota on every page. */ }
 
 				closeButton.addEventListener('click', () => {
 					banner.hidden = true;
-					track('smart-banner-dismissed', { platform, context });
+					track('smart-banner-dismissed', { platform, context, app: bannerApp });
 					try {
 						localStorage.setItem(DISMISS_KEY, String(Date.now()));
 					} catch {
@@ -344,7 +350,7 @@ const bannerDismissLabel = bannerTranslate('banner.dismiss');
 				});
 
 				openLink.addEventListener('click', () => {
-					track(isAndroid ? 'play-store-click' : 'app-store-click', {
+					track(bannerApp === 'dtz' ? 'dtz-app-store-click' : isAndroid ? 'play-store-click' : 'app-store-click', {
 						location: 'smart-banner',
 						platform,
 						context,

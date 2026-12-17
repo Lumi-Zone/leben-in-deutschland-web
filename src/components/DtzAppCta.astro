@@ -5,15 +5,18 @@
 import { renderQrSvg } from '../utils/qrcode';
 import { getPath } from '../utils/navigation';
 import { DTZ_APP, dtzBadge, dtzStoreUrl } from '../utils/dtzApp';
+import { DTZ_PRODUCT_PAGES, DTZ_STORE_LOCALE, type DtzProductPage } from '../data/dtz/appStore';
 import type { SupportedLang } from '../types/language';
 
 interface Props {
   lang: SupportedLang;
   /** Which page the CTA sits on; reaches Umami only (Apple's token stays per channel). */
   location: string;
+  /** App Store product page to open; its first caption and promotional text become the copy. */
+  productPage?: DtzProductPage;
 }
 
-const { lang, location } = Astro.props;
+const { lang, location, productPage } = Astro.props;
 
 type CtaCopy = { title: string; text: string; qr: string; qrHint: string; badgeAlt: string };
 const allCopy: Record<string, CtaCopy> = {
@@ -25,15 +28,32 @@ const allCopy: Record<string, CtaCopy> = {
   ru: { title: 'Оцените своё письмо в приложении', text: 'Напишите письмо для DTZ на бумаге, сфотографируйте его и получите оценку по четырём критериям экзамена. Первая оценка бесплатна.', qr: 'Отсканируйте с iPhone', qrHint: 'Открывает приложение в App Store.', badgeAlt: 'Загрузите в App Store' },
   fa: { title: 'نامه‌ات را در اپ ارزیابی کن', text: 'نامهٔ DTZ را روی کاغذ بنویس، از آن عکس بگیر و بر اساس چهار معیار امتحان ارزیابی بگیر. اولین ارزیابی رایگان است.', qr: 'با iPhone اسکن کن', qrHint: 'اپ را در App Store باز می‌کند.', badgeAlt: 'Download on the App Store' },
 };
-const t = allCopy[lang] ?? allCopy.en;
+const base = allCopy[lang] ?? allCopy.en;
+// The product page copy is the same text the visitor then sees in the App Store.
+// Persian has no store locale, so it keeps its own copy instead of English.
+const storeCopy = productPage && lang !== 'fa'
+  ? DTZ_PRODUCT_PAGES[productPage].locales[DTZ_STORE_LOCALE[lang] ?? 'en-GB']
+  : undefined;
+const t = storeCopy ? { ...base, title: storeCopy.headlines[0], text: storeCopy.promo } : base;
+
+/** The app is iOS-only: Android visitors are told so instead of landing in a store they cannot use. */
+const androidNote: Record<string, string> = {
+  de: 'Die App gibt es bisher nur für iPhone.',
+  en: 'The app is only available for iPhone so far.',
+  tr: 'Uygulama şimdilik yalnızca iPhone için var.',
+  ar: 'التطبيق متاح حاليًا لأجهزة iPhone فقط.',
+  ua: 'Поки що застосунок доступний лише для iPhone.',
+  ru: 'Пока приложение доступно только для iPhone.',
+  fa: 'این اپ فعلاً فقط برای iPhone موجود است.',
+};
 
 const badge = dtzBadge(lang);
-const badgeUrl = dtzStoreUrl('web_dtz_badge');
-const qrUrl = dtzStoreUrl('web_dtz_qr');
+const badgeUrl = dtzStoreUrl('web_dtz_badge', productPage);
+const qrUrl = dtzStoreUrl('web_dtz_qr', productPage);
 const qrSvg = renderQrSvg(qrUrl, { title: t.qr, dark: '#10231d', light: '#ffffff' });
 ---
 
-<aside class="dtz-cta" aria-label={DTZ_APP.name}>
+<aside class="dtz-cta" aria-label={DTZ_APP.name} data-dtz-cta>
   <div class="dtz-cta-main">
     <img src={getPath(DTZ_APP.icon)} alt="" width="56" height="56" class="dtz-cta-icon" loading="lazy" decoding="async" />
     <div>
@@ -52,6 +72,7 @@ const qrSvg = renderQrSvg(qrUrl, { title: t.qr, dark: '#10231d', light: '#ffffff
       >
         <img src={getPath(badge.src)} alt={t.badgeAlt} width={Math.round(badge.width * 1.2)} height="48" loading="lazy" decoding="async" />
       </a>
+      <p class="dtz-cta-android" data-dtz-android-note hidden>{androidNote[lang] ?? androidNote.en}</p>
     </div>
   </div>
   <div class="dtz-cta-qr" data-qr-target={qrUrl}>
@@ -144,6 +165,12 @@ const qrSvg = renderQrSvg(qrUrl, { title: t.qr, dark: '#10231d', light: '#ffffff
     margin: 0.5rem 0 0;
     font-size: 0.85rem;
     font-weight: 700;
+  }
+  .dtz-cta-android {
+    margin: 0.5rem 0 0;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #8a4b12;
   }
   .dtz-cta-qr-hint {
     margin: 0.15rem 0 0;

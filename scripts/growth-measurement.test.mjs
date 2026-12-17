@@ -112,19 +112,19 @@ const bannerScript = [...layout.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)]
   .map((match) => match[1]).find((script) => script.includes("const banner = document.getElementById('smart-app-banner')"));
 assert.ok(bannerScript, 'expected the real banner implementation');
 
-function bannerFixture(storageFails = false) {
+function bannerFixture(storageFails = false, { app = 'lid', userAgent = 'Mozilla/5.0 (Linux; Android 14) Chrome/130 Safari/537.36', iosStoreUrl = 'https://apps.apple.com/app/id6723899981', androidStoreUrl = 'https://play.google.com/store/apps/details?id=com.einbuergerungapp' } = {}) {
   const events = [], listeners = {}, storage = new Map();
   let now = 1_800_000_000_000;
   const storageApi = { getItem: (key) => { if (storageFails) throw new Error('blocked'); return storage.get(key) ?? null; }, setItem: (key, value) => storage.set(key, value), removeItem: (key) => storage.delete(key) };
   const elements = Object.fromEntries(['smart-app-banner', 'smart-banner-close', 'smart-banner-open'].map((id) => [id, { hidden: true, addEventListener: (name, callback) => { listeners[`${id}:${name}`] = callback; } }]));
   const context = vm.createContext({
     document: { getElementById: (id) => elements[id] },
-    navigator: { userAgent: 'Mozilla/5.0 (Linux; Android 14) Chrome/130 Safari/537.36', maxTouchPoints: 1 },
+    navigator: { userAgent, maxTouchPoints: 1 },
     window: { umami: { track: (name, data) => events.push({ name, data }) } },
     localStorage: storageApi, sessionStorage: storageApi,
-    Date: { now: () => now }, iosStoreUrl: 'https://apps.apple.com/app/id6723899981', androidStoreUrl: 'https://play.google.com/store/apps/details?id=com.einbuergerungapp',
+    Date: { now: () => now }, iosStoreUrl, androidStoreUrl, bannerApp: app,
   });
-  return { events, elements, render: () => vm.runInContext(bannerScript, context), click: () => listeners['smart-banner-open:click'](), later: () => { now += 30 * 60 * 1000; } };
+  return { events, elements, storage, dismiss: () => listeners['smart-banner-close:click'](), render: () => vm.runInContext(bannerScript, context), click: () => listeners['smart-banner-open:click'](), later: () => { now += 30 * 60 * 1000; } };
 }
 
 test('100 question-page banner renders cost one impression, with deliberate store clicks preserved', () => {
@@ -145,4 +145,24 @@ test('blocked browser storage skips optional impressions while preserving banner
   assert.equal(f.events.filter((event) => event.name === 'play-store-click').length, 1);
   assert.equal(f.elements['smart-app-banner'].hidden, false);
   assert.match(f.elements['smart-banner-open'].href, /play.google.com/);
+});
+
+test('DTZ banner keeps its own dismissal and reports DTZ store clicks', () => {
+  const instagramIphone = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148 Instagram 350.0';
+  const dtz = bannerFixture(false, { app: 'dtz', userAgent: instagramIphone, iosStoreUrl: 'https://apps.apple.com/app/id6844712332?ct=web_dtz_banner', androidStoreUrl: '' });
+  // A dismissal of the Einbürgerungstest banner (old and new format) must not hide the DTZ one.
+  dtz.storage.set('smart-banner-dismissed-at', String(Date.now()));
+  dtz.storage.set('smart-banner-closed', 'true');
+  dtz.render();
+  assert.equal(dtz.elements['smart-app-banner'].hidden, false);
+  assert.match(dtz.elements['smart-banner-open'].href, /id6844712332/);
+  dtz.click();
+  assert.equal(dtz.events.filter((event) => event.name === 'dtz-app-store-click').length, 1);
+  assert.equal(dtz.events.filter((event) => event.name === 'app-store-click').length, 0);
+  dtz.dismiss();
+  assert.ok(dtz.storage.get('dtz-smart-banner-dismissed-at'));
+
+  const android = bannerFixture(false, { app: 'dtz', androidStoreUrl: '' });
+  android.render();
+  assert.equal(android.elements['smart-app-banner'].hidden, true, 'the iOS-only DTZ app shows Android visitors no banner');
 });

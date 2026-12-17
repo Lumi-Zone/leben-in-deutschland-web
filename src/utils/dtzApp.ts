@@ -1,6 +1,8 @@
 import { APPLE_PROVIDER_TOKEN } from './appLinks';
 import { SITE_ORIGIN } from './siteIdentity';
 import type { SupportedLang } from '../types/language';
+import type { DtzPageKey } from '../data/dtz/types';
+import { DTZ_PRODUCT_PAGES, type DtzProductPage } from '../data/dtz/appStore';
 
 /**
  * Identity of the second iOS app, "DTZ B1 Prüfung: AI Trainer". Every DTZ page,
@@ -27,10 +29,26 @@ export const DTZ_APP = {
  * Einbürgerungstest app). Tokens stay coarse on purpose: Apple hides campaigns
  * with fewer than five installs.
  */
-export type DtzChannel = 'web_dtz_badge' | 'web_dtz_qr' | 'web_dtz_banner' | 'web_dtz_header';
+export type DtzChannel = 'web_dtz_badge' | 'web_dtz_qr' | 'web_dtz_banner' | 'web_dtz_header' | 'web_dtz_sticky';
 
-export function dtzStoreUrl(channel: DtzChannel): string {
+/**
+ * Custom Product Page each DTZ page sends visitors to, so the App Store opens on
+ * screenshots about the topic they were just reading. App Store Connect reports
+ * installs per product page, which gives page-level attribution without making
+ * the `ct` token finer. An unapproved or removed page falls back to the default
+ * listing on Apple's side.
+ */
+export const DTZ_PAGE_PRODUCT_PAGE: Record<DtzPageKey, DtzProductPage> = {
+  hub: 'integration',
+  pruefung: 'modelltest',
+  punkte: 'modelltest',
+  brief: 'brief',
+  sprechen: 'sprechen',
+};
+
+export function dtzStoreUrl(channel: DtzChannel, productPage?: DtzProductPage): string {
   const params = new URLSearchParams({ ct: channel });
+  if (productPage) params.set('ppid', DTZ_PRODUCT_PAGES[productPage].ppid);
   // Same App Store Connect account as the LiD app (seller "Mehmet Karakaya"),
   // so the provider token is shared.
   if (APPLE_PROVIDER_TOKEN) params.set('pt', APPLE_PROVIDER_TOKEN);

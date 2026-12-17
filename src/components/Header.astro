@@ -8,6 +8,7 @@ import { getBlogLanguages } from '../utils/blogTranslations';
 import type { SupportedLang } from '../types/language';
 import { dtzStoreUrl } from '../utils/dtzApp';
 import { DTZ_GUIDE_KEYS, dtzPath, type DtzGuideKey } from '../data/dtz';
+import type { DtzProductPage } from '../data/dtz/appStore';
 
 interface Props {
   lang: SupportedLang;
@@ -20,9 +21,11 @@ interface Props {
    * on an iPhone with that app installed it would open the wrong app.
    */
   app?: 'lid' | 'dtz';
+  /** DTZ pages: the App Store product page the button opens. */
+  dtzProductPage?: DtzProductPage;
 }
 
-const { lang, disableAlternates = false, alternateLangs, app = 'lid' } = Astro.props as Props;
+const { lang, disableAlternates = false, alternateLangs, app = 'lid', dtzProductPage } = Astro.props as Props;
 const t = useTranslations(lang as UiLanguage);
 const currentPath = Astro.url.pathname;
 const isDtz = app === 'dtz';
@@ -41,7 +44,7 @@ const DTZ_HEADER_COPY: Record<string, DtzHeaderCopy> = {
 const dtzCopy = DTZ_HEADER_COPY[lang] ?? DTZ_HEADER_COPY.en;
 
 const appCta = isDtz
-  ? { href: dtzStoreUrl('web_dtz_header'), label: dtzCopy.cta, event: 'dtz-app-store-click', external: true }
+  ? { href: dtzStoreUrl('web_dtz_header', dtzProductPage), label: dtzCopy.cta, event: 'dtz-app-store-click', external: true }
   : { href: getPath(`${lang}/app`), label: t('question.practice_app'), event: 'app-page-opened', external: false };
 
 type NavLink = { href: string; label: string; destination: string; featured?: boolean; exact?: boolean };

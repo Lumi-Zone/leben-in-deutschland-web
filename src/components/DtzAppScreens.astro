@@ -1,0 +1,157 @@
+---
+// Mid-page app showcase: the first three screenshots of the App Store product page
+// the DTZ page links to, in the visitor's language, plus the App Store badge.
+// Swipeable on phones, a row of three on larger screens.
+import { getPath } from '../utils/navigation';
+import { DTZ_APP, dtzBadge, dtzStoreUrl } from '../utils/dtzApp';
+import {
+  DTZ_PRODUCT_PAGES,
+  DTZ_SCREEN_COUNT,
+  DTZ_SCREEN_SIZE,
+  DTZ_STORE_LOCALE,
+  type DtzProductPage,
+} from '../data/dtz/appStore';
+import type { SupportedLang } from '../types/language';
+
+interface Props {
+  lang: SupportedLang;
+  location: string;
+  productPage: DtzProductPage;
+}
+
+const { lang, location, productPage } = Astro.props;
+const locale = DTZ_STORE_LOCALE[lang] ?? 'en-GB';
+const copy = DTZ_PRODUCT_PAGES[productPage].locales[locale];
+const shots = Array.from({ length: DTZ_SCREEN_COUNT }, (_, index) => ({
+  src: getPath(`dtz/screens/${productPage}/${locale}/${String(index + 1).padStart(2, '0')}.webp`),
+  alt: copy.headlines[index],
+}));
+
+const headings: Record<string, { title: string; text: string; badgeAlt: string; android: string }> = {
+  de: { title: 'So sieht die App aus', text: 'Kostenlos laden, die erste Bewertung ist gratis.', badgeAlt: 'Laden im App Store', android: 'Die App gibt es bisher nur für iPhone.' },
+  en: { title: 'Inside the app', text: 'Free to download, your first grading is free.', badgeAlt: 'Download on the App Store', android: 'The app is only available for iPhone so far.' },
+  tr: { title: 'Uygulamadan görüntüler', text: 'Ücretsiz indir, ilk değerlendirme bedava.', badgeAlt: 'App Store’dan indirin', android: 'Uygulama şimdilik yalnızca iPhone için var.' },
+  ar: { title: 'لقطات من التطبيق', text: 'التنزيل مجاني، والتقييم الأول مجاني.', badgeAlt: 'Download on the App Store', android: 'التطبيق متاح حاليًا لأجهزة iPhone فقط.' },
+  ua: { title: 'Як виглядає застосунок', text: 'Завантаження безкоштовне, перша оцінка теж.', badgeAlt: 'Download on the App Store', android: 'Поки що застосунок доступний лише для iPhone.' },
+  ru: { title: 'Как выглядит приложение', text: 'Скачать бесплатно, первая оценка тоже бесплатна.', badgeAlt: 'Загрузите в App Store', android: 'Пока приложение доступно только для iPhone.' },
+  fa: { title: 'نمایی از اپ', text: 'دانلود رایگان است و اولین ارزیابی هم رایگان است.', badgeAlt: 'Download on the App Store', android: 'این اپ فعلاً فقط برای iPhone موجود است.' },
+};
+const t = headings[lang] ?? headings.en;
+const badge = dtzBadge(lang);
+const storeUrl = dtzStoreUrl('web_dtz_badge', productPage);
+---
+
+<section class="dtz-screens" aria-labelledby="dtz-screens-title" data-dtz-cta>
+  <div class="container mx-auto max-w-4xl px-4 py-8">
+    <div class="dtz-screens-head">
+      <img src={getPath(DTZ_APP.icon)} alt="" width="48" height="48" class="dtz-screens-icon" loading="lazy" decoding="async" />
+      <div>
+        <h2 id="dtz-screens-title" class="text-xl font-bold text-slate-950">{t.title}</h2>
+        <p class="text-sm text-slate-600">{DTZ_APP.name} · iPhone</p>
+      </div>
+    </div>
+    <ul class="dtz-screens-row">
+      {shots.map((shot) => (
+        <li>
+          <a
+            href={storeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-umami-event="dtz-app-store-click"
+            data-umami-event-location={`${location}-screens`}
+            data-umami-event-channel="screenshot"
+            data-umami-event-lang={lang}
+          >
+            <img src={shot.src} alt={shot.alt} width={DTZ_SCREEN_SIZE.width} height={DTZ_SCREEN_SIZE.height} loading="lazy" decoding="async" />
+          </a>
+        </li>
+      ))}
+    </ul>
+    <div class="dtz-screens-foot">
+      <p class="text-slate-700">{t.text}</p>
+      <a
+        href={storeUrl}
+        class="dtz-screens-badge"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-umami-event="dtz-app-store-click"
+        data-umami-event-location={`${location}-screens`}
+        data-umami-event-channel="badge"
+        data-umami-event-lang={lang}
+      >
+        <img src={getPath(badge.src)} alt={t.badgeAlt} width={Math.round(badge.width * 1.2)} height="48" loading="lazy" decoding="async" />
+      </a>
+      <p class="dtz-screens-android" data-dtz-android-note hidden>{t.android}</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .dtz-screens {
+    border-block: 1px solid #b9d8cc;
+    background: #f1f8f5;
+  }
+  .dtz-screens-head {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+  }
+  .dtz-screens-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 11px;
+  }
+  /* Phones: swipe through like the App Store; wider screens: all three side by side. */
+  .dtz-screens-row {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 62%;
+    gap: 0.75rem;
+    margin: 1.25rem -1rem 0;
+    padding: 0 1rem 0.5rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    list-style: none;
+  }
+  .dtz-screens-row li {
+    scroll-snap-align: start;
+  }
+  .dtz-screens-row img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 1.1rem;
+    box-shadow: 0 6px 20px rgba(16, 35, 29, 0.18);
+  }
+  @media (min-width: 640px) {
+    .dtz-screens-row {
+      grid-auto-flow: row;
+      grid-template-columns: repeat(3, minmax(0, 220px));
+      gap: 1.25rem;
+      margin-inline: 0;
+      padding-inline: 0;
+      overflow: visible;
+    }
+  }
+  .dtz-screens-foot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    align-items: center;
+    margin-top: 1.25rem;
+  }
+  .dtz-screens-badge {
+    line-height: 0;
+  }
+  .dtz-screens-badge img {
+    height: 48px;
+    width: auto;
+  }
+  .dtz-screens-android {
+    flex-basis: 100%;
+    margin: 0;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #8a4b12;
+  }
+</style>
