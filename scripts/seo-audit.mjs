@@ -7,8 +7,12 @@ const root = path.resolve('dist');
 const origin = 'https://lid-einbuergerung.de';
 const errors = [];
 const pages = new Map();
+const titles = new Map();
+const descriptions = new Map();
+const statePages = [];
 const assertPage = (condition, message) => { if (!condition) errors.push(message); };
-const decode = (value) => value.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&#39;', "'");
+const decode = (value) => value.replaceAll('&quot;', '"').replace(/&#(?:39|x27);/gi, "'")
+  .replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&');
 const attr = (tag, name) => decode(tag.match(new RegExp(`(?:\\s|^)${name}="([^"]*)"`, 'i'))?.[1] ?? '');
 const tags = (html, name) => [...html.matchAll(new RegExp(`<${name}\\b[^>]*>`, 'gi'))].map(([tag]) => tag);
 // Native-language guides (e.g. Persian) are published under /de/blog/ with a contentLang frontmatter field.
@@ -41,17 +45,48 @@ async function walk(directory) {
       assertPage(/<title>[^<]+<\/title>/.test(html), `${url}: missing title`);
       assertPage(meta.some((tag) => attr(tag, 'name') === 'description' && attr(tag, 'content').trim()), `${url}: missing description`);
       if (!noindex) {
+        const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
+        const description = attr(meta.find((tag) => attr(tag, 'name') === 'description') ?? '', 'content');
+        for (const [label, value, seen] of [['title', title, titles], ['description', description, descriptions]]) {
+          assertPage(!seen.has(value), `${url}: duplicate ${label} with ${seen.get(value)}`);
+          seen.set(value, url);
+        }
         assertPage(canonical === url, `${url}: canonical mismatch: ${canonical}`);
         assertPage((body.match(/<h1\b/g) ?? []).length === 1, `${url}: expected one rendered H1`);
         assertPage(!robotsDirective.includes('nosnippet'), `${url}: nosnippet blocks use in Google AI search features`);
         assertPage(robotsDirective.includes('max-snippet:-1'), `${url}: unlimited search snippets must remain enabled`);
       }
+      const schemas = [];
       for (const [, json] of html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
-        try { JSON.parse(json); } catch { errors.push(`${url}: invalid JSON-LD`); }
+        try { schemas.push(JSON.parse(json)); } catch { errors.push(`${url}: invalid JSON-LD`); }
       }
       if (/\/frage\/\d+\/$/.test(url)) {
         assertPage(/<details[\s>]/.test(body), `${url}: missing accessible answer disclosure`);
         assertPage(body.includes('oet.bamf.de'), `${url}: missing official source`);
+        const quiz = schemas.find((schema) => schema['@type'] === 'Quiz')?.mainEntity;
+        const answer = quiz?.acceptedAnswer;
+        const explanation = answer?.answerExplanation;
+        const choices = [answer, ...(quiz?.suggestedAnswer ?? [])];
+        assertPage(choices.map((choice) => choice?.position).sort().join() === '1,2,3,4', `${url}: quiz should describe each option once`);
+        if (!noindex) {
+          assertPage(explanation?.url === `${url}#explanation` && body.includes('id="explanation"') && explanation.text &&
+            decode(body).includes(explanation.text), `${url}: answer explanation must match the visible text`);
+        }
+      }
+      const stateMatch = new URL(url).pathname.match(/^\/([a-z]{2})\/([a-z-]+)-fragen\/$/);
+      if (stateMatch || url.endsWith('/fragen/')) {
+        assertPage(body.includes('data-question-counts') && anchors.includes('https://www.gesetze-im-internet.de/einbtestv/__1.html') &&
+          anchors.includes('https://oet.bamf.de/ords/oetut/f?p=514:1:0'), `${url}: missing counts or official sources`);
+      }
+      if (stateMatch) {
+        const [, lang, state] = stateMatch;
+        const previews = tags(body, 'img').filter((tag) => attr(tag, 'src').startsWith('/question-images/states/'));
+        assertPage(previews.length === 2 && previews.every((tag) => attr(tag, 'alt') && attr(tag, 'src').endsWith('.webp')),
+          `${url}: missing state question previews or alternative text`);
+        assertPage(anchors.includes(`/${lang}/exam/?state=${state}`) && anchors.includes(`/${lang}/fragen/`), `${url}: missing exam or catalogue link`);
+        const answers = [...body.matchAll(/<details data-state-answer="(\d+)"[^>]*>[\s\S]*?<p[^>]*>([^<]+)<\/p>/g)];
+        assertPage(answers.length === 10 && new Set(answers.map(([, id]) => id)).size === 10, `${url}: expected ten distinct server-rendered answers`);
+        statePages.push({ url, lang, answers });
       }
       if (/\/fragen\/$/.test(url)) {
         const questionLinks = anchors.filter((href) => /\/frage\/\d+\/$/.test(href));
@@ -62,6 +97,26 @@ async function walk(directory) {
 }
 await access(root);
 await walk(root);
+assertPage(statePages.length === 12 * 16, 'Expected 16 state pages in each of 12 languages');
+for (const { url, lang, answers } of statePages) {
+  for (const [, id, answer] of answers) {
+    const questionPath = `/${lang}/frage/${id}/`;
+    const question = pages.get(origin + questionPath);
+    const text = question?.body.match(/<details\b[^>]*>[\s\S]*?<\/summary>\s*<p[^>]*>([^<]+)<\/p>/)?.[1];
+    assertPage(text && decode(text) === decode(answer), `${url}: answer differs from ${questionPath}`);
+    assertPage(pages.get(url).anchors.includes(questionPath) && question?.anchors.includes(new URL(url).pathname),
+      `${url}: missing reciprocal navigation with ${questionPath}`);
+  }
+}
+for (const { slug, contentLang } of blogFiles.filter((file) => file.contentLang)) {
+  const url = `${origin}/de/blog/${slug}/`;
+  const page = pages.get(url);
+  const expected = { uk: 'uk-UA', ru: 'ru-RU' }[contentLang] ?? contentLang;
+  const lang = contentLang === 'uk' ? 'ua' : contentLang;
+  assertPage(page?.html.includes(`<html lang="${expected}"`) && page.html.includes(`"inLanguage":"${expected}"`) &&
+    !page.alternates.some((alt) => alt.lang === 'de-DE'), `${url}: guide language must follow the article body`);
+  assertPage(page?.anchors.includes(`/${lang}/fragen/`) && page.anchors.includes(`/${lang}/exam/`), `${url}: missing localized practice links`);
+}
 const sitemapUrls = new Set();
 const sitemapLastModified = new Map();
 const sitemapFiles = (await readdir(root)).filter((file) => /^sitemap-\d+\.xml$/.test(file));
@@ -83,6 +138,15 @@ for (const file of sitemapFiles) {
     const target = pages.get(attr(tag, 'href'));
     assertPage(target && !target.noindex, `${file}: invalid sitemap alternate ${attr(tag, 'href')}`);
   }
+}
+const directoryText = await readFile(path.join(root, 'llms.txt'), 'utf8');
+for (const [, href] of directoryText.matchAll(/\]\((https?:\/\/[^)]+)\)/g)) {
+  const target = new URL(href);
+  if (target.origin !== origin) continue;
+  const fragment = target.hash.slice(1);
+  target.hash = '';
+  assertPage(sitemapUrls.has(target.href), `llms.txt: missing or non-indexable target ${href}`);
+  if (fragment) assertPage(pages.get(target.href)?.body.includes(`id="${fragment}"`), `llms.txt: broken fragment ${href}`);
 }
 for (const [url, page] of pages) {
   if (!page.noindex) assertPage(sitemapUrls.has(url), `${url}: missing from sitemap`);
@@ -215,17 +279,34 @@ for (const lang of priorityLanguages) {
   assertPage(hub?.anchors.includes(`/${lang}/fragen/#bundeslaender`), `${lang}: study paths must link to state practice`);
 }
 
+const questions = JSON.parse(await readFile('src/data/questions.json', 'utf8'));
+const reference = JSON.parse(await readFile('src/data/questionContent/de.json', 'utf8'));
 for (const lang of ['ar', 'fa']) {
-  for (let id = 1; id <= 20; id += 1) {
+  const explanations = JSON.parse(await readFile(`src/data/questionContent/${lang}.json`, 'utf8'));
+  assertPage(Object.keys(explanations).length === 460, `${lang}: expected 460 explanations`);
+  for (const question of questions) {
+    const { id } = question;
     const url = `${origin}/${lang}/frage/${id}/`;
     const page = pages.get(url);
-    assertPage(page?.body.includes(`data-explanation-language="${lang}"`), `${url}: missing explanation in the page language`);
-    assertPage(page?.html.includes('dir="rtl"'), `${url}: explanation page must use right-to-left layout`);
+    const explanation = explanations[id];
+    const section = page?.body.match(/<section[^>]*data-question-explanation[^>]*>([\s\S]*?)<\/section>/)?.[1] ?? '';
+    assertPage(page && !page.noindex && sitemapUrls.has(url), `${url}: missing indexable explanation page`);
+    assertPage(page?.html.includes(`<html lang="${lang}" dir="rtl"`) && page.body.includes(`data-explanation-language="${lang}"`), `${url}: incorrect language or direction`);
+    for (const field of ['summary', 'whyCorrect']) {
+      const value = explanation?.[field];
+      assertPage(value && /\p{Script=Arabic}/u.test(value) && decode(section).includes(value), `${url}: missing localized ${field}`);
+    }
+    const options = [1, 2, 3, 4].map((number) => question[`a${number}_${lang}`]?.trim());
+    assertPage(options.every(Boolean) && new Set(options).size === 4, `${url}: missing or duplicate answer choices`);
+    for (const { url: law } of reference[id].legalBasis) {
+      assertPage(decode(section).includes(law), `${url}: missing legal reference ${law}`);
+    }
+    const other = lang === 'ar' ? 'fa' : 'ar';
+    assertPage(page?.alternates.some((item) => item.lang === other && item.href === `${origin}/${other}/frage/${id}/`), `${url}: missing ${other} alternate`);
   }
-  const outsidePilot = pages.get(`${origin}/${lang}/frage/21/`);
-  assertPage(!outsidePilot?.body.includes('data-question-explanation'), `${lang}: untranslated explanation must not appear as localized content`);
   const catalogue = pages.get(`${origin}/${lang}/fragen/`);
-  assertPage(catalogue?.body.includes('explanation-pilot-title') && catalogue.anchors.includes(`/${lang}/frage/19/`), `${lang}: catalogue must link to the explanation pilot`);
+  assertPage(catalogue?.body.includes('explanation-guide-title') && [93, 193, 274].every((id) =>
+    catalogue.anchors.includes(`/${lang}/frage/${id}/`)), `${lang}: missing explanation guide links`);
 }
 
 const canonicalOrganizationId = `${origin}/de/#organization`;

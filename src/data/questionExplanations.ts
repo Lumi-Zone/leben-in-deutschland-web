@@ -30,7 +30,7 @@ export interface QuestionExplanation extends ExplanationText {
 
 export const questionContent: Record<FullExplanationLanguage, Record<string, QuestionContent | undefined>> = { de, en, tr };
 
-// A short-explanation pilot; longer sections remain available in DE/EN/TR.
+// Arabic and Persian have short explanations. Statutory references are shared across languages.
 const localizedExplanations: Record<'ar' | 'fa', Record<string, ExplanationText | undefined>> = { ar, fa };
 
 const sourceName: Record<ExplanationLanguage, string> = {
@@ -58,7 +58,7 @@ export function getQuestionExplanation(id: number, lang: string): QuestionExplan
       language: lang,
       sourceName: sourceName[lang],
       sourceUrl: BAMF_QUESTION_CATALOG,
-      reviewedAt: '2026-10-16',
+      reviewedAt: id <= 20 ? '2026-10-16' : '2026-12-21',
       isFallback: false,
     };
   }

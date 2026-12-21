@@ -1,7 +1,7 @@
 ---
 title: "Einbürgerungstest auf Paschtu 2026: einfach erklärt | په پښتو ساده تشریح"
-seoTitle: "Einbürgerungstest auf Paschtu 2026 erklärt"
-description: "Einbürgerungstest auf Paschtu: 33 Fragen, 17 richtige Antworten, 60 Minuten und die Vorbereitung einfach erklärt."
+seoTitle: "د آلمان د تابعیت ازموینه په پښتو | Einbürgerungstest"
+description: "د آلمان د تابعیت په ازموینه کې څو سم ځوابونه اړین دي؟ د ازموینې د ۳۳ پوښتنو، ۶۰ دقیقو وخت او د خپل ایالت د پوښتنو د تمرین په اړه ولولئ."
 pubDate: 2026-10-15
 updatedDate: 2026-10-15
 author: "Redaktion LiD"

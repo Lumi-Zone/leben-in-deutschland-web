@@ -2,6 +2,7 @@ import { isSupportedLang, type SupportedLang } from '../types/language';
 
 export const BAMF_TEST_SOURCE =
   'https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html';
+export const TEST_FORMAT_SOURCE = 'https://www.gesetze-im-internet.de/einbtestv/__1.html';
 export const BAMF_QUESTION_CATALOG = 'https://oet.bamf.de/ords/oetut/f?p=514:1:0';
 
 export type PriorityContentLang = 'de' | 'en' | 'tr';
@@ -75,9 +76,9 @@ const shared = {
   tr: {
     factsTitle: 'Sayıların kısa açıklaması',
     facts: [
-      { value: '460', label: 'Toplam katalogdaki soru', text: '300 genel soru ve 16 eyalet için toplam 160 eyalet sorusu.' },
-      { value: '310', label: 'Bir adayın çalışacağı soru', text: '300 genel soru ve kendi eyaletinize ait 10 soru.' },
-      { value: '33', label: 'Gerçek sınavdaki soru', text: '30 genel soru ve yaşadığınız eyaletle ilgili 3 soru.' },
+      { value: '460', label: 'Katalogdaki toplam soru sayısı', text: '300 genel soru ve 16 eyalet için toplam 160 eyalet sorusu.' },
+      { value: '310', label: 'Çalışmanız gereken soru sayısı', text: '300 genel soru ve kendi eyaletinize ait 10 soru.' },
+      { value: '33', label: 'Sınavdaki soru sayısı', text: '30 genel soru ve yaşadığınız eyaletle ilgili 3 soru.' },
       { value: '15 / 17', label: 'İki farklı başarı sınırı', text: 'LiD sonucu için 15; vatandaşlık kanıtı için 17 doğru cevap.' },
     ],
     distinctionTitle: 'Leben in Deutschland ve vatandaşlık testi aynı kataloğu kullanır',

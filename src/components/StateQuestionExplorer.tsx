@@ -4,11 +4,15 @@ import { trackEvent } from '../utils/analytics';
 
 interface StateQuestion {
     id: number;
-    q_de: string;
-    [key: string]: string | number | null | undefined;
+    text: string;
+    questionDe: string;
+    answer: string;
+    answerDe: string;
+    imagePath: string | null;
 }
 
 interface Labels {
+    answer: string;
     searchPlaceholder: string;
     searchAriaLabel: string;
     sortLabel: string;
@@ -29,14 +33,6 @@ interface Props {
     stateName: string;
     questions: StateQuestion[];
     labels: Labels;
-}
-
-function getLocalizedQuestion(question: StateQuestion, lang: string): string {
-    const localized = question[`q_${lang}`];
-    if (typeof localized === 'string' && localized.trim().length > 0) {
-        return localized;
-    }
-    return question.q_de;
 }
 
 export default function StateQuestionExplorer({ lang, stateName, questions, labels }: Props) {
@@ -76,7 +72,7 @@ export default function StateQuestionExplorer({ lang, stateName, questions, labe
         else params.set('view', viewMode);
 
         const search = params.toString();
-        const nextUrl = `${window.location.pathname}${search ? `?${search}` : ''}`;
+        const nextUrl = `${window.location.pathname}${search ? `?${search}` : ''}${window.location.hash}`;
         window.history.replaceState({}, '', nextUrl);
     }, [isQuerySynced, query, sortBy, viewMode]);
 
@@ -85,8 +81,8 @@ export default function StateQuestionExplorer({ lang, stateName, questions, labe
 
         let result = questions.filter((question) => {
             if (!normalizedQuery) return true;
-            const localized = getLocalizedQuestion(question, lang).toLowerCase();
-            const german = question.q_de.toLowerCase();
+            const localized = question.text.toLowerCase();
+            const german = question.questionDe.toLowerCase();
             return localized.includes(normalizedQuery) || german.includes(normalizedQuery);
         });
 
@@ -97,7 +93,7 @@ export default function StateQuestionExplorer({ lang, stateName, questions, labe
         }
 
         return result;
-    }, [lang, query, questions, sortBy]);
+    }, [query, questions, sortBy]);
 
     const resultsText = labels.results
         .replace('{shown}', String(filteredQuestions.length))
@@ -241,61 +237,42 @@ export default function StateQuestionExplorer({ lang, stateName, questions, labe
                     <h3 className="text-xl font-semibold text-gray-900 mb-2">{labels.emptyTitle}</h3>
                     <p className="text-gray-600">{labels.emptySubtitle}</p>
                 </div>
-            ) : viewMode === 'grid' ? (
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {filteredQuestions.map((question) => {
-                        const qTitle = getLocalizedQuestion(question, lang);
-                        return (
-                            <a
-                                key={question.id}
-                                href={getPath(`${lang}/frage/${question.id}`)}
-                                onClick={() => trackQuestionOpen(question.id)}
-                                className="block group"
-                            >
-                                <div className="premium-panel-soft p-6 hover:border-blue-400 hover:shadow-md transition-all h-full flex flex-col group-hover:-translate-y-0.5">
-                                    <div className="flex items-center justify-between mb-3">
-                                        <span className="text-sm font-semibold text-blue-700 bg-blue-50 px-2.5 py-1 rounded-md">
-                                            #{question.id}
-                                        </span>
-                                        <span className="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-md">
-                                            {stateName}
-                                        </span>
-                                    </div>
-                                    <h2 className="text-base font-medium text-gray-900 group-hover:text-blue-700 transition-colors line-clamp-4 leading-relaxed">
-                                        {qTitle}
-                                    </h2>
-                                </div>
-                            </a>
-                        );
-                    })}
-                </div>
             ) : (
-                <div className="space-y-3">
-                    {filteredQuestions.map((question) => {
-                        const qTitle = getLocalizedQuestion(question, lang);
-                        return (
+                <div className={viewMode === 'grid' ? 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6' : 'space-y-3'}>
+                    {filteredQuestions.map((question) => (
+                        <article key={question.id} id={`frage-${question.id}`}
+                            className="premium-panel-soft flex min-w-0 scroll-mt-24 flex-col p-5 hover:border-blue-400">
                             <a
-                                key={question.id}
                                 href={getPath(`${lang}/frage/${question.id}`)}
                                 onClick={() => trackQuestionOpen(question.id)}
-                                className="block premium-panel-soft p-4 md:p-5 hover:border-blue-400 hover:shadow-sm transition-all"
+                                className="group block flex-1 pb-4"
                             >
-                                <div className="flex items-start justify-between gap-3">
-                                    <div>
-                                        <div className="inline-flex items-center text-xs font-semibold text-blue-700 bg-blue-50 px-2.5 py-1 rounded-md mb-2">
-                                            #{question.id}
-                                        </div>
-                                        <h2 className="text-base md:text-lg font-medium text-gray-900 leading-relaxed">
-                                            {qTitle}
-                                        </h2>
-                                    </div>
-                                    <span className="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-md shrink-0">
+                                <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                                    <bdi dir="ltr" className="rounded-md bg-blue-50 px-2.5 py-1 text-sm font-semibold text-blue-700">
+                                        #{question.id}
+                                    </bdi>
+                                    <span lang="de" className="rounded-md bg-gray-100 px-2 py-1 text-xs text-gray-600">
                                         {stateName}
                                     </span>
                                 </div>
+                                <h2 className="font-semibold leading-relaxed text-gray-900 group-hover:text-blue-700 group-hover:underline">
+                                    {question.text} ↗
+                                </h2>
+                                {lang !== 'de' && <p lang="de" dir="ltr" className="mt-2 text-sm text-slate-600">{question.questionDe}</p>}
+                                {question.imagePath && (
+                                    <img src={getPath(question.imagePath)} alt={question.text} loading="lazy"
+                                        className="mx-auto mt-3 h-44 w-full object-contain" />
+                                )}
                             </a>
-                        );
-                    })}
+                            <details data-state-answer={question.id} className="border-t border-slate-200">
+                                <summary className="cursor-pointer pt-3 font-semibold text-emerald-900">{labels.answer}</summary>
+                                <p className="mt-2 font-semibold">{question.answer}</p>
+                                {question.answer !== question.answerDe && (
+                                    <p lang="de" dir="ltr" className="mt-1 text-sm text-slate-600">{question.answerDe}</p>
+                                )}
+                            </details>
+                        </article>
+                    ))}
                 </div>
             )}
         </div>

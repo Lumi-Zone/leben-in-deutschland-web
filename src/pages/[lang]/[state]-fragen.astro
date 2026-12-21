@@ -1,4 +1,6 @@
 ---
+import QuestionCounts from '../../components/QuestionCounts.astro';
+import { BAMF_QUESTION_CATALOG, TEST_FORMAT_SOURCE, getSeoLandingContent } from '../../data/seoLandingContent';
 import Layout from '../../layouts/Layout.astro';
 import questions from '../../data/questions.json';
 import { useTranslations } from '../../i18n/ui';
@@ -6,8 +8,11 @@ import StateQuestionExplorer from '../../components/StateQuestionExplorer';
 import StateStudyGuide from '../../components/StateStudyGuide.astro';
 import { GERMAN_STATES, getStateDisplayName } from '../../data/germanStates';
 import { SUPPORTED_LANGUAGES, type SupportedLang } from '../../types/language';
-import { getLocalizedQuestionText } from '../../utils/questions';
-import { fillState, stateCopy } from '../../i18n/seo';
+import { buildQuestionSessionItem } from '../../utils/questions';
+import { fillState, searchCopy, stateCopy } from '../../i18n/seo';
+import Header from '../../components/Header.astro';
+import { getPath } from '../../utils/navigation';
+
 type QuestionItem = (typeof questions)[number];
 
 interface StateQuestionsProps {
@@ -40,8 +45,6 @@ export function getStaticPaths() {
 
 const { stateName, stateDisplayName, stateSlug, questions: stateQuestions, lang } = Astro.props as StateQuestionsProps;
 const t = useTranslations(lang);
-import Header from '../../components/Header.astro';
-import { getPath } from '../../utils/navigation';
 const siteUrl = Astro.site || 'https://lid-einbuergerung.de';
 const stateUrl = new URL(getPath(`${lang}/${stateSlug}-fragen/`), siteUrl).href;
 const copy = stateCopy[lang];
@@ -49,6 +52,16 @@ const stateTitle = fillState(copy.title, stateDisplayName);
 const stateDescription = fillState(copy.description, stateDisplayName);
 const stateHeading = fillState(copy.heading, stateDisplayName);
 const stateKeywords = `${stateName} Fragen, Bundesland Fragen ${stateName}, Einbürgerungstest ${stateName}, Leben in Deutschland ${stateName}, BAMF Fragen`;
+const { examCta } = getSeoLandingContent('einbuergerungstest-online', lang).copy;
+// Only send the two displayed languages and the selected answer to the interactive list.
+const items = stateQuestions.map((question) => {
+  const { id, questionDe, questionLocalized, optionsDe, optionsLocalized, correctIndex, imagePath } = buildQuestionSessionItem(question, lang);
+  return {
+    id, questionDe, text: questionLocalized,
+    imagePath: imagePath?.replace(/\.png$/, '.webp') ?? null,
+    answer: optionsLocalized[correctIndex], answerDe: optionsDe[correctIndex],
+  };
+});
 const collectionSchema = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
@@ -56,14 +69,15 @@ const collectionSchema = {
   "description": stateDescription,
   "url": stateUrl,
   "inLanguage": lang,
+  "citation": [BAMF_QUESTION_CATALOG, TEST_FORMAT_SOURCE],
   "mainEntity": {
     "@type": "ItemList",
     "numberOfItems": stateQuestions.length,
-    "itemListElement": stateQuestions.map((question, index) => ({
+    "itemListElement": items.map((question, index) => ({
       "@type": "ListItem",
       "position": index + 1,
       "url": new URL(getPath(`${lang}/frage/${question.id}/`), siteUrl).href,
-      "name": getLocalizedQuestionText(question, lang),
+      "name": question.text,
     })),
   },
 };
@@ -80,6 +94,12 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       "position": 2,
+      "name": searchCopy[lang].catalog,
+      "item": new URL(getPath(`${lang}/fragen/`), siteUrl).href,
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
       "name": stateHeading,
       "item": stateUrl,
     },
@@ -109,15 +129,20 @@ const breadcrumbSchema = {
         <p class="section-subtitle max-w-2xl mx-auto">
           {stateDescription}
         </p>
+        <nav class="mt-4 flex flex-wrap justify-center gap-3" aria-label={stateHeading}>
+          <a class="chip min-h-11" href={getPath(`${lang}/exam/?state=${stateSlug}`)}>{examCta} →</a>
+          <a class="chip min-h-11" href={getPath(`${lang}/fragen/`)}>{searchCopy[lang].catalog}</a>
+        </nav>
+        <QuestionCounts lang={lang} />
       </div>
 
-      {lang === 'de' && <StateStudyGuide stateSlug={stateSlug} stateName={stateName} questions={stateQuestions} />}
       <StateQuestionExplorer
         client:visible
         lang={lang}
         stateName={stateName}
-        questions={stateQuestions}
+        questions={items}
         labels={{
+          answer: t("question.correct_answer"),
           searchPlaceholder: t("state.search_placeholder"),
           searchAriaLabel: t("state.search_label"),
           sortLabel: t("state.sort_label"),
@@ -133,6 +158,8 @@ const breadcrumbSchema = {
           emptySubtitle: t("state.empty_subtitle"),
         }}
       />
+      <p class="my-6 text-sm text-slate-600">{searchCopy[lang].independence}</p>
+      {lang === 'de' && <StateStudyGuide stateSlug={stateSlug} stateName={stateName} questions={stateQuestions} />}
     </div>
   </main>
 </Layout>

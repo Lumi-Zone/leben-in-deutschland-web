@@ -2,7 +2,45 @@
 
 Bu değişiklikler mevcut Astro / GitHub Pages yayını içindir. Yeni alan adına veya farklı bir hosting hizmetine taşımayın; canonical adresler `https://lid-einbuergerung.de` üzerinde kalır.
 
-## Uygulanan iyileştirmeler
+## 21 Aralık 2026 incelemesi
+
+### Arapça ve Farsça kapsamı
+
+Her iki dilde açıklama sayısı 20’den 460’a çıktı. Yeni 440’ar açıklama, 280 genel ve 160 eyalet sorusunu kapsıyor. Kullanıcı bir eyalet seçtiğinde 300 genel ve 10 eyalet sorusu çalışıyor. Görsel sorularda armayı veya eyaletin haritadaki yerini ayırt etmeye yarayan ipuçları bulunuyor.
+
+- 93 kayıtta yalnızca Arapça veya Farsça soru ve seçenek metinleri düzeltildi. Almanca metin ve cevap anahtarı korundu. Arapça PDF yeniden üretildi.
+- Her dilde 179 açıklama, Almanca kaynak içeriğindeki ilgili mevzuat bağlantılarını da gösteriyor. İlk 20 açıklamanın önceki tarihi korundu.
+- Site haritasındaki soru adresleri 1.420’den 2.300’e, toplam adres sayısı 2.586’dan 3.466’ya çıktı. Yeni 880 adresin arama sonuçlarına alınması arama motorlarının tarama ve değerlendirme sürecine bağlı.
+- SEO denetimi iki dildeki bütün açıklamaların HTML’de yer aldığını, sayfaların sağdan sola görüntülendiğini, karşılıklı dil bağlantılarını, mevzuat kaynaklarını ve farklı dört seçeneğin bulunduğunu kontrol ediyor.
+
+### Arama ve yapay zekâ yanıtlarında kullanılan içerik
+
+- 12 dildeki soru dizinleri artık tek adayın çalışacağı 310 soru, tüm eyaletler dâhil 460 kayıt ve sınavdaki 33 soru arasındaki farkı ilk bölümde açıklıyor. Kaynaklar [BAMF kataloğu](https://oet.bamf.de/ords/oetut/f?p=514:1:0) ve [sınav yönetmeliğinin ilk maddesi](https://www.gesetze-im-internet.de/einbtestv/__1.html).
+- 16 eyaletin her biri 12 dilde kendi 10 sorusunu ve açılabilir cevaplarını ilk HTML yanıtında sunuyor. İlgili eyalete göre deneme sınavı bağlantısı, soru sayfasından eyalet dizinine dönüş ve Almanca özgün metin eklendi.
+- Doğru cevabın gerekçesi, sayfada o dilde açıklama varsa yapılandırılmış veride de aynı metinle yer alıyor. Açıklaması olmayan çevirilerin dizine eklenme politikası korundu.
+- Almanca adres altında yayımlanmış dokuz rehberde sayfa dili, yazı yönü, başlık, blog şeması ve çalışma bağlantıları içerik dilini izliyor. Mevcut adresleri korunuyor.
+- `npm run seo:audit` yinelenen başlık ve açıklamaları, 1.920 eyalet cevabının tekil soru sayfalarıyla eşleşmesini, karşılıklı bağlantıları ve rehber dilini denetliyor.
+
+### Yayın öncesi ölçüm
+
+Karşılaştırmanın başlangıcında [site haritasında](https://lid-einbuergerung.de/sitemap-0.xml) 2.586 adres bulunuyordu. Sayfa boyutu ölçümleri Arapça ve Farsça genişletmesini de içeriyor.
+
+| Ölçüm | Önce | Sonra |
+| --- | ---: | ---: |
+| 192 eyalet sayfasının toplam sıkıştırılmamış HTML boyutu | 16.294.062 bayt | 10.808.933 bayt |
+| Türkçe Berlin sayfasının gzip ile sıkıştırılmış HTML boyutu | 19.483 bayt | 12.443 bayt |
+| 32 görselin PNG asılları ile WebP önizlemelerinin toplam boyutu | 3.069.852 bayt | 394.880 bayt |
+
+HTML ölçümü dış kaynakları içermez. Listeye eklenen görseller kaydırma konumuna göre yüklenir. Bu ölçümler gerçek kullanıcıların yükleme süresini göstermez. [Google'ın yapay zekâ destekli arama rehberi](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) doğrultusunda kaynaklı bilgiler doğrudan sayfalarda yer alıyor. `llms.txt` içindeki bağlantılar ayrıca derleme sırasında kontrol ediliyor.
+
+### Öncelik sırasıyla sonraki adımlar
+
+1. **Eyalet sayfalarının etkisini ölçün.** Search Console'da sayfa filtresi olarak `/[a-z]{2}/[a-z-]+-fragen/$` kullanın. Yayın öncesi ve sonrası 28 günlük eşit dönemlerde gösterim, tıklama ve tıklama oranını ülke ve dile göre karşılaştırın. Umami'de aynı sayfalardan sınava geçişleri ve `state-question-opened` olaylarını izleyin. Düşük hacimli dilleri ayrı değerlendirin.
+2. **Arapça ve Farsça açıklamaların etkisini ölçün.** Son 28 günde en sık yanlış yanıtlanan soruları ve yüksek gösterimli sayfaları karşılaştırın. Bu sorular için ana dili Arapça veya Farsça olan bir editörle terim kontrolü yapın. Gerekli yerlerde diğer seçeneklerin neden yanlış olduğunu da açıklayın.
+3. **Yıl ve ürün bilgilerini kontrol edin.** Web başlıklarındaki 2027, kimi rehberlerdeki 2026 ve mağaza adlarını ayrı değerlendirin. Sınav kuralları değişmedikçe kalıcı içeriklerde yılı kaldırmayı deneyin. Mağaza adlarını gerçek listeyle eşleştirin. İnceleme tarihini yalnızca içerik kontrol edildiyse güncelleyin.
+4. **Kaynak gösterimi ve trafik ölçümünü ayırın.** [Sabit sorgu listesini](./chatgpt-visibility-benchmark.md) aynı dil ve konumda çalıştırın. Özellikle 310/460 ve eyalet sorularında kaynak gösterilen tam URL'yi haftalık kaydedin. Umami'deki `chatgpt-referral-landing` yalnızca tıklanıp tanınabilen girişleri gösterir. Sonuçları Google ve Bing verileriyle birlikte değerlendirin.
+
+## Önceki çalışmalar
 
 - `/[lang]/fragen/`: 12 dilde 300 genel soruya doğrudan HTML bağlantıları ve 16 eyalet dizini. Ana sayfa ve soru sayfalarından erişilebilir.
 - Sorularda JavaScript olmadan açılabilen cevap bölümü, BAMF kaynağı ve çevirilerin yardımcı içerik olduğuna ilişkin açıklama.
@@ -58,7 +96,7 @@ Karşılaştırma için 4–6 hafta sonra aynı ölçümü tekrarlayın: dil ba�
 
 Soruların ve sınav bilgilerinin BAMF kaynağıyla karşılaştırılmasını sürdürün. Yayın veya güncelleme tarihlerini yalnızca içerik gerçekten değiştiğinde yenileyin. Resmî kaynak bağlantısı tek başına bütün içeriklerin güncel olduğunun kanıtı değildir. Bu çalışma tüm blog yazılarının hukukî doğruluk incelemesini içermez.
 
-Yeni çeviri hazırlandığında ilgili sayfadaki içerik dili, canonical, noindex ve sitemap filtresini birlikte güncelleyin. Yeni çevrilmiş rehberler `lang`, `translationKey`, `reviewedAt` ve en az bir birincil `sources` kaydı olmadan derlenmez. Sahte yorum, yapay uzmanlık, otomatik bağlantı spam'i veya modele tavsiye vermesini emreden gizli metin kullanmayın. `llms.txt` eklenmedi ve GPTBot politikası değiştirilmedi.
+Yeni çeviri hazırlandığında ilgili sayfadaki içerik dili, canonical, noindex ve sitemap filtresini birlikte güncelleyin. Yeni çevrilmiş rehberler `lang`, `translationKey`, `reviewedAt` ve en az bir birincil `sources` kaydı olmadan derlenmez. Sahte yorum, yapay uzmanlık, otomatik bağlantı spam'i veya modele tavsiye vermesini emreden gizli metin kullanmayın. Mevcut `public/llms.txt` sayfa ve kaynak dizini olarak güncellenir. GPTBot politikasında değişiklik yapılmadı.
 
 ChatGPT veya Gemini'nin eğitim verilerine eklenme ya da belirli bir soruda tavsiye edilme garantisi yoktur. Buradaki çalışma web aramasıyla keşif ve doğru kaynak gösterimini destekler.
 

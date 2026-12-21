@@ -9,7 +9,7 @@ import GuidePractice from '../../../components/GuidePractice.astro';
 import BlogStudyPaths from '../../../components/BlogStudyPaths.astro';
 import DtzCrossLink from '../../../components/DtzCrossLink.astro';
 import { getAuthorByName, getLocalizedAuthor } from '../../../data/blogAuthors';
-import { blogCopy, blogLocales, getEditorialPolicyLang } from '../../../i18n/blog';
+import { blogCopy, blogLocales, getEditorialPolicyLang, routeLangForContentLang } from '../../../i18n/blog';
 import { languages } from '../../../i18n/ui';
 import { getPostImage, getPostTopics, getRouteSlug, getTranslations } from '../../../utils/blogTranslations';
 import { getOfficialBlogSources } from '../../../data/blogSources';
@@ -33,7 +33,11 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 // Posts about German B1 / naturalisation requirements point readers to the DTZ guides.
 const mentionsB1 = /\bB1\b/.test(post.body ?? '');
-const lang = Astro.props.lang as SupportedLang;
+// Some guides were originally published under /de/blog/ in another language.
+// Keep their permanent URLs, but use the article language for metadata and navigation.
+const routeLang = Astro.props.lang as SupportedLang;
+const lang = post.data.contentLang ? routeLangForContentLang(post.data.contentLang) as SupportedLang : routeLang;
+const headline = post.data.contentLang && post.data.seoTitle ? post.data.seoTitle : post.data.title;
 const t = useTranslations(lang);
 const { Content } = await post.render();
 const allPosts = await getCollection('blog');
@@ -42,7 +46,7 @@ const allPostsSorted = allPosts.filter((entry) => entry.data.lang === lang).sort
 const currentTags = new Set(post.data.tags ?? []);
 const siteUrl = Astro.site || 'https://lid-einbuergerung.de';
 const routeSlug = getRouteSlug(post);
-const canonicalPath = getPath(`${lang}/blog/${routeSlug}/`);
+const canonicalPath = getPath(`${routeLang}/blog/${routeSlug}/`);
 const canonicalPostUrl = new URL(canonicalPath, siteUrl).href;
 const canonicalBlogIndexUrl = new URL(getPath(`${lang}/blog/`), siteUrl).href;
 const translations = getTranslations(post, allPosts);
@@ -54,7 +58,7 @@ const wordCount = post.body.trim().split(/\s+/).filter(Boolean).length;
 const image = getPostImage(post, allPosts);
 const imageSrc = getOptimizedImageUrl(image, 1600);
 const imageSrcset = getOptimizedImageSrcset(image);
-const imageAlt = getBlogImageAlt(post.data.title);
+const imageAlt = getBlogImageAlt(headline);
 const schemaImageUrl = image.startsWith('http://') || image.startsWith('https://')
   ? image
   : new URL(getPath(image), siteUrl).href;
@@ -97,7 +101,7 @@ const olderPost = currentIndex >= 0 && currentIndex < allPostsSorted.length - 1 
 const blogPostSchema = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
-  headline: post.data.title,
+  headline,
   description: post.data.description,
   inLanguage: lang,
   datePublished: publishedIso,
@@ -143,7 +147,7 @@ const breadcrumbSchema = {
     {
       '@type': 'ListItem',
       position: 3,
-      name: post.data.title,
+      name: headline,
       item: canonicalPostUrl,
     },
   ],
@@ -162,14 +166,13 @@ const breadcrumbSchema = {
   publishedTime={publishedIso}
   modifiedTime={modifiedIso}
   authors={[authorProfile.name]}
-  disableAlternates={false}
+  disableAlternates={!!post.data.contentLang}
+  jsonLd={[blogPostSchema, breadcrumbSchema]}
   alternateLangs={translationLanguages}
   rssHref={getPath('rss.xml')}
   lang={lang}
 >
-  <Header lang={lang} alternateLangs={translationLanguages} />
-  <script is:inline type="application/ld+json" set:html={JSON.stringify(blogPostSchema)} />
-  <script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  <Header lang={lang} disableAlternates={!!post.data.contentLang} alternateLangs={translationLanguages} />
 
   <article class="min-h-screen bg-slate-50 py-8 md:py-10">
     <div class="container mx-auto px-4 max-w-5xl">
@@ -178,7 +181,7 @@ const breadcrumbSchema = {
         <span>/</span>
         <a href={getPath(`${lang}/blog`)} class="hover:text-blue-700 transition-colors">{t('nav.blog')}</a>
         <span>/</span>
-        <span class="text-slate-700 line-clamp-1">{post.data.title}</span>
+        <span class="text-slate-700 line-clamp-1">{headline}</span>
       </nav>
 
       <header class="rounded-2xl border border-slate-200 bg-white shadow-sm overflow-hidden mb-6 md:mb-8">
@@ -203,7 +206,7 @@ const breadcrumbSchema = {
             <span>•</span>
             <span>{labels.updated}: {dateFormatter.format(post.data.reviewedAt ?? post.data.updatedDate ?? post.data.pubDate)}</span>
           </div>
-          <h1 class="text-3xl md:text-5xl font-bold tracking-tight text-slate-900 leading-tight mb-4">{post.data.title}</h1>
+          <h1 class="text-3xl md:text-5xl font-bold tracking-tight text-slate-900 leading-tight mb-4">{headline}</h1>
           <p class="text-base md:text-xl text-slate-600 leading-relaxed">{post.data.description}</p>
           {postTopics.length > 0 && (
             <div class="mt-5 flex flex-wrap gap-2">
@@ -224,6 +227,12 @@ const breadcrumbSchema = {
 
       <div class="grid gap-6 lg:grid-cols-[minmax(0,1fr)_280px]">
         <div class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8 shadow-sm">
+          {post.data.contentLang && (
+            <nav class="mb-6 flex flex-wrap gap-4 text-sm font-semibold" aria-label={labels.read}>
+              <a class="text-link" href={getPath(`${lang}/fragen/`)}>{labels.practiceQuestions} →</a>
+              <a class="text-link" href={getPath(`${lang}/exam/`)}>{labels.practiceExam} →</a>
+            </nav>
+          )}
           {post.data.practice && <GuidePractice guide={routeSlug} lang={lang} placement="top" practice={post.data.practice} />}
           <div lang={post.data.contentLang} dir={post.data.contentLang && ['ar', 'fa', 'ps'].includes(post.data.contentLang) ? 'rtl' : undefined} class="prose prose-lg max-w-none prose-headings:text-slate-900 prose-headings:font-bold prose-p:text-slate-700 prose-li:text-slate-700 prose-a:text-blue-700 prose-a:font-medium prose-a:no-underline hover:prose-a:underline">
             <Content />

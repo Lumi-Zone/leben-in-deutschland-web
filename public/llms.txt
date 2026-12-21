@@ -33,15 +33,20 @@ Daily: 30–60 minutes (10 min speaking aloud, 15 min listening or reading, lett
 
 ## Einbürgerungstest / Leben in Deutschland
 
+For one learner the study set has 310 questions (300 general and 10 for the state of residence). The 460 entries on this site cover all 16 states. The actual Einbürgerungstest has 33 questions (30 general and 3 for the state of residence). All 460 questions have answer explanations in German, English, Turkish, Arabic and Persian. The official exam is in German.
+
 - [Einbürgerungstest online üben](https://lid-einbuergerung.de/de/einbuergerungstest-online/)
 - [Leben in Deutschland online](https://lid-einbuergerung.de/de/leben-in-deutschland-online/)
-- [All 300 questions with answers](https://lid-einbuergerung.de/de/fragen/)
+- [General questions and answers](https://lid-einbuergerung.de/de/fragen/): [English](https://lid-einbuergerung.de/en/fragen/), [Türkçe](https://lid-einbuergerung.de/tr/fragen/), [العربية](https://lid-einbuergerung.de/ar/fragen/), [فارسی](https://lid-einbuergerung.de/fa/fragen/)
+- [Choose a federal state](https://lid-einbuergerung.de/de/fragen/#bundeslaender): each state page includes the 10 questions, answers, images and a link to a mock test for that state.
 - [Exam simulation (33 questions)](https://lid-einbuergerung.de/de/exam/)
 - [Questions as PDF](https://lid-einbuergerung.de/de/einbuergerungstest-fragen-pdf/)
 - [Blog](https://lid-einbuergerung.de/de/blog/)
 
 ## Official sources
 
+- [BAMF study catalogue by state](https://oet.bamf.de/ords/oetut/f?p=514:1:0)
+- [Einbürgerungstest format, § 1 EinbTestV](https://www.gesetze-im-internet.de/einbtestv/__1.html)
 - BAMF, final exam of the integration course: https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/Abschlusspruefung/abschlusspruefung-node.html
 - g.a.s.t., DTZ at a glance: https://www.gast.de/de/forschung-entwicklung/entwicklung/auftraege/deutsch-test-fuer-zuwanderer-dtz/der-dtz-auf-einen-blick
 - BGBl. 2026 I Nr. 306: https://www.recht.bund.de/bgbl/1/2026/306/VO.html

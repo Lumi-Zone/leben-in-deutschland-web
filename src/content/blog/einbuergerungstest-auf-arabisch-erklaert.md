@@ -1,7 +1,7 @@
 ---
 title: "Einbürgerungstest auf Arabisch 2026: einfach erklärt | شرح مبسط"
-seoTitle: "الامتحان السياسي في ألمانيا 2026: شرح بالعربي"
-description: "Einbürgerungstest auf Arabisch: 33 Fragen, 17 richtige Antworten, 60 Minuten und einfache Vorbereitung erklärt."
+seoTitle: "الامتحان السياسي في ألمانيا – شرح اختبار التجنيس بالعربية"
+description: "كيف تستعد لاختبار التجنيس الألماني؟ تعرّف على توزيع الأسئلة الـ33، وعدد الإجابات الصحيحة المطلوبة، وطريقة التدرّب على أسئلة ولايتك بالعربية."
 pubDate: 2026-05-11
 updatedDate: 2026-10-20
 author: "Redaktion LiD"

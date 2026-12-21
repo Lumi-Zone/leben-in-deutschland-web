@@ -1,7 +1,7 @@
 ---
 title: "Einbürgerungstest auf Ukrainisch 2026: einfach erklärt | просте пояснення"
-seoTitle: "Тест Leben in Deutschland українською 2026: просто про тест"
-description: "Einbürgerungstest auf Ukrainisch: 33 Fragen, 17 richtige Antworten, 60 Minuten und einfache Vorbereitung erklärt."
+seoTitle: "Тест на громадянство Німеччини українською | Einbürgerungstest"
+description: "Як проходить тест на громадянство Німеччини та скільки правильних відповідей потрібно? Дізнайтеся, як підготуватися до 33 запитань і вивчити завдання своєї землі."
 pubDate: 2026-05-11
 updatedDate: 2026-10-20
 author: "Redaktion LiD"

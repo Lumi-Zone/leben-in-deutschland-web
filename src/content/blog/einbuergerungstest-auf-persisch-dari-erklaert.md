@@ -1,7 +1,7 @@
 ---
 title: "Einbürgerungstest auf Persisch (Farsi/Dari) 2026: einfach erklärt | توضیح به فارسی و دری"
-seoTitle: "Einbürgerungstest auf Persisch & Dari 2026 erklärt"
-description: "Einbürgerungstest auf Persisch (Farsi/Dari): 33 Fragen, 17 richtige Antworten, 60 Minuten und die Vorbereitung einfach erklärt."
+seoTitle: "آزمون شهروندی آلمان به فارسی و دری | Einbürgerungstest"
+description: "برای آزمون شهروندی آلمان چند پاسخ درست لازم است؟ با ساختار آزمون ۳۳ سؤالی، زمان ۶۰ دقیقه‌ای و روش تمرین سؤالات ایالت خود آشنا شوید."
 pubDate: 2026-10-15
 updatedDate: 2026-10-15
 author: "Redaktion LiD"

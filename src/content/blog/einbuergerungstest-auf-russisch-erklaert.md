@@ -1,7 +1,7 @@
 ---
 title: "Einbürgerungstest auf Russisch 2026: einfach erklärt | простое объяснение"
-seoTitle: "Тест Leben in Deutschland на русском 2026: просто о тесте"
-description: "Einbürgerungstest auf Russisch: 33 Fragen, 17 richtige Antworten, 60 Minuten und einfache Vorbereitung erklärt."
+seoTitle: "Тест на гражданство Германии на русском | Einbürgerungstest"
+description: "Как проходит тест на гражданство Германии и сколько правильных ответов нужно? Разбираем 33 вопроса, лимит в 60 минут и подготовку по своей федеральной земле."
 pubDate: 2026-05-11
 updatedDate: 2026-10-20
 author: "Redaktion LiD"
