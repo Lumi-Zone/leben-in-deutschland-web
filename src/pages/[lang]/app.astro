@@ -9,13 +9,14 @@ import { useTranslations } from '../../i18n/ui';
 import { getPath } from '../../utils/navigation';
 import { SUPPORTED_LANGUAGES, type SupportedLang } from '../../types/language';
 import {
+  ANDROID_APP_NAME,
   APP_STORE_URL,
+  IOS_APP_NAME,
   MOBILE_APP_ALTERNATE_NAMES,
-  MOBILE_APP_NAME,
   PLAY_STORE_URL,
   buildStoreUrls,
 } from '../../utils/appLinks';
-import { MOBILE_APP_ENTITY_ID, ORGANIZATION_ENTITY_ID } from '../../utils/siteIdentity';
+import { ANDROID_APP_ENTITY_ID, MOBILE_APP_ENTITY_ID, ORGANIZATION_ENTITY_ID, PUBLISHER_ENTITY_ID } from '../../utils/siteIdentity';
 import { BAMF_QUESTION_CATALOG, BAMF_TEST_SOURCE } from '../../data/seoLandingContent';
 
 export function getStaticPaths() {
@@ -80,47 +81,80 @@ const mobileAppSchema = {
       url: appPageUrl,
       inLanguage: lang,
       primaryImageOfPage: screenshots[0],
-      mainEntity: { '@id': MOBILE_APP_ENTITY_ID },
+      mainEntity: [
+        { '@id': MOBILE_APP_ENTITY_ID },
+        { '@id': ANDROID_APP_ENTITY_ID },
+      ],
+    },
+    {
+      '@type': 'Person',
+      '@id': PUBLISHER_ENTITY_ID,
+      name: 'Mehmet Karakaya',
+      url: new URL(getPath('de/impressum/'), siteUrl).href,
+    },
+    {
+      '@type': 'Organization',
+      '@id': ORGANIZATION_ENTITY_ID,
+      name: 'Leben in Deutschland',
+      legalName: 'Mehmet Karakaya',
+      url: new URL(getPath('de/'), siteUrl).href,
+      founder: { '@id': PUBLISHER_ENTITY_ID },
     },
     {
       '@type': ['SoftwareApplication', 'MobileApplication'],
       '@id': MOBILE_APP_ENTITY_ID,
-      name: MOBILE_APP_NAME,
+      name: IOS_APP_NAME,
       alternateName: MOBILE_APP_ALTERNATE_NAMES,
       description: appDescription,
       applicationCategory: 'EducationalApplication',
       applicationSubCategory: 'Exam preparation',
-      operatingSystem: 'iOS, Android',
+      operatingSystem: 'iOS',
       isAccessibleForFree: true,
       url: appPageUrl,
-      publisher: { '@id': ORGANIZATION_ENTITY_ID },
-      installUrl: [APP_STORE_URL, PLAY_STORE_URL],
-      downloadUrl: [APP_STORE_URL, PLAY_STORE_URL],
-      sameAs: [APP_STORE_URL, PLAY_STORE_URL],
+      publisher: { '@id': PUBLISHER_ENTITY_ID },
+      installUrl: APP_STORE_URL,
+      downloadUrl: APP_STORE_URL,
+      sameAs: APP_STORE_URL,
       screenshot: screenshots,
       citation: [BAMF_TEST_SOURCE, BAMF_QUESTION_CATALOG],
-      offers: [
-        {
-          '@type': 'Offer',
-          price: 0,
-          priceCurrency: 'EUR',
-          url: APP_STORE_URL,
-          seller: {
-            '@type': 'Organization',
-            name: 'Apple App Store',
-          },
+      offers: {
+        '@type': 'Offer',
+        price: 0,
+        priceCurrency: 'EUR',
+        url: APP_STORE_URL,
+        seller: {
+          '@type': 'Organization',
+          name: 'Apple App Store',
         },
-        {
-          '@type': 'Offer',
-          price: 0,
-          priceCurrency: 'EUR',
-          url: PLAY_STORE_URL,
-          seller: {
-            '@type': 'Organization',
-            name: 'Google Play',
-          },
+      },
+    },
+    {
+      '@type': ['SoftwareApplication', 'MobileApplication'],
+      '@id': ANDROID_APP_ENTITY_ID,
+      name: ANDROID_APP_NAME,
+      alternateName: ['Leben in Deutschland App', 'Einbürgerungstest App Android'],
+      description: appDescription,
+      applicationCategory: 'EducationalApplication',
+      applicationSubCategory: 'Exam preparation',
+      operatingSystem: 'Android',
+      isAccessibleForFree: true,
+      url: appPageUrl,
+      publisher: { '@id': PUBLISHER_ENTITY_ID },
+      installUrl: PLAY_STORE_URL,
+      downloadUrl: PLAY_STORE_URL,
+      sameAs: PLAY_STORE_URL,
+      screenshot: screenshots,
+      citation: [BAMF_TEST_SOURCE, BAMF_QUESTION_CATALOG],
+      offers: {
+        '@type': 'Offer',
+        price: 0,
+        priceCurrency: 'EUR',
+        url: PLAY_STORE_URL,
+        seller: {
+          '@type': 'Organization',
+          name: 'Google Play',
         },
-      ],
+      },
     },
     {
       '@type': 'BreadcrumbList',
@@ -167,7 +201,7 @@ const mobileAppSchema = {
               ← {t('question.back')}
             </a>
 
-            <p class="mb-3 text-sm font-bold uppercase tracking-[0.12em] text-[#6f5a45]">{MOBILE_APP_NAME}</p>
+            <p class="mb-3 text-sm font-bold uppercase tracking-[0.12em] text-[#6f5a45]">{IOS_APP_NAME}</p>
 
             <div class="flex flex-wrap gap-2 mb-5">
               <span class="inline-flex items-center rounded-full border border-[#d7c8b4] bg-white/65 px-3 py-1 text-xs font-bold text-[#6f5a45]">
@@ -226,6 +260,11 @@ const mobileAppSchema = {
               </a>
             </div>
 
+            <p class="mb-6 flex flex-col gap-1 text-sm text-[#75695e] sm:flex-row sm:flex-wrap sm:gap-x-5">
+              <span><strong class="text-[#4d4238]">iOS:</strong> {IOS_APP_NAME}</span>
+              <span><strong class="text-[#4d4238]">Android:</strong> {ANDROID_APP_NAME}</span>
+            </p>
+
             <AppInstallQr lang={lang} placement="app-page-qr" class="mb-6" />
 
             <div class="grid max-w-xl grid-cols-3 gap-3 text-sm text-[#75695e]">
@@ -238,7 +277,7 @@ const mobileAppSchema = {
                 <span>{copy.stats.examMode}</span>
               </div>
               <div class="rounded-xl border border-[#cfdcc9] bg-[#e5edde]/75 p-3">
-                <strong class="block text-xl text-[#352c25]">13</strong>
+                <strong class="block text-xl text-[#352c25]">14</strong>
                 <span>{copy.stats.languages}</span>
               </div>
             </div>

@@ -21,13 +21,13 @@ const siteUrl = Astro.site || 'https://lid-einbuergerung.de';
 const examUrl = new URL(getPath(`${lang}/exam/`), siteUrl).href;
 const isGerman = lang === 'de';
 const examTitle = isGerman
-  ? 'Einbürgerungstest Prüfungssimulation 2026 | 33 Fragen online üben'
+  ? 'Einbürgerungstest Prüfungssimulation 2027 | 33 Fragen online üben'
   : lang === 'ar'
-    ? 'نموذج الامتحان السياسي في ألمانيا 2026 | 33 سؤالًا أونلاين'
+    ? 'نموذج الامتحان السياسي في ألمانيا 2027 | 33 سؤالًا أونلاين'
     : lang === 'ru'
-      ? 'Пробный тест на гражданство Германии 2026 | 33 вопроса онлайн'
+      ? 'Пробный тест на гражданство Германии 2027 | 33 вопроса онлайн'
       : lang === 'tr'
-        ? 'Almanya Vatandaşlık Testi Deneme Sınavı 2026 | 33 soru online'
+        ? 'Almanya Vatandaşlık Testi Deneme Sınavı 2027 | 33 soru online'
         : `${t("exam.title")} | ${t("hero.title")}`;
 const examDescription = isGerman
   ? 'Starten Sie eine realistische Einbürgerungstest Prüfungssimulation mit 33 zufälligen Fragen, Zeitlimit und direkter Auswertung.'
@@ -93,7 +93,7 @@ const breadcrumbSchema = {
         <a href={getPath(`${lang}/`)} class="inline-flex items-center rounded-xl border border-blue-200 bg-blue-50 px-3.5 py-2 text-sm font-semibold text-blue-700 hover:bg-blue-100">← {t("question.back")}</a>
 
         <div class="mt-6 max-w-3xl">
-          <p class="mb-3 text-xs font-bold uppercase tracking-widest text-blue-700">BAMF 2026 · 33 Fragen</p>
+          <p class="mb-3 text-xs font-bold uppercase tracking-widest text-blue-700">BAMF · 33 Fragen</p>
           <h1 class="text-3xl font-extrabold tracking-tight text-slate-950 md:text-5xl">
             {examHeading}
           </h1>

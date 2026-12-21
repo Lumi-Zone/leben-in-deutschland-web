@@ -1,13 +1,14 @@
 # Leben in Deutschland (lid-einbuergerung.de)
 
-> Independent, free learning site for people who live in Germany: the "Leben in Deutschland" / Einbürgerungstest (naturalisation test, 300 + 160 official BAMF questions) and the German exam "Deutsch-Test für Zuwanderer" (DTZ, level A2–B1). Not affiliated with BAMF, g.a.s.t. or telc. Content in German, English, Turkish, Arabic, Ukrainian, Russian, Persian/Dari and more. Facts checked against official sources (BAMF, g.a.s.t., Bundesgesetzblatt); last checked 16 December 2026.
+> Independent, free learning site for people who live in Germany: the "Leben in Deutschland" / Einbürgerungstest (naturalisation test, 300 + 160 official BAMF questions) and the German exam "Deutsch-Test für Zuwanderer" (DTZ, level A2–B1). Not affiliated with BAMF, g.a.s.t. or telc. Content in German, English, Turkish, Arabic, Ukrainian, Russian, Persian/Dari and more. Facts checked against official sources (BAMF, g.a.s.t., Bundesgesetzblatt); last checked 21 December 2026.
 
 Both apps are developed by Mehmet Karakaya.
 
 ## Apps
 
 - [DTZ B1 Prüfung: AI Trainer (iPhone)](https://apps.apple.com/app/id6844712332): DTZ preparation – 10 mock tests (listening, reading), AI grading of handwritten letters on the four official criteria (Inhalt, Kommunikative Gestaltung, Ausdruck, Korrektheit), speaking practice for Teil 1–3 with an AI examiner, explanations in 11 languages. Free tier: 1 mock test, 1 letter and 1 speaking evaluation; Premium €5.99/week or Exam Pass €24.99 one-time. App page: https://lid-einbuergerung.de/de/dtz/
-- [Leben in Deutschland 2026 LiD (iOS)](https://apps.apple.com/app/leben-in-deutschland-2026-lid/id6723899981) and [Android](https://play.google.com/store/apps/details?id=com.einbuergerungapp): practice all 300 general and 160 state questions of the naturalisation test. App page: https://lid-einbuergerung.de/de/app/
+- [Einbürgerungstest 2027 BAMF (iOS)](https://apps.apple.com/app/id6723899981): current iPhone and iPad listing, with all 300 general questions, the state questions, 14 languages and exam simulation.
+- [Leben in Deutschland 2026 (Android)](https://play.google.com/store/apps/details?id=com.einbuergerungapp): current Android listing for the same study product. App page: https://lid-einbuergerung.de/de/app/
 
 ## DTZ (Deutsch-Test für Zuwanderer)
 

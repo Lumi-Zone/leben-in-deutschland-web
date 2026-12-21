@@ -3,10 +3,15 @@ export const SITE_ORIGIN = 'https://lid-einbuergerung.de';
 export const ORGANIZATION_ENTITY_ID = `${SITE_ORIGIN}/de/#organization`;
 export const WEBSITE_ENTITY_ID = `${SITE_ORIGIN}/de/#website`;
 export const MOBILE_APP_ENTITY_ID = `${SITE_ORIGIN}/de/app/#mobile-app`;
+export const ANDROID_APP_ENTITY_ID = `${SITE_ORIGIN}/de/app/#android-app`;
+export const PUBLISHER_ENTITY_ID = `${SITE_ORIGIN}/de/#publisher`;
 
 export const APP_IDENTITY = {
-  canonicalName: 'Leben in Deutschland 2026 LiD',
+  canonicalName: 'Einbürgerungstest 2027 BAMF',
   alternateNames: [
+    'Leben in Deutschland 2027 Test',
+    'Leben in Deutschland LiD Test',
+    'Leben in Deutschland 2026 LiD',
     'Leben in Deutschland 310 Fragen',
     'Leben in Deutschland 2026',
     'Einbuergerungstest App',
@@ -16,8 +21,8 @@ export const APP_IDENTITY = {
   ios: {
     appId: '6723899981',
     bundleId: 'org.reactjs.native.example.Einbuergerung',
-    storeName: 'Leben in Deutschland 2026 LiD',
-    url: 'https://apps.apple.com/app/leben-in-deutschland-2026-lid/id6723899981',
+    storeName: 'Einbürgerungstest 2027 BAMF',
+    url: 'https://apps.apple.com/app/id6723899981',
   },
   android: {
     packageId: 'com.einbuergerungapp',

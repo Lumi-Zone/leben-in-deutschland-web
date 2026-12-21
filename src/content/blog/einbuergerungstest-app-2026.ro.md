@@ -30,6 +30,6 @@ Exersarea în browser e comodă dacă nu vrei să instalezi nimic sau să-ți fa
 
 ## Ce oferă aplicația noastră
 
-Leben in Deutschland 2026 LiD este disponibilă pentru iOS și Android. Acoperă cele 300 de întrebări generale, îți permite să alegi cele 10 întrebări ale unui land și include simulări de examen, favorite și urmărirea progresului. Site-ul poate fi folosit fără înregistrare.
+În iOS, aplicația este listată ca **Einbürgerungstest 2027 BAMF**, iar în Android ca **Leben in Deutschland 2026**. Ambele versiuni acoperă cele 300 de întrebări generale, permit alegerea celor 10 întrebări ale landului tău și includ simulări de examen, favorite și urmărirea progresului. Site-ul poate fi folosit fără înregistrare.
 
 Acesta este un produs de studiu independent, nu o aplicație oficială BAMF. Compară conținutul cu [centrul de testare online BAMF](https://oet.bamf.de/ords/oetut/f?p=514:1:0) înainte să te bazezi pe orice aplicație.

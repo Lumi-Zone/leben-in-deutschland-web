@@ -42,18 +42,18 @@ export const QUESTION_SOURCE_URL = 'https://oet.bamf.de/ords/oetut/f?p=514:1:0';
 
 /** The exam name people search for in each language; used as the title suffix of question pages. */
 export const testNames: Record<SupportedLang, string> = {
-  de: 'Einbürgerungstest 2026',
-  en: 'Leben in Deutschland test 2026',
-  tr: 'Leben in Deutschland testi 2026',
-  ar: 'الامتحان السياسي في ألمانيا 2026',
-  ua: 'Тест Leben in Deutschland 2026',
-  ru: 'Тест Leben in Deutschland 2026',
-  pl: 'Test na obywatelstwo Niemiec 2026',
-  fa: 'آزمون شهروندی آلمان ۲۰۲۶',
-  ps: 'د آلمان د تابعیت ازموینه ۲۰۲۶',
-  ro: 'Testul de cetățenie germană 2026',
-  it: 'Test di cittadinanza tedesca 2026',
-  es: 'Examen de ciudadanía alemana 2026',
+  de: 'Einbürgerungstest 2027',
+  en: 'Leben in Deutschland test 2027',
+  tr: 'Leben in Deutschland testi 2027',
+  ar: 'الامتحان السياسي في ألمانيا 2027',
+  ua: 'Тест Leben in Deutschland 2027',
+  ru: 'Тест Leben in Deutschland 2027',
+  pl: 'Test na obywatelstwo Niemiec 2027',
+  fa: 'آزمون شهروندی آلمان ۲۰۲۷',
+  ps: 'د آلمان د تابعیت ازموینه ۲۰۲۷',
+  ro: 'Testul de cetățenie germană 2027',
+  it: 'Test di cittadinanza tedesca 2027',
+  es: 'Examen de ciudadanía alemana 2027',
 };
 
 interface StateCopy {
@@ -64,18 +64,18 @@ interface StateCopy {
 
 /** `{state}` is replaced with the state's display name for the language. */
 export const stateCopy: Record<SupportedLang, StateCopy> = {
-  de: { title: '{state} Fragen | Einbürgerungstest Bundesland 2026', description: 'Alle offiziellen Bundesland-Fragen für {state}: einfach online für den Leben in Deutschland Test und Einbürgerungstest 2026 üben.', heading: '{state} Fragen' },
-  en: { title: '{state} questions | German citizenship test 2026', description: 'The 10 official {state} state questions with answers for the Leben in Deutschland and German citizenship test. Practise online for free.', heading: '{state}: the 10 state questions' },
-  tr: { title: '{state} eyalet soruları | Almanya vatandaşlık testi 2026', description: '{state} için 10 resmî eyalet sorusu ve cevapları: Leben in Deutschland ve vatandaşlık testine ücretsiz online hazırlan.', heading: '{state} eyalet soruları' },
-  ar: { title: 'أسئلة ولاية {state} | اختبار التجنيس الألماني 2026', description: 'الأسئلة الرسمية العشرة لولاية {state} مع الإجابات لاختبار Leben in Deutschland واختبار التجنيس. تدرّب مجانًا عبر الإنترنت.', heading: 'أسئلة ولاية {state}' },
-  ua: { title: 'Запитання землі {state} | Тест на громадянство 2026', description: '10 офіційних запитань землі {state} з відповідями для тесту Leben in Deutschland і тесту на громадянство Німеччини. Безкоштовна практика онлайн.', heading: 'Запитання землі {state}' },
-  ru: { title: 'Вопросы земли {state} | Тест на гражданство 2026', description: '10 официальных вопросов земли {state} с ответами для теста Leben in Deutschland и теста на гражданство Германии. Бесплатная практика онлайн.', heading: 'Вопросы земли {state}' },
-  pl: { title: 'Pytania dla landu {state} | Test na obywatelstwo 2026', description: '10 oficjalnych pytań dla landu {state} z odpowiedziami do testu Leben in Deutschland i testu na obywatelstwo Niemiec. Ćwicz bezpłatnie online.', heading: 'Pytania dla landu {state}' },
-  fa: { title: 'سوالات ایالت {state} | آزمون شهروندی آلمان ۲۰۲۶', description: '۱۰ سوال رسمی ایالت {state} با پاسخ برای آزمون Leben in Deutschland و آزمون تابعیت آلمان (Einbürgerungstest). رایگان و آنلاین تمرین کنید.', heading: 'سوالات ایالت {state}' },
-  ps: { title: 'د {state} ایالت پوښتنې | د آلمان د تابعیت ازموینه ۲۰۲۶', description: 'د {state} ایالت ۱۰ رسمي پوښتنې له ځوابونو سره، د Leben in Deutschland او د آلمان د تابعیت ازموینې (Einbürgerungstest) لپاره. وړیا آنلاین تمرین وکړئ.', heading: 'د {state} ایالت پوښتنې' },
-  ro: { title: 'Întrebările landului {state} | Test cetățenie 2026', description: 'Cele 10 întrebări oficiale pentru landul {state}, cu răspunsuri, pentru testul Leben in Deutschland și testul de cetățenie germană. Exersează gratuit online.', heading: 'Întrebările landului {state}' },
-  it: { title: 'Domande del Land {state} | Test di cittadinanza 2026', description: 'Le 10 domande ufficiali del Land {state} con le risposte per il test Leben in Deutschland e il test di cittadinanza tedesca. Esercitati gratis online.', heading: 'Domande del Land {state}' },
-  es: { title: 'Preguntas de {state} | Examen de ciudadanía 2026', description: 'Las 10 preguntas oficiales del estado federado de {state} con respuestas para el test Leben in Deutschland y el examen de ciudadanía alemana. Practica gratis online.', heading: 'Preguntas del estado de {state}' },
+  de: { title: '{state} Fragen | Einbürgerungstest Bundesland 2027', description: 'Alle offiziellen Bundesland-Fragen für {state}: einfach online für den Leben in Deutschland Test und Einbürgerungstest 2027 üben.', heading: '{state} Fragen' },
+  en: { title: '{state} questions | German citizenship test 2027', description: 'The 10 official {state} state questions with answers for the Leben in Deutschland and German citizenship test. Practise online for free.', heading: '{state}: the 10 state questions' },
+  tr: { title: '{state} eyalet soruları | Almanya vatandaşlık testi 2027', description: '{state} için 10 resmî eyalet sorusu ve cevapları: Leben in Deutschland ve vatandaşlık testine ücretsiz online hazırlan.', heading: '{state} eyalet soruları' },
+  ar: { title: 'أسئلة ولاية {state} | اختبار التجنيس الألماني 2027', description: 'الأسئلة الرسمية العشرة لولاية {state} مع الإجابات لاختبار Leben in Deutschland واختبار التجنيس. تدرّب مجانًا عبر الإنترنت.', heading: 'أسئلة ولاية {state}' },
+  ua: { title: 'Запитання землі {state} | Тест на громадянство 2027', description: '10 офіційних запитань землі {state} з відповідями для тесту Leben in Deutschland і тесту на громадянство Німеччини. Безкоштовна практика онлайн.', heading: 'Запитання землі {state}' },
+  ru: { title: 'Вопросы земли {state} | Тест на гражданство 2027', description: '10 официальных вопросов земли {state} с ответами для теста Leben in Deutschland и теста на гражданство Германии. Бесплатная практика онлайн.', heading: 'Вопросы земли {state}' },
+  pl: { title: 'Pytania dla landu {state} | Test na obywatelstwo 2027', description: '10 oficjalnych pytań dla landu {state} z odpowiedziami do testu Leben in Deutschland i testu na obywatelstwo Niemiec. Ćwicz bezpłatnie online.', heading: 'Pytania dla landu {state}' },
+  fa: { title: 'سوالات ایالت {state} | آزمون شهروندی آلمان ۲۰۲۷', description: '۱۰ سوال رسمی ایالت {state} با پاسخ برای آزمون Leben in Deutschland و آزمون تابعیت آلمان (Einbürgerungstest). رایگان و آنلاین تمرین کنید.', heading: 'سوالات ایالت {state}' },
+  ps: { title: 'د {state} ایالت پوښتنې | د آلمان د تابعیت ازموینه ۲۰۲۷', description: 'د {state} ایالت ۱۰ رسمي پوښتنې له ځوابونو سره، د Leben in Deutschland او د آلمان د تابعیت ازموینې (Einbürgerungstest) لپاره. وړیا آنلاین تمرین وکړئ.', heading: 'د {state} ایالت پوښتنې' },
+  ro: { title: 'Întrebările landului {state} | Test cetățenie 2027', description: 'Cele 10 întrebări oficiale pentru landul {state}, cu răspunsuri, pentru testul Leben in Deutschland și testul de cetățenie germană. Exersează gratuit online.', heading: 'Întrebările landului {state}' },
+  it: { title: 'Domande del Land {state} | Test di cittadinanza 2027', description: 'Le 10 domande ufficiali del Land {state} con le risposte per il test Leben in Deutschland e il test di cittadinanza tedesca. Esercitati gratis online.', heading: 'Domande del Land {state}' },
+  es: { title: 'Preguntas de {state} | Examen de ciudadanía 2027', description: 'Las 10 preguntas oficiales del estado federado de {state} con respuestas para el test Leben in Deutschland y el examen de ciudadanía alemana. Practica gratis online.', heading: 'Preguntas del estado de {state}' },
 };
 
 export function fillState(template: string, stateName: string): string {

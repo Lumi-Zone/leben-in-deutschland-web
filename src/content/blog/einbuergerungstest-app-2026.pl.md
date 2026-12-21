@@ -30,6 +30,6 @@ Przydatna aplikacja do testu na obywatelstwo powinna ułatwiać sprawdzenie, cze
 
 ## Co oferuje nasza aplikacja
 
-Leben in Deutschland 2026 LiD jest dostępna na iOS i Androida. Obejmuje 300 pytań ogólnych, pozwala wybrać 10 pytań jednego landu i zawiera symulacje egzaminu, ulubione oraz śledzenie postępów. Ze strony można korzystać bez rejestracji.
+W iOS aplikacja jest dostępna jako **Einbürgerungstest 2027 BAMF**, a w Androidzie jako **Leben in Deutschland 2026**. Obie wersje obejmują 300 pytań ogólnych, pozwalają wybrać 10 pytań swojego landu i zawierają symulacje egzaminu, ulubione oraz śledzenie postępów. Ze strony można korzystać bez rejestracji.
 
 To niezależny produkt edukacyjny, a nie oficjalna aplikacja BAMF. Zanim zaufasz jakiejkolwiek aplikacji, porównaj treść z [internetowym centrum testowym BAMF](https://oet.bamf.de/ords/oetut/f?p=514:1:0).

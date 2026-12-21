@@ -3,7 +3,7 @@ import "../styles/global.css";
 import { languages, useTranslations } from '../i18n/ui';
 import { getPath } from '../utils/navigation';
 import { getSeoLanguageMeta, serializeJsonLd } from '../utils/seo';
-import { ANDROID_PACKAGE_ID, APP_STORE_URL, IOS_APP_ID, MOBILE_APP_NAME, PLAY_STORE_URL, buildStoreUrls } from '../utils/appLinks';
+import { ANDROID_APP_NAME, ANDROID_PACKAGE_ID, APP_STORE_URL, IOS_APP_ID, IOS_APP_NAME, PLAY_STORE_URL, buildStoreUrls } from '../utils/appLinks';
 import { FACEBOOK_URL } from '../utils/social';
 import { DTZ_APP, dtzStoreUrl } from '../utils/dtzApp';
 import type { DtzProductPage } from '../data/dtz/appStore';
@@ -39,11 +39,11 @@ interface Props {
 const {
 	title,
 	lang = 'de',
-	description = "Kostenloses Training für den 'Leben in Deutschland' Test & Einbürgerungstest. Alle 300+ offiziellen Fragen für 2026. Jetzt üben!",
+	description = "Kostenloses Training für den 'Leben in Deutschland' Test & Einbürgerungstest. Alle 300+ offiziellen Fragen für 2027. Jetzt üben!",
 	canonical,
 	keywords = "leben in deutschland, einbürgerung, einbürgerungstest, bamf, 300 fragen, integrationskurs, bundesland fragen, politikkurs, orientierung, orientierungskurs, 310 fragen, test leben in deutschland, bayern fragen, berlin fragen, hamburg fragen",
 	image = "/og/og-default.png",
-	imageAlt = "Leben in Deutschland App - Einbuergerungstest 2026 Vorbereitung",
+	imageAlt = "Leben in Deutschland App - Einbürgerungstest 2027 Vorbereitung",
 	imageWidth = 1200,
 	imageHeight = 630,
 	imageType = "image/png",
@@ -119,7 +119,7 @@ const isDtz = app === 'dtz';
 const bannerStore = isDtz
 	? { ios: dtzStoreUrl('web_dtz_banner', dtzProductPage), android: '' }
 	: buildStoreUrls({ source: 'smart-banner', lang });
-const bannerAppName = isDtz ? DTZ_APP.name : MOBILE_APP_NAME;
+const bannerAppName = isDtz ? DTZ_APP.name : IOS_APP_NAME;
 const bannerSubtitle = isDtz ? DTZ_APP.developer : 'Lumi-Zone';
 const bannerIcon = isDtz ? DTZ_APP.icon : 'logo.png';
 const bannerGetLabel = bannerTranslate('banner.get');
@@ -149,10 +149,10 @@ const bannerDismissLabel = bannerTranslate('banner.dismiss');
             <>
                 <meta name="apple-itunes-app" content={`app-id=${IOS_APP_ID}, app-argument=${canonicalHref}`} />
                 <meta name="google-play-app" content={`app-id=${ANDROID_PACKAGE_ID}`} />
-                <meta property="al:ios:app_name" content={MOBILE_APP_NAME} />
+                <meta property="al:ios:app_name" content={IOS_APP_NAME} />
                 <meta property="al:ios:app_store_id" content={IOS_APP_ID} />
                 <meta property="al:ios:url" content={canonicalHref} />
-                <meta property="al:android:app_name" content={MOBILE_APP_NAME} />
+                <meta property="al:android:app_name" content={ANDROID_APP_NAME} />
                 <meta property="al:android:package" content={ANDROID_PACKAGE_ID} />
                 <meta property="al:android:url" content={canonicalHref} />
             </>
@@ -204,7 +204,7 @@ const bannerDismissLabel = bannerTranslate('banner.dismiss');
         <meta name="twitter:app:name:iphone" content={bannerAppName} />
         <meta name="twitter:app:id:iphone" content={isDtz ? DTZ_APP.appId : IOS_APP_ID} />
         <meta name="twitter:app:url:iphone" content={isDtz ? DTZ_APP.storeUrl : APP_STORE_URL} />
-        {!isDtz && <meta name="twitter:app:name:googleplay" content={MOBILE_APP_NAME} />}
+        {!isDtz && <meta name="twitter:app:name:googleplay" content={ANDROID_APP_NAME} />}
         {!isDtz && <meta name="twitter:app:id:googleplay" content={ANDROID_PACKAGE_ID} />}
         {!isDtz && <meta name="twitter:app:url:googleplay" content={PLAY_STORE_URL} />}
         
@@ -241,7 +241,7 @@ const bannerDismissLabel = bannerTranslate('banner.dismiss');
 			</div>
 
 			<div class="smart-banner-content">
-				<h3>{bannerAppName}</h3>
+				<h3 id="smart-banner-app-name">{bannerAppName}</h3>
 				<p>{bannerSubtitle}</p>
 			</div>
 
@@ -258,11 +258,12 @@ const bannerDismissLabel = bannerTranslate('banner.dismiss');
 			<slot />
 		</div>
 
-		<script is:inline define:vars={{ iosStoreUrl: bannerStore.ios, androidStoreUrl: bannerStore.android, bannerApp: app }}>
+		<script is:inline define:vars={{ iosStoreUrl: bannerStore.ios, androidStoreUrl: bannerStore.android, iosAppName: IOS_APP_NAME, androidAppName: ANDROID_APP_NAME, bannerApp: app }}>
 			(() => {
 				const banner = document.getElementById('smart-app-banner');
 				const closeButton = document.getElementById('smart-banner-close');
 				const openLink = document.getElementById('smart-banner-open');
+				const appName = document.getElementById('smart-banner-app-name');
 				if (!banner || !closeButton || !openLink) return;
 
 				const track = (eventName, data) => {
@@ -300,6 +301,7 @@ const bannerDismissLabel = bannerTranslate('banner.dismiss');
 				const platform = isAndroid ? 'android' : 'ios';
 				const context = isInAppBrowser ? 'in-app-browser' : 'browser';
 				openLink.href = isAndroid ? androidStoreUrl : iosStoreUrl;
+				if (appName && bannerApp !== 'dtz') appName.textContent = isAndroid ? androidAppName : iosAppName;
 
 				// A dismissal silences the banner for 30 days rather than forever, so a
 				// visitor returning months later is still offered the app.

@@ -4,7 +4,10 @@ export const IOS_APP_ID = APP_IDENTITY.ios.appId;
 export const IOS_BUNDLE_ID = APP_IDENTITY.ios.bundleId;
 export const ANDROID_PACKAGE_ID = APP_IDENTITY.android.packageId;
 
-export const MOBILE_APP_NAME = APP_IDENTITY.canonicalName;
+export const IOS_APP_NAME = APP_IDENTITY.ios.storeName;
+export const ANDROID_APP_NAME = APP_IDENTITY.android.storeName;
+/** Backwards-compatible alias for the primary (iOS) public product name. */
+export const MOBILE_APP_NAME = IOS_APP_NAME;
 export const MOBILE_APP_ALTERNATE_NAMES = [...APP_IDENTITY.alternateNames];
 
 /**

@@ -203,7 +203,7 @@ test('encoded codes decode back to their payload across every supported version'
   const payloads = [
     'https://lid-einbuergerung.de/de/app/',
     'A',
-    'https://apps.apple.com/app/leben-in-deutschland-2026-lid/id6723899981?mt=8&ct=web-desktop-qr-de',
+    'https://apps.apple.com/app/id6723899981?mt=8&ct=web-desktop-qr-de',
     'https://play.google.com/store/apps/details?id=com.einbuergerungapp&referrer=utm_source%3Dlid-web%26utm_medium%3Ddesktop-qr%26utm_campaign%3Dweb2app',
     'Einbürgerungstest — Umlaute und ein Em-Dash, damit UTF-8 mitgeprüft wird.',
     'x'.repeat(213),

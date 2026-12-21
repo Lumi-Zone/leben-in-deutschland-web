@@ -277,7 +277,7 @@ const shared = {
 const variants = {
   'leben-in-deutschland-online': {
     de: {
-      title: 'Leben in Deutschland online üben | 460 Fragen & Test 2026',
+      title: 'Leben in Deutschland 2027 online üben | 310 Fragen',
       description: 'Leben in Deutschland kostenlos online üben: 300 allgemeine Fragen, 10 passende Bundesland-Fragen, 33-Fragen-Simulation und App.',
       keywords: 'Leben in Deutschland online, LiD Test üben, Leben in Deutschland App, 460 Fragen, 310 Fragen',
       eyebrow: 'Kostenlose LiD-Vorbereitung', heading: 'Leben in Deutschland online üben',

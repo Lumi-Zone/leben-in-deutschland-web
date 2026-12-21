@@ -113,7 +113,7 @@ for (const lang of ['de', 'en', 'tr', 'ar', 'ua', 'ru', 'pl', 'fa', 'ps', 'ro', 
   }
   if (lang !== 'de') {
     const stateTitle = pages.get(`${origin}/${lang}/bayern-fragen/`)?.html.match(/<title>([^<]*)<\/title>/)?.[1] ?? '';
-    assertPage(!stateTitle.includes('Bundesland 2026'), `${lang}: state page title is still the German fallback`);
+    assertPage(!stateTitle.includes('Bundesland 2027'), `${lang}: state page title is still the German fallback`);
   }
 }
 for (const lang of priorityLanguages) {
@@ -234,7 +234,8 @@ for (const lang of priorityLanguages) {
   const appHtml = pages.get(`${origin}/${lang}/app/`)?.html ?? '';
   assertPage(homeHtml.includes(canonicalAppId) && appHtml.includes(canonicalAppId), `${lang}: canonical mobile app @id mismatch`);
   assertPage(homeHtml.includes(canonicalOrganizationId) && appHtml.includes(canonicalOrganizationId), `${lang}: canonical organization @id mismatch`);
-  assertPage(appHtml.includes('Leben in Deutschland 2026 LiD'), `${lang}: canonical app name missing`);
+  assertPage(appHtml.includes('Einbürgerungstest 2027 BAMF'), `${lang}: current iOS app name missing`);
+  assertPage(appHtml.includes('Leben in Deutschland 2026'), `${lang}: current Android app name missing`);
   assertPage(!appHtml.includes('4.8 ★') && !appHtml.includes('"@type":"Review"'), `${lang}: unverifiable aggregate rating or Review JSON-LD found`);
 }
 const robots = await readFile(path.join(root, 'robots.txt'), 'utf8');

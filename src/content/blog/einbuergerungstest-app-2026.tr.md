@@ -30,7 +30,7 @@ Kurulum veya üyelik istemiyorsanız tarayıcıda çalışmak pratiktir. Mobil u
 
 ## Bizim uygulamamız ne sunuyor?
 
-Leben in Deutschland 2026 LiD, iOS ve Android'de bulunur. 300 genel soruyu kapsar, eyaletinizin 10 sorusunu seçmenizi sağlar; deneme sınavı, favoriler ve ilerleme takibi sunar. Web sitesi kayıt olmadan kullanılabilir.
+Uygulama iOS'ta **Einbürgerungstest 2027 BAMF**, Android'de ise **Leben in Deutschland 2026** adıyla yayımlanır. İki sürüm de 300 genel soruyu kapsar, eyaletinizin 10 sorusunu seçmenizi sağlar; deneme sınavı, favoriler ve ilerleme takibi sunar. Web sitesi kayıt olmadan kullanılabilir.
 
 Bu bağımsız bir çalışma ürünüdür; resmî BAMF uygulaması değildir. Her uygulamanın içeriğini [BAMF Online Test Merkezi](https://oet.bamf.de/ords/oetut/f?p=514:1:0) ile karşılaştırın.
 

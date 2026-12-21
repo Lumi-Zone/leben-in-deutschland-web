@@ -1,6 +1,6 @@
 # App Store ve Google Play kabul listesi
 
-Site tarafındaki tekil ürün adı `Leben in Deutschland 2026 LiD` olarak tanımlıdır. Alternatif ifadeler açıklama ve anahtar kelimelerde kullanılabilir: `Einbürgerungstest App`, `310 Fragen`.
+Site, mağazalardaki mevcut adları ayrı ürün varlıkları olarak tanımlar: iOS için `Einbürgerungstest 2027 BAMF`, Android için şimdilik `Leben in Deutschland 2026`. Eski iOS adları ve `Einbürgerungstest App`, `310 Fragen` ifadeleri iOS tarafında alternatif ad olarak korunur.
 
 ## Ortak ürün mesajı
 

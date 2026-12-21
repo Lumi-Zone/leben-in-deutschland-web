@@ -26,7 +26,7 @@ export interface AppPageCopy {
 const appPageCopy: Record<SupportedLang, AppPageCopy> = {
   de: {
     meta: {
-      title: 'Leben in Deutschland App für iOS & Android | Einbürgerungstest 2026',
+      title: 'Leben in Deutschland App für iOS & Android | Einbürgerungstest 2027',
       description: 'Laden Sie die Leben in Deutschland App für iOS und Android herunter: 310 Fragen, Prüfungssimulation, Lernfortschritt und mehrsprachige Erklärungen.',
       keywords: 'Leben in Deutschland App, Einbürgerungstest App, Leben in Deutschland 310 Fragen, BAMF App, iOS, Android, Prüfungssimulation',
     },
@@ -61,7 +61,7 @@ const appPageCopy: Record<SupportedLang, AppPageCopy> = {
   },
   en: {
     meta: {
-      title: 'Leben in Deutschland App for iOS & Android | Naturalization Test 2026',
+      title: 'Leben in Deutschland App for iOS & Android | Naturalization Test 2027',
       description: 'Download the Leben in Deutschland app for iOS and Android with 310 questions, exam simulation, learning progress, and multilingual explanations.',
       keywords: 'Leben in Deutschland app, naturalization test app, 310 questions, BAMF app, iOS, Android, exam simulation',
     },
@@ -96,7 +96,7 @@ const appPageCopy: Record<SupportedLang, AppPageCopy> = {
   },
   tr: {
     meta: {
-      title: 'iOS ve Android için Leben in Deutschland Uygulaması | Vatandaşlık Testi 2026',
+      title: 'iOS ve Android için Leben in Deutschland Uygulaması | Vatandaşlık Testi 2027',
       description: '310 soru, sınav simülasyonu, öğrenme takibi ve çok dilli açıklamalarla Leben in Deutschland uygulamasını iOS ve Android için indirin.',
       keywords: 'Leben in Deutschland uygulaması, vatandaşlık testi uygulaması, 310 soru, BAMF, iOS, Android, sınav simülasyonu',
     },
@@ -131,7 +131,7 @@ const appPageCopy: Record<SupportedLang, AppPageCopy> = {
   },
   ar: {
     meta: {
-      title: 'تطبيق Leben in Deutschland لنظامي iOS وAndroid | اختبار التجنّس 2026',
+      title: 'تطبيق Leben in Deutschland لنظامي iOS وAndroid | اختبار التجنّس 2027',
       description: 'نزّل تطبيق Leben in Deutschland لنظامي iOS وAndroid وتدرّب على 310 أسئلة مع محاكاة للاختبار وتتبع التقدم وشروحات متعددة اللغات.',
       keywords: 'تطبيق Leben in Deutschland، اختبار التجنّس، 310 أسئلة، BAMF، iOS، Android، محاكاة الاختبار',
     },
@@ -166,7 +166,7 @@ const appPageCopy: Record<SupportedLang, AppPageCopy> = {
   },
   ua: {
     meta: {
-      title: 'Застосунок Leben in Deutschland для iOS та Android | Тест на громадянство 2026',
+      title: 'Застосунок Leben in Deutschland для iOS та Android | Тест на громадянство 2027',
       description: 'Завантажте Leben in Deutschland для iOS та Android: 310 запитань, симуляція іспиту, відстеження прогресу й багатомовні пояснення.',
       keywords: 'Leben in Deutschland, застосунок для тесту на громадянство, 310 запитань, BAMF, iOS, Android, симуляція іспиту',
     },
@@ -201,7 +201,7 @@ const appPageCopy: Record<SupportedLang, AppPageCopy> = {
   },
   ru: {
     meta: {
-      title: 'Приложение Leben in Deutschland для iOS и Android | Тест на гражданство 2026',
+      title: 'Приложение Leben in Deutschland для iOS и Android | Тест на гражданство 2027',
       description: 'Скачайте Leben in Deutschland для iOS и Android: 310 вопросов, симуляция экзамена, отслеживание прогресса и многоязычные объяснения.',
       keywords: 'Leben in Deutschland, приложение для теста на гражданство, 310 вопросов, BAMF, iOS, Android, симуляция экзамена',
     },
@@ -236,7 +236,7 @@ const appPageCopy: Record<SupportedLang, AppPageCopy> = {
   },
   pl: {
     meta: {
-      title: 'Aplikacja Leben in Deutschland na iOS i Android | Test na obywatelstwo 2026',
+      title: 'Aplikacja Leben in Deutschland na iOS i Android | Test na obywatelstwo 2027',
       description: 'Pobierz Leben in Deutschland na iOS i Android: 310 pytań, symulacja egzaminu, śledzenie postępów i wielojęzyczne wyjaśnienia.',
       keywords: 'Leben in Deutschland, aplikacja do testu na obywatelstwo, 310 pytań, BAMF, iOS, Android, symulacja egzaminu',
     },
@@ -271,7 +271,7 @@ const appPageCopy: Record<SupportedLang, AppPageCopy> = {
   },
   fa: {
     meta: {
-      title: 'اپلیکیشن Leben in Deutschland برای iOS و Android | آزمون تابعیت 2026',
+      title: 'اپلیکیشن Leben in Deutschland برای iOS و Android | آزمون تابعیت 2027',
       description: 'اپلیکیشن Leben in Deutschland را برای iOS و Android دانلود کنید: 310 سؤال، شبیه‌سازی آزمون، پیگیری پیشرفت و توضیحات چندزبانه.',
       keywords: 'اپلیکیشن Leben in Deutschland، آزمون تابعیت، 310 سؤال، BAMF، iOS، Android، شبیه‌سازی آزمون',
     },
@@ -306,7 +306,7 @@ const appPageCopy: Record<SupportedLang, AppPageCopy> = {
   },
   ps: {
     meta: {
-      title: 'د iOS او Android لپاره Leben in Deutschland اپ | د تابعیت ازموینه 2026',
+      title: 'د iOS او Android لپاره Leben in Deutschland اپ | د تابعیت ازموینه 2027',
       description: 'د iOS او Android لپاره Leben in Deutschland اپ ډاونلوډ کړئ: 310 پوښتنې، د ازموینې تمرین، د پرمختګ څارنه او څو ژبې تشریحات.',
       keywords: 'Leben in Deutschland اپ، د تابعیت ازموینه، 310 پوښتنې، BAMF، iOS، Android، د ازموینې تمرین',
     },
@@ -341,7 +341,7 @@ const appPageCopy: Record<SupportedLang, AppPageCopy> = {
   },
   ro: {
     meta: {
-      title: 'Aplicația Leben in Deutschland pentru iOS și Android | Test de cetățenie 2026',
+      title: 'Aplicația Leben in Deutschland pentru iOS și Android | Test de cetățenie 2027',
       description: 'Descarcă Leben in Deutschland pentru iOS și Android: 310 întrebări, simulare de examen, progres și explicații în mai multe limbi.',
       keywords: 'Leben in Deutschland, aplicație test cetățenie, 310 întrebări, BAMF, iOS, Android, simulare examen',
     },
@@ -376,7 +376,7 @@ const appPageCopy: Record<SupportedLang, AppPageCopy> = {
   },
   it: {
     meta: {
-      title: 'App Leben in Deutschland per iOS e Android | Test di cittadinanza 2026',
+      title: 'App Leben in Deutschland per iOS e Android | Test di cittadinanza 2027',
       description: 'Scarica Leben in Deutschland per iOS e Android: 310 domande, simulazione d’esame, monitoraggio dei progressi e spiegazioni multilingue.',
       keywords: 'Leben in Deutschland, app test cittadinanza, 310 domande, BAMF, iOS, Android, simulazione esame',
     },
@@ -411,7 +411,7 @@ const appPageCopy: Record<SupportedLang, AppPageCopy> = {
   },
   es: {
     meta: {
-      title: 'App Leben in Deutschland para iOS y Android | Test de ciudadanía 2026',
+      title: 'App Leben in Deutschland para iOS y Android | Test de ciudadanía 2027',
       description: 'Descarga Leben in Deutschland para iOS y Android: 310 preguntas, simulación de examen, seguimiento del progreso y explicaciones multilingües.',
       keywords: 'Leben in Deutschland, app test ciudadanía, 310 preguntas, BAMF, iOS, Android, simulación de examen',
     },
