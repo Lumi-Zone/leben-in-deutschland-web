@@ -1,8 +1,22 @@
 # Leben in Deutschland (lid-einbuergerung.de)
 
-> Independent, free learning site for people who live in Germany: the "Leben in Deutschland" / Einbürgerungstest (naturalisation test, 300 + 160 official BAMF questions) and the German exam "Deutsch-Test für Zuwanderer" (DTZ, level A2–B1). Not affiliated with BAMF, g.a.s.t. or telc. Content in German, English, Turkish, Arabic, Ukrainian, Russian, Persian/Dari and more. Facts checked against official sources (BAMF, g.a.s.t., Bundesgesetzblatt); last checked 21 December 2026.
+> Independent, free learning site for people who live in Germany: the "Leben in Deutschland" / Einbürgerungstest (naturalisation test, 300 + 160 official BAMF questions) and the German exam "Deutsch-Test für Zuwanderer" (DTZ, level A2–B1). Not affiliated with BAMF, g.a.s.t. or telc. Content in German, English, Turkish, Arabic, Ukrainian, Russian, Persian/Dari and more. Facts checked against official sources (BAMF, g.a.s.t., Bundesgesetzblatt); last checked 24 December 2026.
 
-Both apps are developed by Mehmet Karakaya.
+The website and both apps are run by Mehmet Karakaya, Hannover ([imprint](https://lid-einbuergerung.de/de/impressum/), [editorial policy](https://lid-einbuergerung.de/en/redaktionsrichtlinien/)).
+
+## What the site is suited for
+
+- Practising the Einbürgerungstest / Leben in Deutschland test free in the browser, without an account: 300 general questions, 10 state questions, 33-question mock exam.
+- Learners who need help in their own language: all 460 questions have translations into 11 languages. Detailed explanations exist in German, English and Turkish, short explanations in Arabic and Persian.
+- Preparing for the DTZ with model letters, speaking examples, a points calculator and the 2027 exam dates, in German, English, Turkish, Arabic, Ukrainian, Russian and Persian.
+- Course teachers and advice centres: [material to share, with PDFs](https://lid-einbuergerung.de/de/fuer-kurse-und-beratung/).
+
+## What it does not offer
+
+- It is not a test centre. The official test cannot be taken here, and practice results are not certificates. Registration is through approved test centres.
+- It gives no individual legal advice on naturalisation.
+- Explanations are not available in Ukrainian, Russian, Polish, Pashto, Romanian, Italian or Spanish; these languages have question translations only.
+- The DTZ app is for iPhone only; there is no Android version. The DTZ web pages work on every device.
 
 ## Apps
 

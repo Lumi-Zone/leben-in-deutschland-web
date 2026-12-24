@@ -1,0 +1,25 @@
+---
+import { siteAnswers } from '../data/siteAnswers';
+import { dtzPath } from '../data/dtz';
+import { getPath } from '../utils/navigation';
+import type { SupportedLang } from '../types/language';
+
+interface Props { lang: SupportedLang }
+const { lang } = Astro.props;
+const copy = siteAnswers[lang];
+const dtz = dtzPath('hub', lang);
+---
+<section class="home-section home-shell" id="kurz-gefragt" aria-labelledby="site-answers-title" data-site-answers={lang}>
+  <div class="home-section-head"><h2 id="site-answers-title">{copy.heading}</h2></div>
+  <div class="home-answers">
+    {copy.items.map(({ question, answer }, index) => (
+      <article>
+        <h3>{question}</h3>
+        <p>{answer}</p>
+        {index === copy.items.length - 1 && (
+          <a class="home-text-link" href={getPath(dtz.path)} hreflang={dtz.lang} data-umami-event="dtz-crosslink-click" data-umami-event-location="home-answers" data-umami-event-lang={lang}>{copy.dtzLink} <span aria-hidden="true">→</span></a>
+        )}
+      </article>
+    ))}
+  </div>
+</section>

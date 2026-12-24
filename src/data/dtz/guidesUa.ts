@@ -2,7 +2,7 @@ import type { DtzPageCopy } from './types';
 import { brief as deBrief, sprechen as deSprechen, punkte as dePunkte, pruefung as dePruefung } from './de';
 
 export const pruefung: DtzPageCopy = {
-  title: 'Іспит DTZ B1: структура, тривалість і перебіг (2026)',
+  title: 'Іспит DTZ B1: структура, тривалість і перебіг (2027)',
   description: 'Іспит з німецької для мігрантів: аудіювання (≈25 хв), читання (45 хв), письмо (30 хв) і говоріння (≈16 хв). Як проходить DTZ, з порадами для кожної частини.',
   eyebrow: 'Deutsch-Test für Zuwanderer',
   h1: 'Іспит DTZ: перебіг і структура',
@@ -56,7 +56,7 @@ export const pruefung: DtzPageCopy = {
 };
 
 export const punkte: DtzPageCopy = {
-  title: 'Калькулятор балів DTZ: B1 чи A2? (таблиця 2026)',
+  title: 'Калькулятор балів DTZ: B1 чи A2? (таблиця 2027)',
   description: 'Таблиця балів DTZ: аудіювання і читання — B1 від 33 з 45, письмо — від 15 з 20, говоріння — від 75 з 100. Пояснення нового правила з 1 листопада 2026 року.',
   eyebrow: 'Бали та оцінювання DTZ',
   h1: 'Бали DTZ: коли B1, а коли A2?',

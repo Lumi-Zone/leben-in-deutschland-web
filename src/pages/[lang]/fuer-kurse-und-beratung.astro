@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
 import { APP_STORE_URL, PLAY_STORE_URL } from '../../utils/appLinks';
 import { getPath } from '../../utils/navigation';
+import { dtzPath } from '../../data/dtz';
 import { BAMF_QUESTION_CATALOG, BAMF_TEST_SOURCE, type PriorityContentLang } from '../../data/seoLandingContent';
 
 const priorityLanguages: PriorityContentLang[] = ['de', 'en', 'tr'];
@@ -10,39 +11,46 @@ export function getStaticPaths() { return ['de', 'en', 'tr'].map((lang) => ({ pa
 const { lang } = Astro.props as { lang: PriorityContentLang };
 const copy = {
   de: {
-    title: 'Kostenlose LiD-Lernhilfe für Kurse und Beratungsstellen',
-    description: 'Sachinformationen und direkte Links zur kostenlosen Leben-in-Deutschland- und Einbürgerungstest-Vorbereitung für VHS, Kurse und Beratung.',
+    title: 'Kostenloses Lernmaterial zu LiD und DTZ für Kurse und Beratung',
+    description: 'Für VHS, Integrationskurse und Beratung: kostenlose Übungen zum Einbürgerungstest und zum DTZ, Musterbriefe und Sprechübungen als PDF, ohne Anmeldung.',
     eyebrow: 'Für Bildung und Beratung', heading: 'Eine kostenlose Lernhilfe zum Weitergeben',
     intro: 'Diese Seite fasst die wichtigsten Angaben zusammen, damit Kursleitungen und Beratungsstellen das Angebot prüfen und transparent weiterempfehlen können.',
     useTitle: 'Was Lernende kostenlos nutzen können',
     uses: ['300 allgemeine BAMF-Fragen und 10 Fragen des gewählten Bundeslandes', 'Zu allen 460 Fragen Erklärungen mit Hintergrund, Merkhilfe und Rechtsgrundlage auf Deutsch, Englisch und Türkisch', 'Kurze Erklärungen zu allen 460 Fragen auch auf Arabisch und Persisch', '33-Fragen-Prüfungssimulation im Browser', 'Deutsch und unterstützende Übersetzungen in insgesamt 12 Web-Sprachen', 'Nutzung ohne Konto oder Registrierung', 'iOS- und Android-App mit Favoriten und Lernfortschritt'],
+    dtzTitle: 'Für den Deutsch-Test für Zuwanderer (DTZ)', dtzNote: 'Auf Deutsch, Englisch, Türkisch, Arabisch, Ukrainisch, Russisch und Persisch. Die Website nennt auch eine iPhone-App für den DTZ, die kostenpflichtige Funktionen hat.',
+    dtz: ['12 Musterbriefe mit Übersetzung, auch als PDF', '6 Bilder und 6 Dialoge für Sprechen Teil 2 und 3, auch als PDF', 'Punkterechner für B1 und A2 nach der Regel seit 1. November 2026', 'Ergebnisse und Prüfungstermine 2027'],
     factsTitle: 'Sachliche Einordnung',
     facts: 'Das Angebot ist unabhängig und keine BAMF-Website oder Prüfstelle. Die Übersetzungen sind Lernhilfen; die echte Prüfung findet auf Deutsch bei einer zugelassenen Stelle statt.',
     shareTitle: 'Direkt weitergeben', website: 'Kostenlos im Browser üben', app: 'App für iOS und Android', policy: 'Redaktions- und Quellenstandard',
   },
   en: {
-    title: 'Free LiD study resource for courses and advice centres',
-    description: 'Verified facts and direct links to free Leben in Deutschland and naturalization test preparation for courses and migration advice services.',
+    title: 'Free LiD and DTZ study material for courses and advice centres',
+    description: 'For integration courses and advice services: free practice for the naturalisation test and the DTZ, model letters and speaking practice as PDF, no account.',
     eyebrow: 'For education and advice', heading: 'A free study resource you can share',
     intro: 'This page summarises the essential facts so course teachers and advice services can review the resource and recommend it transparently.',
     useTitle: 'What learners can use for free',
     uses: ['300 general BAMF questions and the 10 questions for the selected federal state', 'Explanations for all 460 questions with background, memory tips and legal basis in German, English and Turkish', 'Short explanations for all 460 questions also in Arabic and Persian', 'A 33-question browser-based exam simulation', 'German plus study translations across 12 web languages', 'No account or registration required', 'iOS and Android app with favourites and progress tracking'],
+    dtzTitle: 'For the German test for immigrants (DTZ)', dtzNote: 'In German, English, Turkish, Arabic, Ukrainian, Russian and Persian. The website also mentions an iPhone app for the DTZ that has paid features.',
+    dtz: ['12 model letters with translation, also as PDF', '6 photos and 6 dialogues for speaking parts 2 and 3, also as PDF', 'Points calculator for B1 and A2 under the rule in force since 1 November 2026', 'Results and exam dates for 2027'],
     factsTitle: 'Important context',
     facts: 'This is an independent resource, not a BAMF website or test centre. Translations support learning; the recognised exam is taken in German at an approved centre.',
     shareTitle: 'Share direct links', website: 'Practise free in the browser', app: 'App for iOS and Android', policy: 'Editorial and sourcing standard',
   },
   tr: {
-    title: 'Kurslar ve danışma merkezleri için ücretsiz LiD çalışma kaynağı',
-    description: 'Kurslar ve göç danışmanlığı için ücretsiz Leben in Deutschland ve vatandaşlık testi hazırlığına ilişkin doğrulanabilir bilgiler ve bağlantılar.',
+    title: 'Kurslar ve danışma merkezleri için ücretsiz LiD ve DTZ kaynağı',
+    description: 'Uyum kursları ve danışma merkezleri için: vatandaşlık testi ve DTZ alıştırmaları, PDF olarak örnek mektuplar ve konuşma alıştırmaları, ücretsiz ve kayıtsız.',
     eyebrow: 'Eğitim ve danışmanlık için', heading: 'Paylaşabileceğiniz ücretsiz çalışma kaynağı',
     intro: 'Bu sayfa, kurs eğitmenleri ve danışma merkezlerinin kaynağı inceleyip şeffaf biçimde önerebilmesi için temel bilgileri bir araya getirir.',
     useTitle: 'Öğrencilerin ücretsiz kullanabileceği özellikler',
     uses: ['300 genel BAMF sorusu ve seçilen eyaletin 10 sorusu', '460 sorunun hepsi için arka plan, akılda tutma ipucu ve yasal dayanak içeren Almanca, İngilizce ve Türkçe açıklamalar', '460 sorunun tamamı için Arapça ve Farsça kısa açıklamalar', 'Tarayıcıda 33 soruluk deneme sınavı', 'Almanca ve toplam 12 web dilinde yardımcı çeviriler', 'Hesap açmadan ve kayıt olmadan kullanım', 'Favoriler ve ilerleme takibi sunan iOS ve Android uygulaması'],
+    dtzTitle: 'Göçmenler için Almanca sınavı (DTZ) için', dtzNote: 'Almanca, İngilizce, Türkçe, Arapça, Ukraynaca, Rusça ve Farsça. Site, DTZ için ücretli özellikleri de olan bir iPhone uygulamasından da söz eder.',
+    dtz: ['Çevirileriyle 12 örnek mektup, PDF olarak da', 'Konuşma bölümünün 2. ve 3. kısmı için 6 fotoğraf ve 6 diyalog, PDF olarak da', '1 Kasım 2026’dan beri geçerli kurala göre B1 ve A2 puan hesaplayıcı', 'Sonuçlar ve 2027 sınav tarihleri'],
     factsTitle: 'Önemli açıklama',
     facts: 'Bu bağımsız bir çalışma kaynağıdır; BAMF sitesi veya sınav merkezi değildir. Çeviriler öğrenmeye yardımcıdır; tanınan gerçek sınav Almanca olarak yetkili bir merkezde yapılır.',
     shareTitle: 'Doğrudan bağlantıları paylaşın', website: 'Tarayıcıda ücretsiz çalış', app: 'iOS ve Android uygulaması', policy: 'Editoryal ve kaynak standardı',
   },
 }[lang];
+const dtzLinks = (['brief', 'sprechen', 'punkte', 'ergebnisse'] as const).map((key, index) => ({ label: copy.dtz[index], href: getPath(dtzPath(key, lang).path) }));
 const canonicalPath = getPath(`${lang}/fuer-kurse-und-beratung/`);
 const pageUrl = new URL(canonicalPath, Astro.site || 'https://lid-einbuergerung.de').href;
 const schema = { '@context': 'https://schema.org', '@type': 'AboutPage', name: copy.title, description: copy.description, url: pageUrl, inLanguage: lang, citation: [BAMF_TEST_SOURCE, BAMF_QUESTION_CATALOG] };
@@ -70,6 +78,11 @@ const schema = { '@context': 'https://schema.org', '@type': 'AboutPage', name: c
           </div>
         </section>
       </div>
+      <section class="mt-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm md:p-8" id="dtz">
+        <h2 class="text-2xl font-extrabold text-slate-950">{copy.dtzTitle}</h2>
+        <ul class="mt-5 space-y-3">{dtzLinks.map((item) => <li><a class="font-semibold text-blue-800 underline underline-offset-4" href={item.href}>{item.label}</a></li>)}</ul>
+        <p class="mt-5 leading-relaxed text-slate-700">{copy.dtzNote}</p>
+      </section>
       <section class="mt-8 rounded-2xl border border-blue-200 bg-blue-50 p-6 md:p-8">
         <h2 class="text-2xl font-extrabold text-slate-950">{copy.shareTitle}</h2>
         <div class="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap">

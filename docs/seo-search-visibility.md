@@ -2,6 +2,28 @@
 
 Bu değişiklikler mevcut Astro / GitHub Pages yayını içindir. Yeni alan adına veya farklı bir hosting hizmetine taşımayın; canonical adresler `https://lid-einbuergerung.de` üzerinde kalır.
 
+## 24 Aralık 2026: yapay zekâ asistanlarının siteyi önermesi
+
+Yayın öncesi ölçüm, tek web arama aracıyla 5 sorgu (sonuçlar aramadan aramaya değişebilir):
+
+| Sorgu | Sonuç |
+| --- | --- |
+| beste kostenlose Website Einbürgerungstest üben 2027 … | görünmedi; migrando, techconcepts, App Store sayfaları |
+| best free website to practice German citizenship test … | alan adımız yok; eski `lumi-zone.github.io` adresi kaynak gösterildi (301 ile bize yönleniyor) |
+| lid-einbuergerung.de Einbürgerungstest | görünmedi |
+| DTZ B1 Prüfung online üben kostenlos … | görünmedi; Goethe sayfaları |
+| Deutsch-Test für Zuwanderer DTZ Punkte B1 neue Regel … | görünmedi; migrando, asyl.net |
+
+Arama yalnızca bizim sitemizle sınırlandığında sayfalar bulunuyor. Demek ki tarama çalışıyor; eksik olan, sitenin dışarıdan tanınması.
+
+- Ana sayfada 12 dilde beş soru ve cevap (`src/data/siteAnswers.ts`) ile aynı metni taşıyan FAQPage verisi. `seo:audit` ikisinin aynı olduğunu denetler.
+- `llms.txt`: sitenin kime uygun olduğu ve neyi sunmadığı.
+- Kurs ve danışma sayfasına DTZ materyali; editoryal politikaya yapay zekâ kullanımı bölümü.
+- Uygulama tanıtım şeridindeki "Lumi-Zone" adı, künyedeki geliştirici adıyla değiştirildi.
+- DTZ başlıklarında yıl 2027.
+
+Aynı beş sorguyu şubat başında tekrarlayın.
+
 ## 21 Aralık 2026 incelemesi
 
 ### Arapça ve Farsça kapsamı

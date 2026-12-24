@@ -309,6 +309,18 @@ for (const lang of ['ar', 'fa']) {
     catalogue.anchors.includes(`/${lang}/frage/${id}/`)), `${lang}: missing explanation guide links`);
 }
 
+// The home page answers "what is this site" in the reader's language; the visible text and FAQPage data must match.
+for (const lang of ['de', 'en', 'tr', 'ar', 'ua', 'ru', 'pl', 'fa', 'ps', 'ro', 'it', 'es']) {
+  const home = pages.get(`${origin}/${lang}/`);
+  const section = decode(home?.body.match(/<section\b[^>]*data-site-answers="[^"]+"[^>]*>([\s\S]*?)<\/section>/)?.[1] ?? '');
+  const graphs = [...(home?.html ?? '').matchAll(/<script[^>]*ld\+json[^>]*>([\s\S]*?)<\/script>/g)].map(([, json]) => JSON.parse(json));
+  const faq = graphs.flatMap((graph) => graph['@graph'] ?? [graph]).filter((node) => node['@type'] === 'FAQPage');
+  assertPage(faq.length === 1 && faq[0].mainEntity.length === 5, `${lang}: home must carry one FAQPage with five answers`);
+  for (const { name, acceptedAnswer } of faq[0]?.mainEntity ?? []) {
+    assertPage(section.includes(name) && section.includes(acceptedAnswer.text), `${lang}: home answer is not visible on the page: ${name}`);
+  }
+}
+
 const canonicalOrganizationId = `${origin}/de/#organization`;
 for (const lang of priorityLanguages) {
   const homeHtml = pages.get(`${origin}/${lang}/`)?.html ?? '';

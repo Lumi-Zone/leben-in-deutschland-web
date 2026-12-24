@@ -85,6 +85,8 @@
 .home-blog h3{font-size:1.15rem;font-weight:650;line-height:1.5;letter-spacing:-.025em;margin-bottom:10px}
 .home-blog-description{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:1rem;line-height:1.7;color:#687569;margin-bottom:18px}
 .home-reviews{background:#eef2e8;border-block:1px solid #dfe6d7}.home-reviews>section{background:transparent}
+.home-answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 44px}.home-answers h3{font-size:1.05rem;line-height:1.4;font-weight:650;letter-spacing:-.02em;margin-bottom:8px}.home-answers p{font-size:1rem;line-height:1.7;color:#55645b;max-width:62ch}.home-answers a{margin-top:10px}
+@media(max-width:760px){.home-answers{grid-template-columns:minmax(0,1fr);gap:24px}}
 .home-resources{padding-block:48px}.home-resources h2{font-size:1.15rem;font-weight:650;letter-spacing:-.02em;margin-bottom:18px}
 .home-resources nav{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 25px}.home-resources a{font-size:.8rem;color:#627165;display:flex;justify-content:space-between;gap:10px;padding-block:10px;border-bottom:1px solid #dce4d7}
 .home-resources a:hover{color:#17623e}

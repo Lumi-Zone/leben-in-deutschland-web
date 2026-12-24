@@ -2,6 +2,8 @@
 import { dtzPath } from '../../data/dtz';
 import Layout from '../../layouts/Layout.astro';
 import DtzCrossLink from '../../components/DtzCrossLink.astro';
+import SiteAnswers from '../../components/SiteAnswers.astro';
+import { siteAnswersSchema } from '../../data/siteAnswers';
 import questions from '../../data/questions.json';
 import { useTranslations } from '../../i18n/ui';
 import { fillState, homeSearchCopy, searchCopy, stateCopy, QUESTION_SOURCE_URL } from '../../i18n/seo';
@@ -264,7 +266,7 @@ const breadcrumbSchema = {
 };
 const homeSchemaGraph = {
 	'@context': 'https://schema.org',
-	'@graph': [organizationSchema, publisherSchema, websiteSchema, iosAppSchema, androidAppSchema, stateListSchema, sitelinksSchema, breadcrumbSchema],
+	'@graph': [organizationSchema, publisherSchema, websiteSchema, iosAppSchema, androidAppSchema, stateListSchema, sitelinksSchema, siteAnswersSchema(lang, homeUrl), breadcrumbSchema],
 };
 ---
 
@@ -352,6 +354,8 @@ const homeSchemaGraph = {
         </section>
 
         <div class="home-reviews"><ReviewsSlider client:visible lang={lang} reviewsData={reviewsData}/></div>
+
+        <SiteAnswers lang={lang} />
 
         <section class="home-resources home-shell"><h2>{isGerman ? 'Alles für deine Vorbereitung' : t('features.title')}</h2><nav aria-label={isGerman ? 'Wichtige Seiten' : 'Resources'}>{importantPages.map((page)=><a href={page.href}>{page.label}<span aria-hidden="true">↗</span></a>)}</nav><p class="mt-6">{searchCopy[lang].independence}</p><p class="mt-3"><a class="home-text-link" href={QUESTION_SOURCE_URL}>{searchCopy[lang].source} ↗</a></p><p class="mt-3"><a class="home-text-link" href={getPath('de/blog/redaktionsrichtlinien/')} lang="de">Redaktionsrichtlinien & Quellen →</a></p></section>
 

@@ -132,6 +132,6 @@ export const DTZ_PAGE_UPDATED: Record<DtzPageKey, string> = {
   pruefung: '2026-12-24',
   punkte: '2026-12-24',
   brief: '2026-12-24',
-  sprechen: '2026-12-16',
+  sprechen: '2026-12-24',
   ergebnisse: '2026-12-24',
 };

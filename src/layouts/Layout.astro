@@ -120,7 +120,8 @@ const bannerStore = isDtz
 	? { ios: dtzStoreUrl('web_dtz_banner', dtzProductPage), android: '' }
 	: buildStoreUrls({ source: 'smart-banner', lang });
 const bannerAppName = isDtz ? DTZ_APP.name : IOS_APP_NAME;
-const bannerSubtitle = isDtz ? DTZ_APP.developer : 'Lumi-Zone';
+// Same developer name as the imprint, llms.txt and structured data.
+const bannerSubtitle = DTZ_APP.developer;
 const bannerIcon = isDtz ? DTZ_APP.icon : 'logo.png';
 const bannerGetLabel = bannerTranslate('banner.get');
 const bannerDismissLabel = bannerTranslate('banner.dismiss');

@@ -25,7 +25,7 @@ export const ui: DtzUiCopy = {
 };
 
 export const hub: DtzPageCopy = {
-  title: 'DTZ B1 Prüfung 2026: Ablauf, Punkte, Brief & Sprechen | App',
+  title: 'DTZ B1 Prüfung 2027: Ablauf, Punkte, Brief & Sprechen | App',
   description: 'Der Deutsch-Test für Zuwanderer (DTZ) einfach erklärt: Aufbau, Punkte für B1, Brief-Beispiele und Sprechen Teil 1–3. Mit iPhone-App zum Üben.',
   eyebrow: 'Deutsch-Test für Zuwanderer',
   h1: 'DTZ B1: Prüfung verstehen und gezielt üben',
@@ -70,7 +70,7 @@ export const hub: DtzPageCopy = {
 };
 
 export const pruefung: DtzPageCopy = {
-  title: 'DTZ Prüfung B1: Ablauf, Dauer und Aufbau (2026)',
+  title: 'DTZ Prüfung B1: Ablauf, Dauer und Aufbau (2027)',
   description: 'Deutsch-Test für Zuwanderer: Hören (≈25 Min.), Lesen (45 Min.), Schreiben (30 Min.) und Sprechen (≈16 Min.). So läuft der DTZ ab – mit Tipps für jeden Teil.',
   eyebrow: 'Deutsch-Test für Zuwanderer',
   h1: 'Der DTZ: Ablauf und Aufbau der Prüfung',
@@ -124,7 +124,7 @@ export const pruefung: DtzPageCopy = {
 };
 
 export const punkte: DtzPageCopy = {
-  title: 'DTZ Punkte: Rechner und Tabelle für B1 und A2 (2026)',
+  title: 'DTZ Punkte: Rechner und Tabelle für B1 und A2 (2027)',
   description: 'DTZ Punktetabelle: Hören und Lesen ab 33 von 45 Punkten B1, Schreiben ab 15 von 20, Sprechen ab 75 von 100. Neue Regel seit 1.11.2026 erklärt.',
   eyebrow: 'DTZ Punkte und Bewertung',
   h1: 'DTZ Punkte: ab wann B1 und ab wann A2?',

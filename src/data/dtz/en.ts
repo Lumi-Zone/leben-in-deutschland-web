@@ -26,7 +26,7 @@ export const ui: DtzUiCopy = {
 };
 
 export const hub: DtzPageCopy = {
-  title: 'DTZ B1 Exam 2026: Format, Points, Letter & Speaking | App',
+  title: 'DTZ B1 Exam 2027: Format, Points, Letter & Speaking | App',
   description: 'The German test for immigrants (DTZ) explained: format, points for B1, letter examples and speaking parts 1–3. Practise with the iPhone app.',
   eyebrow: 'Deutsch-Test für Zuwanderer',
   h1: 'DTZ B1: understand the exam and practise what counts',
@@ -69,7 +69,7 @@ export const hub: DtzPageCopy = {
 };
 
 export const pruefung: DtzPageCopy = {
-  title: 'DTZ B1 Exam: Format, Duration and Parts (2026)',
+  title: 'DTZ B1 Exam: Format, Duration and Parts (2027)',
   description: 'German test for immigrants: listening (≈25 min), reading (45 min), writing (30 min) and speaking (≈16 min). How the DTZ works, with tips for each part.',
   eyebrow: 'Deutsch-Test für Zuwanderer',
   h1: 'The DTZ exam: format and parts',
@@ -123,7 +123,7 @@ export const pruefung: DtzPageCopy = {
 };
 
 export const punkte: DtzPageCopy = {
-  title: 'DTZ Points Calculator: B1 or A2? (2026 Score Table)',
+  title: 'DTZ Points Calculator: B1 or A2? (2027 Score Table)',
   description: 'DTZ score table: listening and reading B1 from 33 of 45, writing from 15 of 20, speaking from 75 of 100. The new rule since 1 Nov 2026 explained.',
   eyebrow: 'DTZ points and grading',
   h1: 'DTZ points: when do you get B1 and when A2?',

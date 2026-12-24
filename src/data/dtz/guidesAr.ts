@@ -2,7 +2,7 @@ import type { DtzPageCopy } from './types';
 import { brief as deBrief, sprechen as deSprechen, punkte as dePunkte, pruefung as dePruefung } from './de';
 
 export const pruefung: DtzPageCopy = {
-  title: 'امتحان DTZ B1: الأقسام والمدة وسير الامتحان (2026)',
+  title: 'امتحان DTZ B1: الأقسام والمدة وسير الامتحان (2027)',
   description: 'امتحان اللغة الألمانية للمهاجرين: استماع (≈25 دقيقة)، قراءة (45 دقيقة)، كتابة (30 دقيقة) ومحادثة (≈16 دقيقة). كيف يسير امتحان DTZ، مع نصائح لكل جزء.',
   eyebrow: 'Deutsch-Test für Zuwanderer',
   h1: 'امتحان DTZ: سير الامتحان وأقسامه',
@@ -56,7 +56,7 @@ export const pruefung: DtzPageCopy = {
 };
 
 export const punkte: DtzPageCopy = {
-  title: 'حاسبة نقاط DTZ: ‏B1 أم A2؟ (جدول النقاط 2026)',
+  title: 'حاسبة نقاط DTZ: ‏B1 أم A2؟ (جدول النقاط 2027)',
   description: 'جدول نقاط DTZ: الاستماع والقراءة B1 من 33 من 45، الكتابة من 15 من 20، المحادثة من 75 من 100. شرح القاعدة الجديدة منذ 1 نوفمبر 2026.',
   eyebrow: 'نقاط DTZ والتقييم',
   h1: 'نقاط DTZ: متى B1 ومتى A2؟',

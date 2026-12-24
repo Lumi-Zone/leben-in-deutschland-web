@@ -41,7 +41,8 @@ export function serializeJsonLd(value: Record<string, unknown>): string {
 }
 
 export function stripHtml(value: string): string {
-  return value.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+  // Inline tags sit inside words and before punctuation, so they must not leave a space.
+  return value.replace(/<\/?(?:b|strong|i|em|span)(?:\s[^>]*)?>/gi, '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
 }
 
 export function truncateText(value: string, maxLength: number): string {

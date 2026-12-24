@@ -26,7 +26,7 @@ export const ui: DtzUiCopy = {
 };
 
 export const hub: DtzPageCopy = {
-  title: 'DTZ B1 Sınavı 2026: Bölümler, Puanlar, Mektup ve Konuşma',
+  title: 'DTZ B1 Sınavı 2027: Bölümler, Puanlar, Mektup ve Konuşma',
   description: 'Deutsch-Test für Zuwanderer (DTZ) Türkçe anlatım: sınav bölümleri, B1 için puanlar, mektup örnekleri ve Sprechen Teil 1–3. iPhone uygulamasıyla çalışın.',
   eyebrow: 'Deutsch-Test für Zuwanderer',
   h1: 'DTZ B1: sınavı anlayın, puan getiren yerleri çalışın',
@@ -69,7 +69,7 @@ export const hub: DtzPageCopy = {
 };
 
 export const pruefung: DtzPageCopy = {
-  title: 'DTZ Sınavı B1: Bölümler, Süreler ve Sınav Günü (2026)',
+  title: 'DTZ Sınavı B1: Bölümler, Süreler ve Sınav Günü (2027)',
   description: 'DTZ sınavı Türkçe: Hören (≈25 dk), Lesen (45 dk), Schreiben (30 dk) ve Sprechen (≈16 dk). Sınav nasıl işler, her bölüm için ipuçları.',
   eyebrow: 'Deutsch-Test für Zuwanderer',
   h1: 'DTZ sınavı: bölümler ve sınav günü',
@@ -123,7 +123,7 @@ export const pruefung: DtzPageCopy = {
 };
 
 export const punkte: DtzPageCopy = {
-  title: 'DTZ Puanlama Sistemi ve Hesaplama: B1 mi, A2 mi? (2026)',
+  title: 'DTZ Puanlama Sistemi ve Hesaplama: B1 mi, A2 mi? (2027)',
   description: 'DTZ puan tablosu: Hören und Lesen 45’te 33 ile B1, Schreiben 20’de 15, Sprechen 100’de 75. 1 Kasım 2026’dan beri geçerli yeni kural açıklandı.',
   eyebrow: 'DTZ puanları ve değerlendirme',
   h1: 'DTZ puanları: B1 ne zaman, A2 ne zaman?',
