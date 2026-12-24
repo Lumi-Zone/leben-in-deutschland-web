@@ -1,0 +1,53 @@
+---
+// 2027 DTZ exam dates on /[lang]/dtz/ergebnisse/. The full table is static HTML; the
+// script only fades past exams and marks the next one that is open for registration.
+import { DTZ_EXAM_DATES_2027, estimatedResultsAtBamf } from '../data/dtz/examDates';
+import { dates } from '../data/dtz/ergebnisse';
+import type { DtzHubLang } from '../data/dtz';
+
+interface Props { lang: DtzHubLang; locale: string }
+const { lang, locale } = Astro.props;
+const t = dates[lang];
+const format = new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const day = (iso: string) => new Date(`${iso}T00:00:00Z`);
+const show = (iso: string) => format.format(day(iso));
+---
+
+<section id="termine-2027" class="scroll-mt-24" data-dtz-next-label={t.next}>
+  <h2 class="text-2xl font-extrabold text-slate-950">{t.title}</h2>
+  <p class="mt-3 leading-relaxed">{t.text}</p>
+  <div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white">
+    <table class="w-full text-start text-sm">
+      <thead class="bg-slate-100 text-slate-900">
+        <tr>{t.head.map((cell) => <th scope="col" class="px-3 py-3 text-start font-bold sm:px-4">{cell}</th>)}</tr>
+      </thead>
+      <tbody>
+        {DTZ_EXAM_DATES_2027.map((date) => (
+          <tr class="border-t border-slate-200" data-dtz-last={date.last} data-dtz-deadline={date.deadline}>
+            <th scope="row" class="px-3 py-3 text-start font-semibold text-slate-900 sm:px-4">
+              {date.first === date.last ? show(date.last) : format.formatRange(day(date.first), day(date.last))}
+            </th>
+            <td class="px-3 py-3 sm:px-4"><time datetime={date.deadline}>{show(date.deadline)}</time></td>
+            <td class="px-3 py-3 text-slate-600 sm:px-4">{show(estimatedResultsAtBamf(date))}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="mt-3 text-sm leading-relaxed text-slate-600">{t.note}</p>
+</section>
+
+<script>
+  // ISO dates compare as strings; the Swedish locale formats today's date in Germany as YYYY-MM-DD.
+  const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Berlin' }).format(new Date());
+  const rows = [...document.querySelectorAll<HTMLElement>('[data-dtz-deadline]')];
+  rows.filter((row) => row.dataset.dtzLast! < today).forEach((row) => row.classList.add('opacity-50'));
+  const next = rows.find((row) => row.dataset.dtzDeadline! >= today);
+  if (next) {
+    next.classList.add('bg-emerald-50');
+    const label = document.createElement('span');
+    label.className = 'mt-1 block font-bold text-emerald-800';
+    label.textContent = next.closest<HTMLElement>('[data-dtz-next-label]')!.dataset.dtzNextLabel!;
+    next.querySelector('th')!.append(label);
+  }
+</script>

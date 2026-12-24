@@ -1,5 +1,6 @@
 import type { DtzGuideKey, DtzPageCopy, DtzUiCopy } from './types';
 import * as vorbereitung from './vorbereitung';
+import * as ergebnisse from './ergebnisse';
 
 export const ui: DtzUiCopy = {
   breadcrumbHome: 'Startseite',
@@ -11,11 +12,12 @@ export const ui: DtzUiCopy = {
     punkte: 'DTZ Punkte: wann B1, wann A2?',
     brief: 'DTZ Brief: Beispiele und Leitpunkte',
     sprechen: 'DTZ Sprechen Teil 1, 2 und 3',
+    ergebnisse: 'DTZ Ergebnisse und Termine 2027',
   },
   factsTitle: 'Kurz und knapp',
   faqTitle: 'Häufige Fragen',
   sourcesTitle: 'Offizielle Quellen',
-  updated: 'Stand: 16. Dezember 2026',
+  updated: 'Stand: {date}',
   disclaimer: 'Unabhängiges Lernangebot. Keine Verbindung zu BAMF, g.a.s.t. oder telc. Ob Sie bestehen, entscheidet allein die echte Prüfung.',
   supportTitle: 'Support zur App',
   supportText: 'Fragen zur App, zu Käufen oder Fehlern? Schreiben Sie uns. Wir antworten meist innerhalb weniger Tage.',
@@ -98,7 +100,7 @@ export const pruefung: DtzPageCopy = {
       list: [
         'Sie bringen einen gültigen Ausweis mit. Handys bleiben aus.',
         'Zuerst kommt der schriftliche Teil: Hören, dann Lesen und Schreiben. Antworten markieren Sie auf dem Antwortbogen.',
-        'Der mündliche Teil findet meist am selben Tag oder kurz danach statt, in der Regel als Paarprüfung.',
+        'Der mündliche Teil findet am selben Tag nach dem schriftlichen Teil statt, in der Regel als Paarprüfung.',
         'Die Prüfung wird zentral ausgewertet. Sie bekommen ein Zertifikat mit B1 oder A2, oder eine Mitteilung, wenn das Ergebnis unter A2 liegt.',
       ],
     },
@@ -118,11 +120,11 @@ export const pruefung: DtzPageCopy = {
     { q: 'Kann ich die Prüfung wiederholen?', a: 'Ja. Unter bestimmten Bedingungen ist eine Wiederholung einmal kostenlos. Fragen Sie Ihren Kursträger, welche Regel für Sie gilt.' },
     { q: 'Wo finde ich offizielle Übungsaufgaben?', a: 'Die g.a.s.t. stellt kostenlose Übungssätze mit Audiodateien bereit (Link unten bei den Quellen).' },
   ],
-  sources: ['gast', 'bamf'],
+  sources: ['gast', 'gastFaq', 'bamf'],
 };
 
 export const punkte: DtzPageCopy = {
-  title: 'DTZ Punkte: Wann gibt es B1, wann A2? (Tabelle 2026)',
+  title: 'DTZ Punkte: Rechner und Tabelle für B1 und A2 (2026)',
   description: 'DTZ Punktetabelle: Hören und Lesen ab 33 von 45 Punkten B1, Schreiben ab 15 von 20, Sprechen ab 75 von 100. Neue Regel seit 1.11.2026 erklärt.',
   eyebrow: 'DTZ Punkte und Bewertung',
   h1: 'DTZ Punkte: ab wann B1 und ab wann A2?',
@@ -181,14 +183,14 @@ export const punkte: DtzPageCopy = {
     { q: 'Reicht B1 im DTZ für die Einbürgerung?', a: 'Für den Sprachnachweis bei der Einbürgerung wird B1 verlangt, und ein DTZ-Zertifikat mit B1 ist dafür ein üblicher Nachweis. Zusätzlich brauchen Sie den bestandenen Einbürgerungstest. Was im Einzelfall gilt, entscheidet die Einbürgerungsbehörde.' },
     { q: 'Wie wird der Brief bewertet?', a: 'Nach vier Kriterien: Kommunikative Gestaltung, Ausdruck, Korrektheit und Inhalt. Zusammen gibt es höchstens 20 Punkte.' },
   ],
-  sources: ['gast', 'bgbl', 'bamf', 'einbuergerung'],
+  sources: ['gast', 'inttestv', 'bgbl', 'bamf', 'einbuergerung'],
 };
 
 export const brief: DtzPageCopy = {
-  title: 'DTZ Brief Beispiele B1: Leitpunkte, Muster & Redemittel',
-  description: 'DTZ Brief schreiben: drei Beispiel-Briefe (Krankmeldung, Termin verschieben, Beschwerde), vier Leitpunkte, Redemittel und die 4 Bewertungskriterien.',
+  title: 'DTZ Brief Beispiele B1: 12 Musterbriefe als PDF',
+  description: 'DTZ Brief schreiben: 12 Beispiele für B1 mit Aufgabe, vier Leitpunkten und Musterbrief, dazu Redemittel, Bewertungskriterien und alles als PDF.',
   eyebrow: 'DTZ Schreiben',
-  h1: 'DTZ Brief: Beispiele, Leitpunkte und Redemittel für B1',
+  h1: 'DTZ Brief: 12 Beispiele, Leitpunkte und Redemittel für B1',
   answer: 'Im DTZ schreiben Sie in 30 Minuten einen Brief oder eine E-Mail. Sie wählen eine von zwei Aufgaben und müssen alle vier Inhaltspunkte (Leitpunkte) beantworten. Bewertet werden Kommunikative Gestaltung, Ausdruck, Korrektheit und Inhalt; für B1 brauchen Sie mindestens 15 von 20 Punkten.',
   facts: [
     { value: '30 Min.', label: 'Zeit für den Brief' },
@@ -208,66 +210,6 @@ export const brief: DtzPageCopy = {
         'Vier Sätze oder kurze Absätze für die vier Leitpunkte, in der Reihenfolge der Aufgabe.',
         'Schluss: eine Bitte oder ein Dank („Ich freue mich auf Ihre Antwort.“).',
         'Gruß und Name: „Mit freundlichen Grüßen“ oder „Viele Grüße“.',
-      ],
-    },
-    {
-      h2: 'Beispiel 1: Krankmeldung an die Kursleiterin',
-      paragraphs: ['Eigene Übungsaufgabe: Sie sind krank und können morgen nicht zum Deutschkurs kommen. Schreiben Sie Ihrer Kursleiterin. Leitpunkte: Grund, wie lange, Hausaufgaben, Bitte um Unterlagen.'],
-      examples: [
-        {
-          title: 'Musterbrief (formell)',
-          lines: [
-            'Hamburg, 16.12.2026',
-            'Betreff: Krankmeldung',
-            'Sehr geehrte Frau Becker,',
-            'leider kann ich morgen nicht zum Kurs kommen, weil ich Fieber habe und mein Arzt mich krankgeschrieben hat.',
-            'Der Arzt sagt, dass ich bis Freitag zu Hause bleiben muss. Am Montag bin ich wieder im Kurs.',
-            'Die Hausaufgaben für diese Woche mache ich zu Hause und bringe sie am Montag mit.',
-            'Könnten Sie mir bitte die Arbeitsblätter per E-Mail schicken? Dann verpasse ich nicht zu viel.',
-            'Vielen Dank für Ihr Verständnis.',
-            'Mit freundlichen Grüßen',
-            'Amira Haddad',
-          ],
-          note: 'Jeder Leitpunkt steht in einem eigenen Satz. So sehen die Prüfenden sofort, dass nichts fehlt.',
-        },
-      ],
-    },
-    {
-      h2: 'Beispiel 2: Termin verschieben',
-      paragraphs: ['Eigene Übungsaufgabe: Sie haben einen Termin beim Bürgeramt, können aber nicht kommen. Leitpunkte: Termin, Grund, neuer Terminvorschlag, Frage nach Unterlagen.'],
-      examples: [
-        {
-          title: 'Muster-E-Mail',
-          lines: [
-            'Betreff: Termin am 8. Januar – Bitte um neuen Termin',
-            'Sehr geehrte Damen und Herren,',
-            'ich habe am 8. Januar um 10 Uhr einen Termin für die Anmeldung meiner Wohnung.',
-            'Leider muss ich an diesem Tag arbeiten, weil meine Kollegin im Urlaub ist.',
-            'Ist ein Termin in der folgenden Woche möglich? Am besten passt mir Dienstag oder Donnerstag am Nachmittag.',
-            'Außerdem habe ich eine Frage: Muss ich den Mietvertrag mitbringen oder reicht die Wohnungsgeberbestätigung?',
-            'Ich danke Ihnen im Voraus.',
-            'Mit freundlichen Grüßen',
-            'Oleksandr Melnyk',
-          ],
-        },
-      ],
-    },
-    {
-      h2: 'Beispiel 3: Beschwerde an die Hausverwaltung',
-      paragraphs: ['Eigene Übungsaufgabe: In Ihrer Wohnung funktioniert die Heizung nicht. Leitpunkte: Problem, seit wann, Folgen, was Sie erwarten.'],
-      examples: [
-        {
-          title: 'Musterbrief',
-          lines: [
-            'Sehr geehrte Damen und Herren,',
-            'ich wohne in der Lindenstraße 12, 2. Stock links. Seit Montag funktioniert in meiner Wohnung die Heizung nicht mehr.',
-            'Ich habe den Hausmeister schon zweimal angerufen, aber bis heute ist niemand gekommen.',
-            'Es ist sehr kalt in der Wohnung, und meine kleine Tochter ist schon erkältet.',
-            'Bitte schicken Sie so schnell wie möglich einen Techniker. Ich bin jeden Tag ab 15 Uhr zu Hause.',
-            'Mit freundlichen Grüßen',
-            'Ahmet Yılmaz',
-          ],
-        },
       ],
     },
     {
@@ -294,10 +236,11 @@ export const brief: DtzPageCopy = {
   faq: [
     { q: 'Wie lang muss der DTZ-Brief sein?', a: 'Eine feste Wortzahl gibt es nicht. Wichtig ist, dass alle vier Leitpunkte vorkommen. In der Praxis sind das meist 8 bis 12 Sätze.' },
     { q: 'Was passiert, wenn ich einen Leitpunkt vergesse?', a: 'Dann verlieren Sie vor allem Punkte beim Inhalt. Haken Sie die Leitpunkte deshalb vor dem Abgeben einzeln ab.' },
-    { q: 'Formell oder informell?', a: 'Das hängt von der Aufgabe ab. An Ämter, Vermieter oder Lehrkräfte schreiben Sie formell („Sie“), an Freunde informell („du“). Bleiben Sie im ganzen Brief bei einer Form.' },
+    { q: 'Formell oder informell?', a: 'Schreiben Sie höflich mit „Sie“: Der DTZ verlangt eine formelle oder halbformelle Nachricht, zum Beispiel an Schule, Kita, Verein, Nachbarn, Kollegen oder eine Firma. Private Briefe an Freunde kommen laut g.a.s.t. nicht vor.' },
+    { q: 'Muss ich Betreff, Ort und Datum schreiben?', a: 'Nein. Sie dürfen es, aber laut g.a.s.t. gibt es dafür keine Extrapunkte und keinen Abzug. Wichtig sind Anrede, Gruß und alle vier Inhaltspunkte.' },
     { q: 'Darf ich einen Brief auswendig lernen?', a: 'Auswendig gelernte Texte passen selten genau zur Aufgabe. Lernen Sie lieber Aufbau und Redemittel und üben Sie mit neuen Aufgaben.' },
   ],
-  sources: ['gast', 'bgbl'],
+  sources: ['gast', 'gastFaq', 'bgbl'],
 };
 
 export const sprechen: DtzPageCopy = {
@@ -385,4 +328,4 @@ export const sprechen: DtzPageCopy = {
   sources: ['gast', 'bamf'],
 };
 
-export const guides: Record<DtzGuideKey, DtzPageCopy> = { vorbereitung: vorbereitung.de, pruefung, punkte, brief, sprechen };
+export const guides: Record<DtzGuideKey, DtzPageCopy> = { vorbereitung: vorbereitung.de, pruefung, punkte, brief, sprechen, ergebnisse: ergebnisse.de };

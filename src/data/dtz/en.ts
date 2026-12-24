@@ -1,9 +1,7 @@
 import type { DtzGuideKey, DtzPageCopy, DtzUiCopy } from './types';
 import * as vorbereitung from './vorbereitung';
+import * as ergebnisse from './ergebnisse';
 import { brief as deBrief, sprechen as deSprechen, punkte as dePunkte, pruefung as dePruefung } from './de';
-
-// German model texts stay German: the exam is in German.
-const deExamples = (copy: DtzPageCopy, index: number) => copy.blocks[index].examples ?? [];
 
 export const ui: DtzUiCopy = {
   breadcrumbHome: 'Home',
@@ -15,11 +13,12 @@ export const ui: DtzUiCopy = {
     punkte: 'DTZ points: when B1, when A2?',
     brief: 'DTZ letter: examples and key points',
     sprechen: 'DTZ speaking parts 1, 2 and 3',
+    ergebnisse: 'DTZ results and exam dates 2027',
   },
   factsTitle: 'Key facts',
   faqTitle: 'Frequently asked questions',
   sourcesTitle: 'Official sources',
-  updated: 'Last checked: 16 December 2026',
+  updated: 'Last checked: {date}',
   disclaimer: 'Independent learning resource. Not affiliated with BAMF, g.a.s.t. or telc. Only the real exam decides whether you pass.',
   supportTitle: 'App support',
   supportText: 'Questions about the app, purchases or a bug? Write to us. We usually reply within a few days.',
@@ -100,7 +99,7 @@ export const pruefung: DtzPageCopy = {
       list: [
         'Bring a valid ID. Phones stay off.',
         'The written part comes first: listening, then reading and writing. You mark answers on the answer sheet.',
-        'The speaking test usually takes place the same day or shortly after, normally in pairs.',
+        'The speaking test takes place on the same day after the written part, normally in pairs.',
         'Marking is central. You receive a certificate showing B1 or A2, or a notice if the result is below A2.',
       ],
     },
@@ -124,7 +123,7 @@ export const pruefung: DtzPageCopy = {
 };
 
 export const punkte: DtzPageCopy = {
-  title: 'DTZ Points: When Do You Get B1 or A2? (2026 Table)',
+  title: 'DTZ Points Calculator: B1 or A2? (2026 Score Table)',
   description: 'DTZ score table: listening and reading B1 from 33 of 45, writing from 15 of 20, speaking from 75 of 100. The new rule since 1 Nov 2026 explained.',
   eyebrow: 'DTZ points and grading',
   h1: 'DTZ points: when do you get B1 and when A2?',
@@ -183,10 +182,10 @@ export const punkte: DtzPageCopy = {
 };
 
 export const brief: DtzPageCopy = {
-  title: 'DTZ Letter Examples B1: Key Points, Model Letters, Phrases',
-  description: 'Writing the DTZ letter: three model letters in German (sick note, rescheduling, complaint), the four key points, useful phrases and the 4 grading criteria.',
+  title: 'DTZ Letter Examples B1: 12 Translated Letters + PDF',
+  description: 'DTZ writing: 12 German model letters for B1 with English translation, four key points each, useful phrases, the grading criteria and a free PDF.',
   eyebrow: 'DTZ writing',
-  h1: 'DTZ letter: examples, key points and phrases for B1',
+  h1: 'DTZ letter: 12 examples with translation for B1',
   answer: 'In the DTZ you write one letter or e-mail in 30 minutes. You pick one of two tasks and must cover all four content points (Leitpunkte). Graders score communicative design, expression, accuracy and content; B1 needs at least 15 of 20 points.',
   facts: [
     { value: '30 min', label: 'time for the letter' },
@@ -209,23 +208,8 @@ export const brief: DtzPageCopy = {
       ],
     },
     {
-      h2: 'Example 1: sick note to the course teacher',
-      paragraphs: ['Our practice task: you are ill and cannot attend tomorrow. Key points: reason, how long, homework, ask for materials.'],
-      examples: deExamples(deBrief, 1),
-    },
-    {
-      h2: 'Example 2: rescheduling an appointment',
-      paragraphs: ['Our practice task: you cannot make your appointment at the citizens’ office. Key points: appointment, reason, new date, question about documents.'],
-      examples: deExamples(deBrief, 2),
-    },
-    {
-      h2: 'Example 3: complaint to the property management',
-      paragraphs: ['Our practice task: the heating in your flat is broken. Key points: problem, since when, consequences, what you expect.'],
-      examples: deExamples(deBrief, 3),
-    },
-    {
       h2: 'German phrases that fit almost any task',
-      list: deBrief.blocks[4].list,
+      list: deBrief.blocks[1].list,
     },
     {
       h2: 'The four grading criteria',
@@ -240,7 +224,8 @@ export const brief: DtzPageCopy = {
   faq: [
     { q: 'How long should the DTZ letter be?', a: 'There is no fixed word count. What matters is that all four key points appear – in practice usually 8 to 12 sentences.' },
     { q: 'What if I forget a key point?', a: 'You lose points mainly for content. Tick off each key point before you hand in.' },
-    { q: 'Formal or informal?', a: 'It depends on the task: authorities, landlords and teachers get “Sie”, friends get “du”. Stick to one form throughout.' },
+    { q: 'Formal or informal?', a: 'Write politely with “Sie”: the DTZ asks for a formal or semi-formal message, for example to a school, nursery, club, neighbour, colleague or company. According to g.a.s.t., private letters to friends are not part of the exam.' },
+    { q: 'Do I have to write a subject line, place and date?', a: 'No. You may, but according to g.a.s.t. it brings neither extra points nor deductions. What counts is the greeting, the sign-off and all four key points.' },
     { q: 'Can I memorise a letter?', a: 'Memorised letters rarely fit the task. Learn the structure and phrases instead and practise with new tasks.' },
   ],
   sources: deBrief.sources,
@@ -295,4 +280,4 @@ export const sprechen: DtzPageCopy = {
   sources: deSprechen.sources,
 };
 
-export const guides: Record<DtzGuideKey, DtzPageCopy> = { vorbereitung: vorbereitung.en, pruefung, punkte, brief, sprechen };
+export const guides: Record<DtzGuideKey, DtzPageCopy> = { vorbereitung: vorbereitung.en, pruefung, punkte, brief, sprechen, ergebnisse: ergebnisse.en };

@@ -1,0 +1,82 @@
+---
+// The twelve model letters on /[lang]/dtz/brief-beispiele/, one per topic area of the exam handbook.
+// Everything is static HTML inside <details>; no separate page per letter on purpose.
+import { getPath } from '../utils/navigation';
+import { germanGreeting, letterTranslation, letters, lettersUi } from '../data/dtz/letters';
+import pdfs from '../data/dtzLetterPdfs.json';
+import type { DtzHubLang } from '../data/dtz';
+
+interface Props { lang: DtzHubLang }
+const { lang } = Astro.props;
+const ui = lettersUi(lang);
+const pdf = pdfs.files[lang];
+const fileMeta = ui.fileMeta.replace('{pages}', String(pdf.pages)).replace('{size}', String(Math.round(pdf.bytes / 1024)));
+const items = letters.map((letter) => ({
+  ...letter,
+  germanGreeting: germanGreeting(letter),
+  translation: lang === 'de' ? undefined : letterTranslation(lang, letter),
+}));
+---
+
+<section id="briefe" class="scroll-mt-24">
+  <h2 class="text-2xl font-extrabold text-slate-950">{ui.title}</h2>
+  <p class="mt-3 leading-relaxed">{ui.intro}</p>
+  <p class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2">
+    <a class="inline-flex min-h-12 items-center rounded-xl bg-emerald-800 px-5 py-3 font-bold text-white hover:bg-emerald-900" href={getPath(pdf.path)} download data-umami-event="dtz-letters-pdf" data-dtz-letters-pdf={lang}>{ui.download}</a>
+    <span class="text-sm text-slate-600">{fileMeta}</span>
+  </p>
+
+  <div class="mt-6 space-y-3">
+    {items.map(({ translation, ...letter }, index) => (
+      <details class="group rounded-xl border border-slate-200 bg-white" open={index === 0}>
+        <summary class="flex cursor-pointer list-none items-start gap-3 p-4 [&::-webkit-details-marker]:hidden">
+          <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-sm font-bold text-emerald-900">{index + 1}</span>
+          <span class="min-w-0 flex-1">
+            <strong class="block text-lg leading-snug text-slate-950">{translation?.title ?? letter.title}</strong>
+            <span class="mt-0.5 block text-sm text-slate-600"><bdi lang="de">{translation ? `${letter.area}: ${letter.title}` : letter.area}</bdi></span>
+          </span>
+          <span class="mt-1 text-emerald-800 transition-transform group-open:rotate-180" aria-hidden="true">▾</span>
+        </summary>
+        <div id={`brief-${letter.id}`} class="scroll-mt-24 border-t border-slate-200 p-4 sm:p-5">
+          <h3 class="text-sm font-bold text-emerald-800">{ui.task}</h3>
+          <p class="mt-1 leading-relaxed text-slate-900" lang="de" dir="ltr">{letter.situation}</p>
+          {translation && <p class="mt-1 leading-relaxed text-slate-600">{translation.situation}</p>}
+
+          <h3 class="mt-4 text-sm font-bold text-emerald-800">{ui.points}</h3>
+          <ol class="mt-2 grid gap-2 sm:grid-cols-2">
+            {letter.points.map((point, pointIndex) => (
+              <li class="flex gap-2">
+                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-emerald-800 text-xs font-bold text-white">{pointIndex + 1}</span>
+                <span><bdi lang="de" class="text-slate-900">{point}</bdi>{translation && <span class="block text-sm text-slate-600">{translation.points[pointIndex]}</span>}</span>
+              </li>
+            ))}
+          </ol>
+
+          <figure class="mt-5 rounded-xl bg-emerald-50/60 p-4 sm:p-5">
+            <figcaption class="text-sm font-bold text-emerald-800">{ui.letter}</figcaption>
+            <div class="mt-3 space-y-3 leading-relaxed">
+              <div class="ps-8"><p class="font-semibold text-slate-900" lang="de" dir="ltr">Betreff: {letter.subject}</p></div>
+              <div class="ps-8"><p class="text-slate-900" lang="de" dir="ltr">{letter.germanGreeting}</p>{translation && <p class="text-sm text-slate-600">{translation.greeting}</p>}</div>
+              {letter.body.map(([point, text], line) => (
+                <div class:list={['flex gap-2', !point && 'ps-8']}>
+                  {point ? <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-emerald-800 text-xs font-bold text-white">{point}</span> : null}
+                  <div class="min-w-0 flex-1">
+                    <p class="text-slate-900" lang="de" dir="ltr">{text}</p>
+                    {translation && <p class="mt-0.5 text-sm leading-relaxed text-slate-600">{translation.body[line]}</p>}
+                  </div>
+                </div>
+              ))}
+              <div class="ps-8"><p class="text-slate-900" lang="de" dir="ltr">Mit freundlichen Grüßen<br />{letter.signature}</p>{translation && <p class="text-sm text-slate-600">{translation.closing}</p>}</div>
+            </div>
+          </figure>
+
+          <dl class="mt-4 grid gap-3 sm:grid-cols-2">
+            <div class="rounded-lg border border-slate-200 p-3"><dt class="text-sm font-bold text-slate-600">{ui.simple}</dt><dd class="mt-1" lang="de" dir="ltr">{letter.simple}</dd></div>
+            <div class="rounded-lg border border-emerald-300 p-3"><dt class="text-sm font-bold text-emerald-800">{ui.better}</dt><dd class="mt-1 text-slate-900" lang="de" dir="ltr">{letter.better}</dd></div>
+          </dl>
+        </div>
+      </details>
+    ))}
+  </div>
+  <p class="mt-4 text-sm leading-relaxed text-slate-600">{ui.note}</p>
+</section>

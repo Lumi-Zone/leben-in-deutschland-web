@@ -50,7 +50,7 @@ export const de: DtzPageCopy = {
       h2: 'Den Brief trainieren',
       list: [
         'Alle vier Leitpunkte beantworten, jeden mit 1 bis 2 Sätzen. Ein fehlender Punkt kostet mehr als ein Grammatikfehler.',
-        'Anrede, Einleitung, Schluss und Gruß passend zur Situation (formell oder informell).',
+        'Anrede, Einleitung, Schluss und Gruß passend zur Situation, höflich mit „Sie“.',
         'Mit der Hand schreiben, wie in der Prüfung, und auf 30 Minuten achten.',
         'Feedback holen: Ohne Korrektur wiederholen Sie dieselben Fehler. Bewertet wird nach Inhalt, Kommunikativer Gestaltung, Ausdruck und Korrektheit.',
       ],
@@ -139,7 +139,7 @@ export const en: DtzPageCopy = {
       h2: 'Training the letter',
       list: [
         'Answer all four bullet points, each with 1 or 2 sentences. A missing point costs more than a grammar mistake.',
-        'Use a greeting, opening, ending and sign-off that fit the situation (formal or informal).',
+        'Use a greeting, opening, ending and sign-off that fit the situation, politely with “Sie”.',
         'Write by hand, as in the exam, and keep to 30 minutes.',
         'Get feedback: without corrections you repeat the same mistakes. Letters are graded on content, communicative design, expression and accuracy.',
       ],
@@ -228,7 +228,7 @@ export const tr: DtzPageCopy = {
       h2: 'Mektup çalışması',
       list: [
         'Dört maddenin hepsini 1–2 cümleyle cevapla. Eksik bir madde, bir dilbilgisi hatasından daha çok puan kaybettirir.',
-        'Duruma uygun hitap, giriş, kapanış ve selam kullan (resmi veya samimi).',
+        'Duruma uygun hitap, giriş, kapanış ve selam kullan; kibar bir dille, “Sie” ile yaz.',
         'Sınavdaki gibi elle yaz ve 30 dakikaya dikkat et.',
         'Geri bildirim al: düzeltme olmadan aynı hataları tekrarlarsın. Mektup içerik, iletişimsel düzen, ifade ve doğruluk kriterlerine göre puanlanır.',
       ],
@@ -320,7 +320,7 @@ export const ar: DtzPageCopy = {
       h2: 'التدريب على الرسالة',
       list: [
         'أجب عن النقاط الأربع كلها، كل نقطة بجملة أو جملتين. نقطة ناقصة تكلفك أكثر من خطأ في القواعد.',
-        'استخدم تحية ومقدمة وخاتمة وعبارة وداع تناسب الموقف (رسمي أو غير رسمي).',
+        'استخدم تحية ومقدمة وخاتمة وعبارة وداع تناسب الموقف، بأسلوب مهذب وبصيغة «Sie».',
         'اكتب بخط اليد كما في الامتحان والتزم بـ 30 دقيقة.',
         'اطلب تقييمًا: بدون تصحيح تكرر الأخطاء نفسها. تُقيَّم الرسالة حسب المضمون والتنظيم التواصلي والتعبير والصحة اللغوية.',
       ],
@@ -409,7 +409,7 @@ export const ua: DtzPageCopy = {
       h2: 'Як тренувати лист',
       list: [
         'Дайте відповідь на всі чотири пункти, на кожен 1–2 речення. Пропущений пункт коштує більше, ніж граматична помилка.',
-        'Звертання, вступ, завершення і прощання мають відповідати ситуації (офіційно чи неофіційно).',
+        'Звертання, вступ, завершення і прощання мають відповідати ситуації: ввічливо, на «Sie».',
         'Пишіть від руки, як на іспиті, і вкладайтеся в 30 хвилин.',
         'Отримуйте зворотний зв’язок: без виправлень ви повторюєте ті самі помилки. Лист оцінюють за змістом, комунікативною побудовою, висловом і правильністю.',
       ],
@@ -498,7 +498,7 @@ export const ru: DtzPageCopy = {
       h2: 'Как тренировать письмо',
       list: [
         'Ответьте на все четыре пункта, на каждый 1–2 предложения. Пропущенный пункт стоит дороже, чем грамматическая ошибка.',
-        'Обращение, вступление, завершение и прощание должны подходить к ситуации (официально или неофициально).',
+        'Обращение, вступление, завершение и прощание должны подходить к ситуации: вежливо, на «Sie».',
         'Пишите от руки, как на экзамене, и укладывайтесь в 30 минут.',
         'Получайте обратную связь: без исправлений вы повторяете те же ошибки. Письмо оценивают по содержанию, коммуникативному построению, выражению и правильности.',
       ],
@@ -587,7 +587,7 @@ export const fa: DtzPageCopy = {
       h2: 'تمرین نامه',
       list: [
         'به هر چهار نکته جواب بدهید، هر کدام با ۱ یا ۲ جمله. جا انداختن یک نکته بیشتر از یک اشتباه دستوری امتیاز کم می‌کند.',
-        'خطاب، مقدمه، پایان و خداحافظی را متناسب با موقعیت بنویسید (رسمی یا دوستانه).',
+        'خطاب، مقدمه، پایان و خداحافظی را متناسب با موقعیت، مؤدبانه و با «Sie» بنویسید.',
         'مثل امتحان با دست بنویسید و به ۳۰ دقیقه پایبند باشید.',
         'بازخورد بگیرید: بدون تصحیح همان اشتباه‌ها را تکرار می‌کنید. نامه بر اساس محتوا، ساختار ارتباطی، بیان و درستی ارزیابی می‌شود.',
       ],

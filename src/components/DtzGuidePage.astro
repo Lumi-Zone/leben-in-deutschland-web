@@ -6,13 +6,19 @@ import Header from './Header.astro';
 import DtzAppCta from './DtzAppCta.astro';
 import DtzAppScreens from './DtzAppScreens.astro';
 import DtzStickyBar from './DtzStickyBar.astro';
+import DtzExamDates from './DtzExamDates.astro';
+import DtzLetterLibrary from './DtzLetterLibrary.astro';
+import DtzScoreCalculator from './DtzScoreCalculator.astro';
+import { calculatorCopy } from '../data/dtz/calculator';
+import { dates as examDatesCopy } from '../data/dtz/ergebnisse';
 import { getPath } from '../utils/navigation';
 import { DTZ_APP, DTZ_PAGE_PRODUCT_PAGE, dtzMobileAppSchema } from '../utils/dtzApp';
 import {
   DTZ_GUIDE_KEYS,
+  DTZ_PAGE_PUBLISHED,
   DTZ_PUBLISHED_ISO,
   DTZ_SOURCES,
-  DTZ_UPDATED_ISO,
+  DTZ_PAGE_UPDATED,
   dtzPageLangs,
   dtzPath,
   getDtzPage,
@@ -31,6 +37,11 @@ const pageUrl = new URL(canonicalPath, siteUrl).href;
 const hubUrl = new URL(getPath(dtzPath('hub', lang).path), siteUrl).href;
 const homeUrl = new URL(getPath(`${lang}/`), siteUrl).href;
 const isHub = pageKey === 'hub';
+const updatedIso = DTZ_PAGE_UPDATED[pageKey];
+// Gregorian dates in every language; Arabic uses Latin digits like the rest of its copy.
+const dateLocales: Partial<Record<DtzHubLang, string>> = { en: 'en-GB', ar: 'ar-u-ca-gregory-nu-latn', ua: 'uk', fa: 'fa-u-ca-gregory' };
+const dateLocale = dateLocales[lang] ?? lang;
+const updatedText = ui.updated.replace('{date}', new Intl.DateTimeFormat(dateLocale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(updatedIso)));
 const productPage = DTZ_PAGE_PRODUCT_PAGE[pageKey];
 const ctaLocation = `dtz-${pageKey}`;
 const email = 'cfstechmobile@gmail.com';
@@ -63,8 +74,8 @@ const schema = {
       description: copy.description,
       url: pageUrl,
       inLanguage: lang,
-      datePublished: DTZ_PUBLISHED_ISO,
-      dateModified: DTZ_UPDATED_ISO,
+      datePublished: DTZ_PAGE_PUBLISHED[pageKey] ?? DTZ_PUBLISHED_ISO,
+      dateModified: updatedIso,
       author: { '@type': 'Person', name: DTZ_APP.developer },
       about: { '@type': 'Thing', name: 'Deutsch-Test für Zuwanderer (DTZ)' },
       mentions: { '@id': DTZ_APP.entityId },
@@ -72,6 +83,18 @@ const schema = {
       ...(isHub ? { mainEntity: { '@id': DTZ_APP.entityId } } : { mainEntityOfPage: pageUrl }),
     },
     dtzMobileAppSchema(appDescription),
+    ...(pageKey === 'punkte' ? [{
+      '@type': 'WebApplication',
+      '@id': `${pageUrl}#rechner`,
+      name: calculatorCopy[lang].title,
+      description: calculatorCopy[lang].intro,
+      url: `${pageUrl}#rechner`,
+      inLanguage: lang,
+      applicationCategory: 'EducationalApplication',
+      operatingSystem: 'Any',
+      isAccessibleForFree: true,
+      offers: { '@type': 'Offer', price: 0, priceCurrency: 'EUR' },
+    }] : []),
     {
       '@type': 'FAQPage',
       '@id': `${pageUrl}#faq`,
@@ -99,7 +122,7 @@ const alternateLangs = [...dtzPageLangs(pageKey)];
   alternateLangs={alternateLangs}
   jsonLd={schema}
   imageAlt={DTZ_APP.name}
-  keywords="dtz b1, deutsch test für zuwanderer, dtz prüfung, dtz punkte b1, dtz brief beispiel, dtz sprechen teil 1 2 3, b1 prüfung brief schreiben"
+  keywords="dtz b1, deutsch test für zuwanderer, dtz prüfung, dtz punkte b1, dtz brief beispiel, dtz sprechen teil 1 2 3, b1 prüfung brief schreiben, dtz ergebnisse, dtz termine 2027"
   ogType={isHub ? 'website' : 'article'}
   app="dtz"
   dtzProductPage={productPage}
@@ -123,7 +146,9 @@ const alternateLangs = [...dtzPageLangs(pageKey)];
         <p class="mb-2 text-xs font-bold uppercase tracking-widest text-emerald-800">{copy.eyebrow}</p>
         <h1 class="text-3xl font-extrabold tracking-tight text-slate-950 md:text-5xl">{copy.h1}</h1>
         <p class="mt-5 text-lg leading-relaxed text-slate-700">{copy.answer}</p>
-        <p class="mt-3 text-sm text-slate-500"><time datetime={DTZ_UPDATED_ISO}>{ui.updated}</time></p>
+        <p class="mt-3 text-sm text-slate-500"><time datetime={updatedIso}>{updatedText}</time></p>
+        {pageKey === 'punkte' && <DtzScoreCalculator lang={lang} />}
+        {pageKey === 'ergebnisse' && <p class="mt-4"><a class="font-semibold text-emerald-800 underline" href="#termine-2027">{examDatesCopy[lang].title}</a></p>}
         <div class="mt-6">
           <DtzAppCta lang={lang} location={ctaLocation} productPage={productPage} />
         </div>
@@ -143,6 +168,7 @@ const alternateLangs = [...dtzPageLangs(pageKey)];
     </section>
 
     <div class="container mx-auto max-w-4xl space-y-10 px-4 pb-10">
+      {pageKey === 'brief' && <DtzLetterLibrary lang={lang} />}
       {copy.blocks.map((block) => (
         <section>
           <h2 class="text-2xl font-extrabold text-slate-950">{block.h2}</h2>
@@ -168,6 +194,17 @@ const alternateLangs = [...dtzPageLangs(pageKey)];
           {block.list && (block.ordered
             ? <ol class="mt-4 list-decimal space-y-2 ps-6 leading-relaxed">{block.list.map((item) => <li>{item}</li>)}</ol>
             : <ul class="mt-4 list-disc space-y-2 ps-6 leading-relaxed">{block.list.map((item) => <li>{item}</li>)}</ul>)}
+          {block.links && (
+            <ul class="mt-4 space-y-2">
+              {block.links.map((link) => (
+                <li>
+                  {'url' in link
+                    ? <a class="font-semibold text-emerald-800 underline" href={link.url} target="_blank" rel="noopener noreferrer">{link.label} ↗</a>
+                    : <a class="font-semibold text-emerald-800 underline" href={`${getPath(dtzPath(link.page, lang).path)}${link.hash ? `#${link.hash}` : ''}`}>{link.label}</a>}
+                </li>
+              ))}
+            </ul>
+          )}
           {block.examples?.map((example) => (
             <figure class="mt-5 rounded-xl border-s-4 border-emerald-700 bg-white p-5 shadow-sm" lang="de" dir="ltr">
               <figcaption class="mb-3 text-sm font-bold uppercase tracking-wide text-emerald-800">{example.title}</figcaption>
@@ -179,6 +216,7 @@ const alternateLangs = [...dtzPageLangs(pageKey)];
           ))}
         </section>
       ))}
+      {pageKey === 'ergebnisse' && <DtzExamDates lang={lang} locale={dateLocale} />}
     </div>
 
     <DtzAppScreens lang={lang} location={ctaLocation} productPage={productPage} />

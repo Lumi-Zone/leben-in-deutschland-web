@@ -1,0 +1,150 @@
+---
+// Score calculator on /[lang]/dtz/punkte/. Rules live in src/utils/dtzScore.ts.
+// Runs in the browser only; the entered points are never sent anywhere.
+import { getPath } from '../utils/navigation';
+import { DTZ_LIMITS, type DtzPart } from '../utils/dtzScore';
+import { calculatorCopy } from '../data/dtz/calculator';
+import { dtzPath, type DtzHubLang } from '../data/dtz';
+
+interface Props { lang: DtzHubLang }
+const { lang } = Astro.props;
+const t = calculatorCopy[lang];
+const parts = Object.keys(DTZ_LIMITS) as DtzPart[];
+const links: Record<DtzPart, string> = {
+  hoerenLesen: getPath(dtzPath('vorbereitung', lang).path),
+  schreiben: getPath(dtzPath('brief', lang).path),
+  sprechen: getPath(dtzPath('sprechen', lang).path),
+};
+const config = JSON.stringify({ parts: t.parts, levels: t.levels, overall: t.overall, next: t.next, error: t.error, links });
+---
+
+<section id="rechner" class="mt-6 scroll-mt-24 rounded-2xl border border-slate-300 bg-slate-50 p-4 sm:p-6" data-dtz-calculator={config}>
+  <h2 class="text-xl font-extrabold text-slate-950">{t.title}</h2>
+  <p class="mt-2 leading-relaxed text-slate-700">{t.intro}</p>
+  <form class="mt-4" novalidate>
+    <div class="grid gap-4 sm:grid-cols-3">
+      {parts.map((part) => (
+        <div class="flex flex-col">
+          <label class="font-semibold text-slate-900" for={`dtz-${part}`}>{t.parts[part]}</label>
+          <span class="mt-0.5 text-sm text-slate-600" id={`dtz-${part}-hint`}>
+            {part === 'hoerenLesen' ? t.hoerenLesenHint : <bdi dir="ltr">0–{DTZ_LIMITS[part].max}</bdi>}
+          </span>
+          <span class="mt-auto flex items-center gap-2 pt-2">
+            <input
+              class="w-24 rounded-lg border border-slate-400 bg-white px-3 py-2.5 text-lg font-bold text-slate-950 aria-invalid:border-red-700"
+              id={`dtz-${part}`}
+              name={part}
+              type="text"
+              inputmode={part === 'sprechen' ? 'decimal' : 'numeric'}
+              autocomplete="off"
+              maxlength="5"
+              dir="ltr"
+              aria-describedby={`dtz-${part}-hint dtz-${part}-error`}
+            />
+            <span class="text-slate-600" dir="ltr">/ {DTZ_LIMITS[part].max}</span>
+            <strong class="ms-auto rounded-md bg-slate-200 px-2 py-1 text-sm text-slate-900" data-level={part} hidden></strong>
+          </span>
+          <span class="mt-1 text-sm font-medium text-red-700" id={`dtz-${part}-error`} data-error={part} hidden></span>
+        </div>
+      ))}
+    </div>
+    <button class="mt-5 w-full rounded-lg bg-emerald-800 px-5 py-3 font-bold text-white hover:bg-emerald-900 sm:w-auto" type="submit">{t.submit}</button>
+  </form>
+  <div aria-live="polite">
+    <div class="mt-5 border-t border-slate-300 pt-5" data-result hidden>
+      <p class="text-2xl font-extrabold text-slate-950" data-overall></p>
+      <p class="mt-2 leading-relaxed text-amber-900" data-new-rule hidden>{t.newRule}</p>
+      <div data-missing hidden>
+        <p class="mt-3 font-semibold text-slate-900">{t.missing}</p>
+        <ul class="mt-2 space-y-2" data-missing-list></ul>
+      </div>
+    </div>
+  </div>
+  <p class="mt-4 text-sm leading-relaxed text-slate-600">{t.note}</p>
+</section>
+
+<script>
+  import { calculateDtzResult, parseDtzPoints, DTZ_LIMITS, type DtzPart, type DtzPoints } from '../utils/dtzScore';
+  import { trackEvent } from '../utils/analytics';
+
+  const root = document.querySelector<HTMLElement>('[data-dtz-calculator]');
+  const form = root?.querySelector('form');
+  if (root && form) {
+    const copy = JSON.parse(root.dataset.dtzCalculator ?? '{}') as {
+      parts: Record<DtzPart, string>;
+      levels: Record<string, string>;
+      overall: Record<string, string>;
+      next: Record<DtzPart, string>;
+      links: Record<DtzPart, string>;
+      error: string;
+    };
+    const parts = Object.keys(DTZ_LIMITS) as DtzPart[];
+    const find = <T extends HTMLElement = HTMLElement>(selector: string) => root.querySelector<T>(selector)!;
+    const input = (part: DtzPart) => find<HTMLInputElement>(`#dtz-${part}`);
+    const result = find('[data-result]');
+    // Same decimal sign as the score table on the page.
+    const decimalSign = /^(de|tr|uk|ru)/.test(document.documentElement.lang) ? ',' : '.';
+    let submitted = false;
+    let tracked = false;
+
+    const update = () => {
+      const points = {} as DtzPoints;
+      let firstInvalid: HTMLInputElement | undefined;
+      for (const part of parts) {
+        const field = input(part);
+        const value = parseDtzPoints(field.value, part);
+        const error = find(`[data-error="${part}"]`);
+        error.hidden = value !== null;
+        error.textContent = value === null ? copy.error.replace('{max}', String(DTZ_LIMITS[part].max)) : '';
+        field.setAttribute('aria-invalid', String(value === null));
+        if (value === null) firstInvalid ??= field;
+        else points[part] = value;
+      }
+      result.hidden = Boolean(firstInvalid);
+      if (firstInvalid) {
+        parts.forEach((part) => { find(`[data-level="${part}"]`).hidden = true; });
+        return firstInvalid;
+      }
+
+      const outcome = calculateDtzResult(points);
+      for (const part of parts) {
+        const badge = find(`[data-level="${part}"]`);
+        badge.textContent = copy.levels[outcome.levels[part]];
+        badge.hidden = false;
+      }
+      find('[data-overall]').textContent = copy.overall[outcome.overall];
+      find('[data-new-rule]').hidden = !outcome.lostByNewRule;
+
+      const missing = parts.filter((part) => outcome.missing[part]);
+      find('[data-missing]').hidden = missing.length === 0;
+      find('[data-missing-list]').replaceChildren(...missing.map((part) => {
+        const item = document.createElement('li');
+        const amount = document.createElement('strong');
+        // Isolated so the plus sign stays in front of the number in Arabic and Persian.
+        amount.dir = 'ltr';
+        amount.className = 'inline-block';
+        amount.textContent = `+${String(outcome.missing[part]).replace('.', decimalSign)}`;
+        const link = document.createElement('a');
+        link.href = copy.links[part];
+        link.className = 'font-semibold text-emerald-800 underline';
+        link.textContent = copy.next[part];
+        item.append(`${copy.parts[part]}: `, amount, ' · ', link);
+        return item;
+      }));
+
+      if (!tracked) {
+        tracked = true;
+        // One event per page view, without the points themselves.
+        trackEvent('dtz-calculator-used', { result: outcome.overall });
+      }
+      return undefined;
+    };
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      submitted = true;
+      update()?.focus();
+    });
+    form.addEventListener('input', () => { if (submitted) update(); });
+  }
+</script>

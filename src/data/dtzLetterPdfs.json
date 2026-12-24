@@ -1,0 +1,40 @@
+{
+  "sourceHash": "8c9977d736e8b4520e6ac6f141bd311a9af0c763ee428229043d81d749315247",
+  "files": {
+    "de": {
+      "path": "/downloads/dtz-b1-briefe-de.pdf",
+      "bytes": 268193,
+      "pages": 14
+    },
+    "en": {
+      "path": "/downloads/dtz-b1-briefe-en.pdf",
+      "bytes": 315861,
+      "pages": 14
+    },
+    "tr": {
+      "path": "/downloads/dtz-b1-briefe-tr.pdf",
+      "bytes": 353475,
+      "pages": 14
+    },
+    "ar": {
+      "path": "/downloads/dtz-b1-briefe-ar.pdf",
+      "bytes": 397754,
+      "pages": 14
+    },
+    "ua": {
+      "path": "/downloads/dtz-b1-briefe-ua.pdf",
+      "bytes": 351113,
+      "pages": 14
+    },
+    "ru": {
+      "path": "/downloads/dtz-b1-briefe-ru.pdf",
+      "bytes": 352775,
+      "pages": 14
+    },
+    "fa": {
+      "path": "/downloads/dtz-b1-briefe-fa.pdf",
+      "bytes": 398198,
+      "pages": 14
+    }
+  }
+}

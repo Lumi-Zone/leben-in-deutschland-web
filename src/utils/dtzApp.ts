@@ -45,6 +45,7 @@ export const DTZ_PAGE_PRODUCT_PAGE: Record<DtzPageKey, DtzProductPage> = {
   punkte: 'modelltest',
   brief: 'brief',
   sprechen: 'sprechen',
+  ergebnisse: 'modelltest',
 };
 
 export function dtzStoreUrl(channel: DtzChannel, productPage?: DtzProductPage): string {

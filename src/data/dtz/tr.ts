@@ -1,9 +1,7 @@
 import type { DtzGuideKey, DtzPageCopy, DtzUiCopy } from './types';
 import * as vorbereitung from './vorbereitung';
+import * as ergebnisse from './ergebnisse';
 import { brief as deBrief, sprechen as deSprechen, punkte as dePunkte, pruefung as dePruefung } from './de';
-
-// Almanca örnek metinler Almanca kalır: sınav Almanca.
-const deExamples = (copy: DtzPageCopy, index: number) => copy.blocks[index].examples ?? [];
 
 export const ui: DtzUiCopy = {
   breadcrumbHome: 'Ana sayfa',
@@ -15,11 +13,12 @@ export const ui: DtzUiCopy = {
     punkte: 'DTZ puanları: ne zaman B1, ne zaman A2?',
     brief: 'DTZ mektup örnekleri ve Leitpunkte',
     sprechen: 'DTZ Sprechen Teil 1, 2 ve 3',
+    ergebnisse: 'DTZ sonuçları ve 2027 sınav tarihleri',
   },
   factsTitle: 'Kısaca',
   faqTitle: 'Sık sorulan sorular',
   sourcesTitle: 'Resmi kaynaklar',
-  updated: 'Son kontrol: 16 Aralık 2026',
+  updated: 'Son kontrol: {date}',
   disclaimer: 'Bağımsız bir öğrenme kaynağıdır. BAMF, g.a.s.t. veya telc ile bağlantısı yoktur. Geçip geçmediğinize yalnızca gerçek sınav karar verir.',
   supportTitle: 'Uygulama desteği',
   supportText: 'Uygulama, satın alma veya bir hata hakkında sorunuz mu var? Bize yazın. Genellikle birkaç gün içinde cevap veriyoruz.',
@@ -100,7 +99,7 @@ export const pruefung: DtzPageCopy = {
       list: [
         'Geçerli bir kimlik getirin. Telefon kapalı kalır.',
         'Önce yazılı bölüm: dinleme, sonra okuma ve yazma. Cevapları cevap kâğıdına işaretlersiniz.',
-        'Sözlü bölüm genellikle aynı gün ya da kısa süre sonra, çoğunlukla iki kişilik yapılır.',
+        'Sözlü bölüm aynı gün, yazılı bölümden sonra, çoğunlukla iki kişilik yapılır.',
         'Değerlendirme merkezîdir. B1 ya da A2 yazan bir sertifika, A2’nin altındaysanız yalnızca sonuç bildirimi alırsınız.',
       ],
     },
@@ -124,7 +123,7 @@ export const pruefung: DtzPageCopy = {
 };
 
 export const punkte: DtzPageCopy = {
-  title: 'DTZ Puanları: Ne Zaman B1, Ne Zaman A2? (2026 Tablosu)',
+  title: 'DTZ Puanlama Sistemi ve Hesaplama: B1 mi, A2 mi? (2026)',
   description: 'DTZ puan tablosu: Hören und Lesen 45’te 33 ile B1, Schreiben 20’de 15, Sprechen 100’de 75. 1 Kasım 2026’dan beri geçerli yeni kural açıklandı.',
   eyebrow: 'DTZ puanları ve değerlendirme',
   h1: 'DTZ puanları: B1 ne zaman, A2 ne zaman?',
@@ -183,10 +182,10 @@ export const punkte: DtzPageCopy = {
 };
 
 export const brief: DtzPageCopy = {
-  title: 'DTZ Mektup Örnekleri B1: Leitpunkte, Örnek Mektuplar, Kalıplar',
-  description: 'DTZ mektubu nasıl yazılır: üç Almanca örnek mektup (hastalık, randevu erteleme, şikâyet), dört Leitpunkt, hazır kalıplar ve 4 değerlendirme kriteri.',
+  title: 'DTZ B1 Mektup Örnekleri ve Türkçeleri: 12 Mektup, PDF',
+  description: 'B1 mektup örnekleri ve Türkçeleri: DTZ için 12 Almanca mektup, her birinde dört Leitpunkt, hazır kalıplar, değerlendirme kriterleri ve ücretsiz PDF.',
   eyebrow: 'DTZ Schreiben',
-  h1: 'DTZ mektubu: örnekler, Leitpunkte ve B1 kalıpları',
+  h1: 'DTZ mektubu: Türkçe çevirisiyle 12 B1 örneği',
   answer: 'DTZ’de 30 dakikada bir mektup ya da e-posta yazarsınız. İki konudan birini seçer ve dört içerik noktasının (Leitpunkte) hepsine cevap verirsiniz. Değerlendirme Kommunikative Gestaltung, Ausdruck, Korrektheit ve Inhalt kriterlerine göre yapılır; B1 için 20’de en az 15 puan gerekir.',
   facts: [
     { value: '30 dk', label: 'mektup için süre' },
@@ -209,23 +208,8 @@ export const brief: DtzPageCopy = {
       ],
     },
     {
-      h2: 'Örnek 1: kurs öğretmenine hastalık bildirimi',
-      paragraphs: ['Kendi alıştırma görevimiz: Hastasınız ve yarın kursa gelemiyorsunuz. Leitpunkte: sebep, ne kadar süre, ödevler, materyal ricası.'],
-      examples: deExamples(deBrief, 1),
-    },
-    {
-      h2: 'Örnek 2: randevuyu ertelemek',
-      paragraphs: ['Kendi alıştırma görevimiz: Bürgeramt’taki randevunuza gidemiyorsunuz. Leitpunkte: randevu, sebep, yeni tarih önerisi, belgeler hakkında soru.'],
-      examples: deExamples(deBrief, 2),
-    },
-    {
-      h2: 'Örnek 3: ev yönetimine şikâyet',
-      paragraphs: ['Kendi alıştırma görevimiz: Evinizde kalorifer çalışmıyor. Leitpunkte: sorun, ne zamandan beri, sonuçları, ne beklediğiniz.'],
-      examples: deExamples(deBrief, 3),
-    },
-    {
       h2: 'Neredeyse her konuya uyan Almanca kalıplar',
-      list: deBrief.blocks[4].list,
+      list: deBrief.blocks[1].list,
     },
     {
       h2: 'Dört değerlendirme kriteri',
@@ -240,7 +224,8 @@ export const brief: DtzPageCopy = {
   faq: [
     { q: 'DTZ mektubu ne kadar uzun olmalı?', a: 'Sabit bir kelime sayısı yok. Önemli olan dört Leitpunkt’un hepsinin yer alması; pratikte genellikle 8–12 cümle.' },
     { q: 'Bir Leitpunkt’u unutursam ne olur?', a: 'Özellikle içerik puanını kaybedersiniz. Teslim etmeden önce her noktayı tek tek işaretleyin.' },
-    { q: 'Resmî mi, samimi mi?', a: 'Göreve bağlı: resmî kurumlara, ev sahibine ve öğretmenlere “Sie”, arkadaşlara “du”. Mektup boyunca tek bir formu kullanın.' },
+    { q: 'Resmî mi, samimi mi?', a: 'Kibar bir dille ve “Sie” ile yazın: DTZ’de resmî ya da yarı resmî bir mesaj istenir; örneğin okula, kreşe, derneğe, komşuya, iş arkadaşına veya bir firmaya. g.a.s.t.’a göre arkadaşa yazılan özel mektuplar sınavda çıkmaz.' },
+    { q: 'Betreff, yer ve tarih yazmak zorunlu mu?', a: 'Hayır. Yazabilirsiniz, ama g.a.s.t.’a göre bunun için ne ek puan verilir ne de puan kırılır. Önemli olan hitap, selam ve dört Leitpunktun hepsidir.' },
     { q: 'Bir mektubu ezberleyebilir miyim?', a: 'Ezber mektuplar göreve nadiren tam uyar. Yapıyı ve kalıpları öğrenip yeni görevlerle çalışmak daha iyi sonuç verir.' },
   ],
   sources: deBrief.sources,
@@ -295,4 +280,4 @@ export const sprechen: DtzPageCopy = {
   sources: deSprechen.sources,
 };
 
-export const guides: Record<DtzGuideKey, DtzPageCopy> = { vorbereitung: vorbereitung.tr, pruefung, punkte, brief, sprechen };
+export const guides: Record<DtzGuideKey, DtzPageCopy> = { vorbereitung: vorbereitung.tr, pruefung, punkte, brief, sprechen, ergebnisse: ergebnisse.tr };

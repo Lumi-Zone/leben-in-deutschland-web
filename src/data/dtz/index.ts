@@ -3,6 +3,7 @@ import * as en from './en';
 import * as tr from './tr';
 import * as hubs from './hubs';
 import * as vorbereitung from './vorbereitung';
+import * as ergebnisse from './ergebnisse';
 import * as guidesAr from './guidesAr';
 import * as guidesUa from './guidesUa';
 import * as guidesRu from './guidesRu';
@@ -31,6 +32,7 @@ export function getDtzUi(lang: DtzHubLang): DtzUiCopy {
 export function getDtzPage(key: DtzPageKey, lang: DtzHubLang): DtzPageCopy {
   if (key === 'hub') return isFull(lang) ? full[lang].hub : hubs[lang as HubOnlyLang].hub;
   if (key === 'vorbereitung') return vorbereitung[lang];
+  if (key === 'ergebnisse') return ergebnisse[lang];
   return isFull(lang) ? full[lang].guides[key] : intlGuides[lang as HubOnlyLang][key];
 }
 
