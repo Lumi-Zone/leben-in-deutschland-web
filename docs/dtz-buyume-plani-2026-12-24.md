@@ -64,7 +64,9 @@ Adres: `/[dil]/dtz/sprechen/`. Metinler `src/data/dtz/speaking/*.json`, fotoğra
 
 "dtz sprechen teil 2 bilder" ve "teil 3 themen / beispiele pdf" için özgün görseller, konu listesi ve örnek diyaloglar.
 
-### 5. Dış bağlantı
+### 5. Dış bağlantı (liste ve taslaklar hazır, hiçbiri gönderilmedi)
+
+Kişi listesi, Almanca taslaklar ve gönderim sırası: [outreach-dtz-2026-12-24.md](./outreach-dtz-2026-12-24.md). Yazdırılabilir tek sayfalık kural özeti henüz yapılmadı.
 
 En büyük darboğaz. Kurs merkezleri ve danışma noktaları için hesaplayıcı + yazdırılabilir tek sayfalık kural özeti. `docs/outreach-pilot-2026-10-16.md` içindeki mesajlar hiç gönderilmedi; göndermek için kullanıcı onayı gerekir.
 
