@@ -232,10 +232,10 @@ export const brief: DtzPageCopy = {
 };
 
 export const sprechen: DtzPageCopy = {
-  title: 'DTZ Sprechen Teil 1, 2, 3: Sorular, Örnekler, Kalıplar',
-  description: 'DTZ konuşma sınavı B1: Teil 1 kendini tanıtma, Teil 2 deneyim anlatma, Teil 3 birlikte planlama. Tipik sorular, örnek cevaplar ve Almanca kalıplar.',
+  title: 'DTZ Sprechen Teil 1, 2, 3: Resimler, Konular, Diyaloglar',
+  description: 'DTZ konuşma sınavı B1: Teil 2 için örnek cevaplı 6 resim, Teil 3 için diyaloglu 6 konu, Teil 1 soruları. Türkçe çevirili ve ücretsiz PDF.',
   eyebrow: 'DTZ Sprechen',
-  h1: 'DTZ Sprechen: tipik sorularla Teil 1, 2 ve 3',
+  h1: 'DTZ Sprechen Teil 1, 2 ve 3: resimler, konular ve örnekler',
   answer: 'DTZ sözlü sınavı yaklaşık 16 dakika sürer, genellikle iki kişiyle ve hazırlık süresi olmadan yapılır. Teil 1’de kendinizi tanıtırsınız, Teil 2’de günlük bir konu ve kendi deneyiminiz hakkında konuşursunuz, Teil 3’te partnerinizle birlikte bir şey planlarsınız. B1 için 100’de en az 75 puan gerekir.',
   facts: [
     { value: '≈ 16 dk', label: 'sözlü sınavın süresi' },
@@ -252,14 +252,11 @@ export const sprechen: DtzPageCopy = {
     },
     {
       h2: 'Teil 2: deneyimler hakkında konuşma',
-      paragraphs: ['Konu günlük hayattır: alışveriş, konut, iş, sağlık ya da boş zaman; çoğu zaman bir resimle başlar. Gördüğünüzü kısaca anlatır, sonra kendi deneyiminizi aktarır ve sınav görevlileriyle konuşursunuz. İşe yarayan kalıplar:'],
-      list: deSprechen.blocks[1].list,
+      paragraphs: ['Konu günlük hayattır: alışveriş, konut, iş, sağlık ya da boş zaman; çoğu zaman bir resimle başlar. Gördüğünüzü kısaca anlatır, sonra kendi deneyiminizi aktarır ve sınav görevlileriyle konuşursunuz.'],
     },
     {
       h2: 'Teil 3: birlikte bir şey planlama',
-      paragraphs: ['Partnerinizle bir etkinlik planlarsınız: kurs partisi, gezi ya da bir tanıdığın taşınmasına yardım gibi. Öneri yapar, partnerin önerilerine cevap verir ve anlaşırsınız. İşe yarayan kalıplar:'],
-      list: deSprechen.blocks[2].list,
-      examples: deSprechen.blocks[2].examples,
+      paragraphs: ['Partnerinizle bir etkinlik planlarsınız: kurs partisi, gezi ya da bir tanıdığın taşınmasına yardım gibi. Öneri yapar, partnerin önerilerine cevap verir ve anlaşırsınız.'],
     },
     {
       h2: 'Daha fazla puan için',

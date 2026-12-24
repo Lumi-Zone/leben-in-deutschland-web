@@ -1,4 +1,6 @@
 import { spawn } from 'node:child_process';
+import { mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
@@ -92,4 +94,29 @@ export function countPages(pdf) {
   const counts = [...pdf.toString('latin1').matchAll(/\/Type\s*\/Pages[^>]*?\/Count\s+(\d+)/g)].map((match) => Number(match[1]));
   if (!counts.length) throw new Error('Could not read the page count');
   return Math.max(...counts);
+}
+
+/** Prints one PDF per language into public/downloads and records size, page count and source hash. */
+export async function printGuides({ languages, pdfName, metadataFile, sourceHash, render, prepare }) {
+  const workDirectory = await mkdtemp(path.join(tmpdir(), 'dtz-guide-'));
+  const { chrome, endpoint } = startChrome(path.join(workDirectory, 'profile'));
+  try {
+    await prepare?.(workDirectory);
+    await mkdir('public/downloads', { recursive: true });
+    const client = await connect(await endpoint);
+    const files = {};
+    for (const lang of languages) {
+      const htmlFile = path.join(workDirectory, `${lang}.html`);
+      await writeFile(htmlFile, render(lang, workDirectory));
+      const pdf = await printPdf(client, htmlFile);
+      await writeFile(path.join('public/downloads', pdfName(lang)), pdf);
+      files[lang] = { path: `/downloads/${pdfName(lang)}`, bytes: pdf.length, pages: countPages(pdf) };
+      console.log(lang, files[lang]);
+    }
+    client.close();
+    await writeFile(metadataFile, `${JSON.stringify({ sourceHash, files }, null, 2)}\n`);
+  } finally {
+    chrome.kill();
+    await rm(workDirectory, { recursive: true, force: true, maxRetries: 3 });
+  }
 }

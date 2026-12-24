@@ -24,7 +24,7 @@ Amaç: sitedeki DTZ sayfalarından iPhone uygulamasına nitelikli kullanıcı ge
 
 ## Adımlar
 
-### 1. Hesaplayıcı ve düzeltmeler: kodlandı, henüz yayında değil
+### 1. Hesaplayıcı ve düzeltmeler: 24 Aralık 2026’da yayınlandı
 
 - Hesaplayıcı yeni bir adreste değil, `/[dil]/dtz/punkte/` sayfasında. Böylece iki sayfamız aynı arama için yarışmıyor.
 - 7 dil: Almanca, İngilizce, Türkçe, Arapça, Ukraynaca, Rusça, Farsça/Dari.
@@ -32,7 +32,7 @@ Amaç: sitedeki DTZ sayfalarından iPhone uygulamasına nitelikli kullanıcı ge
 - Android kullanıcısı da işe yarar bir sonraki adım buluyor; uygulama yalnızca iPhone'da var.
 - Düzeltilen iki yanlış bilgi: sözlü sınav yazılıyla aynı gün yapılır; arkadaşa samimi mektup DTZ'de çıkmaz.
 
-### 2. "DTZ sonuçları ve 2027 tarihleri" sayfası: kodlandı, henüz yayında değil
+### 2. "DTZ sonuçları ve 2027 tarihleri" sayfası: 24 Aralık 2026’da yayınlandı
 
 Adres: `/[dil]/dtz/ergebnisse/`, 7 dil. 2028 takvimi çıkınca `src/data/dtz/examDates.ts` güncellenmeli.
 
@@ -45,7 +45,7 @@ Neden: "dtz ergebnisse online / login / wie lange", "dtz termine 2027", "نتا�
 - Tekrar: sınırsız, ama her seferinde sınavın tamamı.
 - 2027 sınav tarihleri ve son kayıt günleri. İlk son kayıt günü 26 Aralık 2026 (15/16 Ocak sınavı).
 
-### 3. Mektup kütüphanesi: kodlandı, henüz yayında değil
+### 3. Mektup kütüphanesi: 24 Aralık 2026’da yayınlandı
 
 Adres: `/[dil]/dtz/brief-beispiele/`. Metinler `src/data/dtz/letters/*.json`; değişince `npm run pdf:letters` çalıştırılmalı, yoksa `pdf:test` hata verir.
 
@@ -55,7 +55,12 @@ Neden: en geniş arama kümesi bu ("dtz brief schreiben beispiel pdf", "dtz schr
 - Yazdırılabilir PDF. Her mektup için ayrı ince sayfa açılmayacak; Kasım'da benzer sayfaları bu yüzden indeksten çıkardık.
 - El yazısı puanlama çağrısı burada en doğal yerinde. "30 saniye" gibi ölçülmemiş süre yazılmayacak.
 
-### 4. Sprechen Teil 2 ve Teil 3: sıradaki
+### 4. Sprechen Teil 2 ve Teil 3: 24 Aralık 2026’da yayınlandı
+
+Adres: `/[dil]/dtz/sprechen/`. Metinler `src/data/dtz/speaking/*.json`, fotoğraflar `public/dtz/sprechen/`; değişince `npm run pdf:speaking`.
+
+- 6 fotoğraf (3 konu, ikişer) ve 6 planlama diyaloğu, 6 dilde çeviri, dil başına 15 sayfa PDF.
+- Fotoğraflar DTZ iOS uygulamasından (Gemini ile üretilmiş, sayfada belirtiliyor). Yalnızca ücretsiz setler ve yayınlanmayan örnek test kullanıldı; premium testler (mt02–mt10) uygulamada kalıyor.
 
 "dtz sprechen teil 2 bilder" ve "teil 3 themen / beispiele pdf" için özgün görseller, konu listesi ve örnek diyaloglar.
 

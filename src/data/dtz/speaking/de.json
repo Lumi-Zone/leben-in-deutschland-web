@@ -1,0 +1,245 @@
+{
+  "ui": {
+    "title": "DTZ Sprechen Teil 2 und 3: 6 Fotos und 6 Dialoge",
+    "photosTitle": "6 Fotos mit Beispielantwort",
+    "photosIntro": "Jede Person bekommt in Teil 2 ein eigenes Foto. Die zwei Fotos passen zu einem Thema. Sprechen Sie in drei Schritten. Die Nummern zeigen, welcher Satz zu welchem Schritt gehört.",
+    "steps": ["Was sehe ich?", "Was für eine Situation ist das?", "Welche Erfahrung habe ich damit?"],
+    "answer": "Beispielantwort",
+    "questions": "Mögliche Nachfragen",
+    "plansTitle": "6 Themen mit Beispieldialog",
+    "plansIntro": "In Teil 3 liegt ein Blatt mit einer Aufgabe und Stichpunkten auf dem Tisch. Sie sprechen etwa sechs Minuten miteinander. Die Nummern zeigen, welcher Satz zu welchem Stichpunkt gehört. Die Partner sagen hier „du“. Wenn Sie sich nicht kennen, passt auch „Sie“.",
+    "task": "Aufgabe",
+    "notes": "Stichpunkte",
+    "dialogue": "Beispieldialog",
+    "phrases2": "Sätze für Teil 2",
+    "phrases3": "Sätze für Teil 3",
+    "topics2": "Weitere Themen für Teil 2",
+    "topics3": "Weitere Themen für Teil 3",
+    "topicsNote": "Unsere Vorschläge zum Üben, keine offizielle Themenliste.",
+    "download": "Alle Fotos und Dialoge als PDF laden",
+    "fileMeta": "PDF, {pages} Seiten, {size} KB, kostenlos",
+    "note": "Aufgaben, Antworten und Dialoge sind eigene Übungstexte, keine echten Prüfungsaufgaben. Die Fotos sind mit KI erstellt und zeigen keine echten Personen. Lernen Sie die Antworten nicht auswendig. Erzählen Sie von sich.",
+    "pdfIntro": "Sechs Fotos für Teil 2 und sechs Planungsaufgaben für Teil 3, jeweils mit einem Beispiel. Am Ende finden Sie Sätze und weitere Themen.",
+    "studyTitle": "So üben Sie",
+    "study": ["Sehen Sie nur das Foto oder die Aufgabe an. Decken Sie das Beispiel ab.", "Sprechen Sie laut und nehmen Sie sich mit dem Handy auf.", "Vergleichen Sie danach mit dem Beispiel. Sprechen Sie dann noch einmal."],
+    "contents": "Inhalt",
+    "appTitle": "Üben Sie das Gespräch mit einer KI-Prüferin",
+    "appText": "In der App „DTZ B1 Prüfung: AI Trainer“ sprechen Sie alle drei Teile und bekommen eine Einschätzung. Pro Teil ist eine Bewertung kostenlos. Nur für iPhone."
+  },
+  "phrases": {
+    "2": ["Auf dem Foto sehe ich …", "Links / Rechts / Im Hintergrund ist …", "Ich glaube, die Leute …, weil …", "Das kenne ich gut. Bei uns …", "In meinem Heimatland ist das anders: …", "Als ich ein Kind war, …", "Ich finde es gut, dass …", "Ich weiß das Wort nicht. Man braucht es für …"],
+    "3": ["Ich schlage vor, dass wir …", "Wie wäre es am Samstag?", "Was hältst du davon?", "Gute Idee, so machen wir es.", "Das finde ich nicht so gut, weil …", "Ich bin eher für …", "Kannst du … mitbringen? Dann mache ich …", "Also, wir treffen uns am … um …"]
+  },
+  "topics": {
+    "2": ["Wohnen", "Arbeit", "Kinder und Schule", "Gesundheit", "Bus und Bahn", "Feste", "Medien", "Sport"],
+    "3": ["Umzug eines Freundes", "Grillen mit den Nachbarn", "Abschied einer Kollegin", "Ausflug mit dem Kurs", "Besuch im Krankenhaus", "Sommerfest in der Kita", "Fahrradtour", "Hilfe für eine kranke Nachbarin"]
+  },
+  "photos": [
+    {
+      "id": "fruehstueck", "topic": "Essen und Einkaufen", "title": "Frühstück auf dem Balkon",
+      "alt": "Eine Familie mit drei Kindern und einer älteren Frau frühstückt auf einem Balkon.",
+      "lines": [
+        [1, "Auf dem Foto sehe ich eine Familie auf einem Balkon. Alle frühstücken zusammen."],
+        [1, "Auf dem Tisch stehen Brötchen, Obst, Marmelade und Orangensaft. Eine Frau gießt gerade Kaffee ein."],
+        [2, "Ich glaube, es ist Wochenende, weil alle viel Zeit haben. Die ältere Frau ist vielleicht die Großmutter."],
+        [3, "Bei uns ist das ähnlich. Am Sonntag frühstücken wir lange, aber wir essen Fladenbrot, Oliven und Eier."],
+        [3, "In der Woche geht das leider nicht, weil ich schon um 6 Uhr zur Arbeit fahre."]
+      ],
+      "questions": [
+        ["A2", "Mit wem frühstücken Sie am Wochenende?", "Am Wochenende frühstücke ich mit meinem Mann und meinen Kindern. Manchmal kommt auch meine Schwester."],
+        ["B1", "Finden Sie gemeinsame Mahlzeiten in der Familie wichtig? Warum?", "Ja, sehr. Beim Essen sprechen wir über den Tag. Wenn jeder allein isst, weiß man nicht, wie es den anderen geht."]
+      ]
+    },
+    {
+      "id": "haltestelle", "topic": "Essen und Einkaufen", "title": "Mit Einkaufstüten an der Haltestelle",
+      "alt": "Ein Mann wartet mit vielen Einkaufstüten an einer Bushaltestelle im Regen.",
+      "lines": [
+        [1, "Auf dem Foto sehe ich einen Mann an einer Bushaltestelle. Es regnet, und die Straße ist nass."],
+        [1, "Der Mann hat viele Einkaufstüten. Einige Tüten stehen auf dem Boden. Hinter ihm warten noch andere Leute."],
+        [2, "Ich denke, er war im Supermarkt und hat für die ganze Woche eingekauft. Er sieht müde aus."],
+        [3, "Das kenne ich gut. Ich habe kein Auto und fahre auch mit dem Bus zum Einkaufen."],
+        [3, "In meinem Heimatland war das einfacher, weil es in unserer Straße viele kleine Läden gab."]
+      ],
+      "questions": [
+        ["A2", "Was kaufen Sie jede Woche?", "Jede Woche kaufe ich Brot, Milch, Eier, Gemüse und Obst. Fleisch kaufe ich nur manchmal."],
+        ["B1", "Einkaufen im Internet: Was finden Sie gut, was nicht?", "Ich finde gut, dass man nichts tragen muss. Aber Obst und Gemüse möchte ich vorher sehen. Deshalb kaufe ich Lebensmittel lieber im Laden."]
+      ]
+    },
+    {
+      "id": "garten", "topic": "Freizeit draußen", "title": "Gemeinsamer Garten in der Stadt",
+      "alt": "Fünf Personen pflanzen zusammen Gemüse in einem Garten zwischen Wohnhäusern.",
+      "lines": [
+        [1, "Auf dem Foto sehe ich fünf Personen in einem Garten. Sie pflanzen zusammen Gemüse."],
+        [1, "Links arbeitet eine Frau mit Handschuhen. Der ältere Mann hat einen Spaten. Rechts hilft ein Mädchen mit."],
+        [2, "Im Hintergrund stehen große Wohnhäuser. Vielleicht ist das ein Garten für alle Nachbarn."],
+        [3, "So einen Garten gibt es auch in meiner Nähe. Im Frühling war ich dort und habe Tomaten gepflanzt."],
+        [3, "In meinem Heimatland hatten meine Großeltern einen großen Garten. Dort haben wir jeden Sommer geholfen."]
+      ],
+      "questions": [
+        ["A2", "Was machen Sie in Ihrer Freizeit gern draußen?", "Ich gehe gern spazieren. Im Sommer fahre ich auch mit dem Fahrrad zum See."],
+        ["B1", "Sollten Städte mehr Parks und Gärten haben? Warum?", "Ja, das finde ich wichtig. Viele Familien haben keinen Balkon und keinen Garten. Im Park können die Kinder spielen, und man lernt andere Leute kennen."]
+      ]
+    },
+    {
+      "id": "picknick", "topic": "Freizeit draußen", "title": "Picknick im Park",
+      "alt": "Eine Familie sitzt im Park auf einer Decke und macht ein Picknick.",
+      "lines": [
+        [1, "Auf dem Foto sehe ich eine Familie im Park. Die Leute sitzen auf einer Decke und machen ein Picknick."],
+        [1, "Die ältere Frau schneidet Brot. Das Mädchen isst, und der Junge hat kleine Tomaten in der Hand."],
+        [2, "Das Wetter ist schön, und die Leute haben gute Laune. Ich glaube, es ist ein Sonntag im Sommer."],
+        [3, "Wir machen das auch oft. Im Sommer gehen wir mit Freunden in den Park, und jeder bringt etwas mit."],
+        [3, "In meinem Heimatland grillen die Leute dabei fast immer. In Deutschland darf man das nicht in jedem Park."]
+      ],
+      "questions": [
+        ["A2", "Mit wem verbringen Sie Ihre Freizeit?", "Meistens mit meiner Familie. Am Samstag treffe ich oft Freunde aus dem Deutschkurs."],
+        ["B1", "Wie haben Sie in Ihrem Heimatland Ihre freie Zeit draußen verbracht?", "Dort war ich viel öfter draußen, weil es länger warm war. Am Abend haben wir mit den Nachbarn vor dem Haus gesessen und Tee getrunken."]
+      ]
+    },
+    {
+      "id": "kueche", "topic": "Hausarbeit", "title": "Vater und Kinder in der Küche",
+      "alt": "Ein Vater spült in der Küche, zwei Kinder helfen ihm mit Tüchern.",
+      "lines": [
+        [1, "Auf dem Foto sehe ich einen Vater mit zwei Kindern in der Küche. Sie machen zusammen sauber."],
+        [1, "Der Vater spült. Das Mädchen steht auf einem Hocker und trocknet eine Schüssel ab. Der kleine Junge hat auch ein Tuch."],
+        [2, "Vielleicht haben sie gerade gegessen. Ich glaube, die Kinder helfen gern."],
+        [3, "Bei uns helfen die Kinder auch. Mein Sohn deckt den Tisch, und meine Tochter räumt ihr Zimmer auf."],
+        [3, "Als ich ein Kind war, war das anders. Meine Mutter hat fast alles allein gemacht."]
+      ],
+      "questions": [
+        ["A2", "Welche Hausarbeit machen Sie gern, welche nicht?", "Ich koche gern, weil ich dabei Musik hören kann. Bügeln mag ich nicht."],
+        ["B1", "Sollen Kinder im Haushalt helfen? Warum?", "Ja, aber nur ein bisschen. So lernen sie, selbst Ordnung zu halten. Sie müssen aber auch genug Zeit für die Schule und zum Spielen haben."]
+      ]
+    },
+    {
+      "id": "waesche", "topic": "Hausarbeit", "title": "Wäsche aufhängen und Staub saugen",
+      "alt": "Eine Frau hängt Wäsche auf, ein Mann saugt im Wohnzimmer Staub.",
+      "lines": [
+        [1, "Auf dem Foto sehe ich eine Frau und einen Mann in einer Wohnung. Beide machen Hausarbeit."],
+        [1, "Die Frau hängt Wäsche auf. Der Mann saugt im Wohnzimmer Staub. Vorne steht ein Korb mit Wäsche."],
+        [2, "Ich denke, die beiden sind ein Paar und teilen sich die Arbeit. Vielleicht ist heute Samstag."],
+        [3, "Bei mir zu Hause machen wir das auch so. Ich koche, und meine Frau macht die Wäsche."],
+        [3, "Früher haben in meiner Familie nur die Frauen im Haushalt gearbeitet. Das finde ich nicht richtig."]
+      ],
+      "questions": [
+        ["A2", "Wer macht bei Ihnen zu Hause die Hausarbeit?", "Meine Frau und ich machen alles zusammen. Am Samstag putzen wir die ganze Wohnung."],
+        ["B1", "Wie war die Hausarbeit früher in Ihrer Familie verteilt?", "Meine Mutter hat gekocht und geputzt. Mein Vater hat viel gearbeitet und zu Hause fast nichts gemacht. Ich habe oft auf meine kleinen Geschwister aufgepasst."]
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "id": "kursfest", "title": "Fest im Deutschkurs",
+      "situation": "Ihr Deutschkurs möchte zum Kursende ein kleines Fest machen. Planen Sie zusammen.",
+      "notes": ["Wann?", "Wo?", "Essen und Getränke?", "Wer macht was?", "… (eigene Idee)"],
+      "lines": [
+        ["A", 1, "Wir wollen ein Fest für den Kurs machen. Wann passt es dir am besten?"],
+        ["B", 1, "Ich schlage den letzten Freitag vor. Dann sind alle noch einmal da."],
+        ["A", 2, "Einverstanden. Und wo feiern wir? Vielleicht im Park?"],
+        ["B", 2, "Der Park ist schön, aber vielleicht regnet es. Ich finde den Kursraum besser."],
+        ["A", 3, "Stimmt. Was essen und trinken wir?"],
+        ["B", 3, "Jeder kann etwas aus seinem Heimatland mitbringen. Was hältst du davon?"],
+        ["A", 3, "Sehr gute Idee! Die Getränke kaufen wir zusammen."],
+        ["B", 4, "Gut. Kannst du eine Liste machen? Dann frage ich die Lehrerin nach dem Raum."],
+        ["A", 4, "Ja, das mache ich morgen in der Pause."],
+        ["B", 5, "Wollen wir der Lehrerin auch ein kleines Geschenk kaufen?"],
+        ["A", 5, "Ja, gern. Wenn jeder 2 Euro gibt, können wir Blumen und eine Karte kaufen."],
+        ["B", 0, "Super. Also: Wir feiern am Freitag im Kursraum. Du machst die Liste, und ich frage nach dem Raum."]
+      ]
+    },
+    {
+      "id": "baby", "title": "Besuch beim Baby",
+      "situation": "Eine Kollegin aus Ihrem Team hat ein Baby bekommen. Sie möchten sie zusammen besuchen und ihr etwas schenken. Planen Sie zusammen.",
+      "notes": ["Wann?", "Wer kommt mit?", "Was schenken?", "Wie viel Geld?", "… (eigene Idee)"],
+      "lines": [
+        ["A", 1, "Hast du gehört? Sara hat ihr Baby bekommen! Wann wollen wir sie besuchen?"],
+        ["B", 1, "Nicht sofort, denn sie braucht noch Ruhe. Wie wäre es in zwei Wochen, am Samstag?"],
+        ["A", 1, "Am Samstag muss ich leider arbeiten. Hast du auch am Sonntag Zeit?"],
+        ["B", 1, "Ja, Sonntag um 15 Uhr passt mir gut."],
+        ["A", 2, "Wer kommt noch mit? Ich finde, wir sollten nicht zu viele sein."],
+        ["B", 2, "Das finde ich auch. Wir fragen nur Amir und Elena."],
+        ["A", 3, "Und was schenken wir? Vielleicht Kleidung für das Baby?"],
+        ["B", 3, "Kleidung bekommt sie sicher von der Familie. Ich bin eher für einen Gutschein."],
+        ["A", 4, "Gut, dann ein Gutschein. Wie viel soll jeder bezahlen?"],
+        ["B", 4, "Ich denke, 10 Euro pro Person. Dann haben wir zusammen 40 Euro."],
+        ["A", 5, "Wir müssen Sara vorher fragen, ob ihr der Termin passt. Kannst du sie anrufen?"],
+        ["B", 0, "Ja, ich rufe sie heute Abend an, und du kaufst den Gutschein. So machen wir es."]
+      ]
+    },
+    {
+      "id": "flohmarkt", "title": "Flohmarkt",
+      "situation": "In Ihrem Stadtteil gibt es am Samstag einen Flohmarkt. Sie möchten dort zusammen alte Sachen verkaufen. Planen Sie zusammen.",
+      "notes": ["Was verkaufen?", "Preise?", "Wer bringt was mit?", "Wie hinkommen?", "… (eigene Idee)"],
+      "lines": [
+        ["A", 1, "Am Samstag ist Flohmarkt. Was möchtest du verkaufen?"],
+        ["B", 1, "Ich habe viele Kindersachen, zum Beispiel Jacken und Spielzeug. Und du?"],
+        ["A", 1, "Ich habe Bücher, Geschirr und eine alte Lampe."],
+        ["B", 2, "Welche Preise nehmen wir? Ich denke, ein Buch kann 1 Euro kosten."],
+        ["A", 2, "Ja, und eine Jacke 5 Euro. Wenn es zu teuer ist, kauft niemand etwas."],
+        ["B", 3, "Wir brauchen auch einen Tisch. Hast du einen?"],
+        ["A", 3, "Ja, ich bringe einen Tisch mit. Kannst du Stühle und Kleingeld mitbringen?"],
+        ["B", 4, "Kein Problem. Und wie kommen wir dorthin?"],
+        ["A", 4, "Mit dem Bus ist es schwierig, weil wir so viele Sachen haben. Ich frage meinen Bruder, ob er uns mit dem Auto fährt."],
+        ["B", 5, "Gute Idee. Was machen wir, wenn es regnet?"],
+        ["A", 5, "Dann nehmen wir einen großen Schirm mit."],
+        ["B", 0, "Gut, dann treffen wir uns am Samstag um 7 Uhr bei dir."]
+      ]
+    },
+    {
+      "id": "zoo", "title": "Ausflug in den Zoo",
+      "situation": "Sie möchten am Wochenende mit Ihren Kindern einen Ausflug in den Zoo machen. Planen Sie zusammen.",
+      "notes": ["Wann?", "Wie hinfahren?", "Essen und Trinken?", "Was tun bei Regen?", "… (eigene Idee)"],
+      "lines": [
+        ["A", 1, "Wollen wir am Samstag oder am Sonntag in den Zoo gehen?"],
+        ["B", 1, "Lieber am Sonntag. Am Samstag hat meine Tochter Schwimmkurs."],
+        ["A", 1, "Gut, dann am Sonntag. Wir sollten früh da sein, weil es später voll wird."],
+        ["B", 2, "Ja, um 10 Uhr. Fahren wir mit dem Auto oder mit der Bahn?"],
+        ["A", 2, "Ich bin für die Bahn. Der Parkplatz am Zoo ist teuer."],
+        ["B", 3, "Einverstanden. Sollen wir dort im Restaurant essen?"],
+        ["A", 3, "Das ist mir zu teuer. Wir können belegte Brote und Obst mitnehmen."],
+        ["B", 3, "Stimmt. Ich mache die Brote, und du bringst Obst und Wasser mit."],
+        ["A", 4, "Und was machen wir, wenn es regnet?"],
+        ["B", 4, "Dann gehen wir ins Schwimmbad. Das mögen die Kinder auch."],
+        ["A", 5, "Ich schaue noch im Internet, wie viel die Karten für Familien kosten."],
+        ["B", 0, "Danke! Dann treffen wir uns am Sonntag um 9 Uhr am Bahnhof."]
+      ]
+    },
+    {
+      "id": "geburtstag", "title": "Geburtstag im Team",
+      "situation": "Ihr Kollege Thomas wird nächste Woche 50 Jahre alt. Sie möchten ihn bei der Arbeit überraschen. Planen Sie zusammen.",
+      "notes": ["Geschenk?", "Wann und wo?", "Kuchen?", "Wer informiert die anderen?", "… (eigene Idee)"],
+      "lines": [
+        ["A", 1, "Thomas wird am Mittwoch 50. Hast du eine Idee für ein Geschenk?"],
+        ["B", 1, "Er kocht gern. Vielleicht ein Kochbuch?"],
+        ["A", 1, "Ich glaube, er hat schon viele Kochbücher. Wie wäre es mit einem Gutschein für ein Restaurant?"],
+        ["B", 1, "Ja, das ist besser. Dann kann er mit seiner Frau essen gehen."],
+        ["A", 2, "Und wo wollen wir feiern? Im Pausenraum?"],
+        ["B", 2, "Ja, um 12 Uhr. In der Mittagspause haben alle Zeit."],
+        ["A", 3, "Soll ich einen Kuchen backen?"],
+        ["B", 3, "Gern! Aber ein Kuchen ist zu wenig für 15 Personen. Ich bringe noch einen mit."],
+        ["A", 4, "Wer informiert die anderen?"],
+        ["B", 4, "Ich schreibe eine Nachricht an alle, aber nicht an Thomas."],
+        ["A", 5, "Wir müssen auch die Chefin fragen, ob wir den Raum benutzen dürfen."],
+        ["B", 0, "Kannst du das machen? Dann ist alles klar: Mittwoch um 12 Uhr im Pausenraum."]
+      ]
+    },
+    {
+      "id": "lernen", "title": "Zusammen für die Prüfung lernen",
+      "situation": "Sie haben beide in drei Wochen die DTZ-Prüfung und möchten zusammen lernen. Planen Sie zusammen.",
+      "notes": ["Wie oft und wann?", "Wo?", "Was üben?", "Wer noch?", "… (eigene Idee)"],
+      "lines": [
+        ["A", 1, "In drei Wochen ist die Prüfung. Wollen wir zusammen lernen?"],
+        ["B", 1, "Ja, sehr gern. Wie oft sollen wir uns treffen?"],
+        ["A", 1, "Ich schlage vor, dass wir uns zweimal pro Woche treffen, am Dienstag und am Donnerstag."],
+        ["B", 1, "Dienstag passt mir gut, aber am Donnerstag arbeite ich. Geht es auch am Samstag?"],
+        ["A", 2, "Ja, das geht. Wo treffen wir uns? Bei mir zu Hause ist es zu laut."],
+        ["B", 2, "Dann gehen wir in die Stadtbibliothek. Dort ist es ruhig."],
+        ["A", 3, "Und was üben wir? Ich finde das Sprechen am schwersten."],
+        ["B", 3, "Dann üben wir am Dienstag Sprechen und am Samstag Schreiben."],
+        ["A", 4, "Sollen wir noch jemanden fragen? Vielleicht Olena?"],
+        ["B", 4, "Gute Idee. Dann kann immer eine Person die Fragen stellen."],
+        ["A", 5, "Ich bringe Übungen mit. Kannst du fragen, ob es dort einen Raum für Gruppen gibt?"],
+        ["B", 0, "Ja, das mache ich heute. Dann bis Dienstag um 17 Uhr!"]
+      ]
+    }
+  ]
+}

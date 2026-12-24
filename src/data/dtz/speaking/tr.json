@@ -1,0 +1,107 @@
+{
+  "ui": {
+    "title": "DTZ Sprechen Teil 2 ve 3: 6 fotoğraf ve 6 diyalog",
+    "photosTitle": "Örnek cevaplı 6 fotoğraf",
+    "photosIntro": "Teil 2’de herkes ayrı bir fotoğraf alır. İki fotoğraf aynı konuya aittir. Üç adımda konuşun. Numaralar, hangi cümlenin hangi adıma ait olduğunu gösterir.",
+    "steps": ["Ne görüyorum?", "Bu nasıl bir durum?", "Benim deneyimim ne?"],
+    "answer": "Örnek cevap",
+    "questions": "Sorulabilecek ek sorular",
+    "plansTitle": "Örnek diyaloglu 6 konu",
+    "plansIntro": "Teil 3’te masada bir görev ve kısa notlar olan bir kâğıt bulunur. Birbirinizle yaklaşık altı dakika konuşursunuz. Numaralar, hangi cümlenin hangi nota ait olduğunu gösterir. Partnerler burada “du” diyor. Birbirinizi tanımıyorsanız “Sie” de uygundur.",
+    "task": "Görev",
+    "notes": "Notlar",
+    "dialogue": "Örnek diyalog",
+    "phrases2": "Teil 2 için cümleler",
+    "phrases3": "Teil 3 için cümleler",
+    "topics2": "Teil 2 için başka konular",
+    "topics3": "Teil 3 için başka konular",
+    "topicsNote": "Bunlar bizim alıştırma önerilerimiz, resmî bir konu listesi değil.",
+    "download": "Bütün fotoğrafları ve diyalogları PDF olarak indir",
+    "fileMeta": "PDF, {pages} sayfa, {size} KB, ücretsiz",
+    "note": "Görevler, cevaplar ve diyaloglar kendi alıştırma metinlerimizdir; gerçek sınav soruları değildir. Fotoğraflar yapay zekâ ile üretildi, gerçek kişileri göstermez. Cevapları ezberlemeyin, kendinizden bahsedin.",
+    "pdfIntro": "Teil 2 için altı fotoğraf, Teil 3 için altı planlama görevi. Her birinde Almanca örnek ve Türkçe çevirisi var. Sonda cümle kalıpları ve başka konular bulunuyor.",
+    "studyTitle": "Nasıl çalışılır?",
+    "study": ["Yalnızca fotoğrafa ya da göreve bakın. Örnek metnin üstünü kapatın.", "Sesli konuşun ve kendinizi telefonla kaydedin.", "Sonra örnekle karşılaştırın ve bir kez daha konuşun."],
+    "contents": "İçindekiler",
+    "appTitle": "Konuşmayı yapay zekâ sınav görevlisiyle çalışın",
+    "appText": "“DTZ B1 Prüfung: AI Trainer” uygulamasında üç bölümü de konuşup değerlendirme alırsınız. Her bölüm için bir değerlendirme ücretsiz. Yalnızca iPhone için."
+  },
+  "phrases": {
+    "2": ["Fotoğrafta … görüyorum.", "Solda / Sağda / Arka planda … var.", "Bence bu insanlar …, çünkü …", "Bunu iyi bilirim. Bizde …", "Benim memleketimde bu farklı: …", "Ben çocukken …", "… olmasını iyi buluyorum.", "Kelimeyi bilmiyorum. … için kullanılır."],
+    "3": ["… yapmamızı öneriyorum.", "Cumartesi günü nasıl olur?", "Buna ne dersin?", "İyi fikir, öyle yapalım.", "Bunu pek iyi bulmuyorum, çünkü …", "Ben daha çok …’den yanayım.", "Sen … getirebilir misin? O zaman ben … yaparım.", "O zaman … günü saat …’de buluşuyoruz."]
+  },
+  "topics": {
+    "2": ["Konut", "İş", "Çocuklar ve okul", "Sağlık", "Otobüs ve tren", "Kutlamalar", "Medya", "Spor"],
+    "3": ["Bir arkadaşın taşınması", "Komşularla mangal", "Bir iş arkadaşına veda", "Kursla gezi", "Hastane ziyareti", "Kreşte yaz şenliği", "Bisiklet turu", "Hasta komşuya yardım"]
+  },
+  "photos": {
+    "fruehstueck": {
+      "title": "Balkonda kahvaltı",
+      "lines": ["Fotoğrafta balkonda bir aile görüyorum. Hep birlikte kahvaltı ediyorlar.", "Masada küçük ekmekler, meyve, reçel ve portakal suyu var. Bir kadın tam o sırada kahve dolduruyor.", "Bence hafta sonu, çünkü herkesin bol vakti var. Yaşlı kadın belki de büyükannedir.", "Bizde de benzer. Pazar günleri uzun kahvaltı ederiz, ama biz pide, zeytin ve yumurta yeriz.", "Hafta içi maalesef olmuyor, çünkü saat 6’da işe gidiyorum."],
+      "questions": [["Hafta sonu kiminle kahvaltı ediyorsunuz?", "Hafta sonu eşim ve çocuklarımla kahvaltı ediyorum. Bazen kız kardeşim de geliyor."], ["Ailece yemek yemeyi önemli buluyor musunuz? Neden?", "Evet, çok. Yemekte günümüzü konuşuruz. Herkes tek başına yerse diğerlerinin nasıl olduğunu bilemezsiniz."]]
+    },
+    "haltestelle": {
+      "title": "Alışveriş poşetleriyle durakta",
+      "lines": ["Fotoğrafta otobüs durağında bir adam görüyorum. Yağmur yağıyor ve yol ıslak.", "Adamın çok sayıda alışveriş poşeti var. Bazı poşetler yerde duruyor. Arkasında başka insanlar da bekliyor.", "Bence süpermarketteydi ve bütün hafta için alışveriş yaptı. Yorgun görünüyor.", "Bunu iyi bilirim. Arabam yok ve ben de alışverişe otobüsle gidiyorum.", "Memleketimde bu daha kolaydı, çünkü sokağımızda birçok küçük dükkân vardı."],
+      "questions": [["Her hafta ne alıyorsunuz?", "Her hafta ekmek, süt, yumurta, sebze ve meyve alıyorum. Eti sadece bazen alıyorum."], ["İnternetten alışveriş: neyi iyi buluyorsunuz, neyi bulmuyorsunuz?", "Hiçbir şey taşımak zorunda olmamak iyi. Ama meyve ve sebzeyi önceden görmek istiyorum. Bu yüzden gıdayı dükkândan almayı tercih ediyorum."]]
+    },
+    "garten": {
+      "title": "Şehirde ortak bahçe",
+      "lines": ["Fotoğrafta bir bahçede beş kişi görüyorum. Birlikte sebze dikiyorlar.", "Solda eldivenli bir kadın çalışıyor. Yaşlı adamın elinde bir bahçe küreği var. Sağda bir kız çocuğu yardım ediyor.", "Arka planda büyük apartmanlar var. Belki de burası bütün komşuların bahçesidir.", "Benim yakınımda da böyle bir bahçe var. İlkbaharda oradaydım ve domates diktim.", "Memleketimde büyükannemle büyükbabamın büyük bir bahçesi vardı. Her yaz orada yardım ederdik."],
+      "questions": [["Boş zamanınızda dışarıda ne yapmayı seversiniz?", "Yürüyüş yapmayı severim. Yazın bisikletle göle de giderim."], ["Şehirlerde daha çok park ve bahçe olmalı mı? Neden?", "Evet, bunu önemli buluyorum. Birçok ailenin balkonu da bahçesi de yok. Parkta çocuklar oynayabilir, insan başkalarıyla da tanışır."]]
+    },
+    "picknick": {
+      "title": "Parkta piknik",
+      "lines": ["Fotoğrafta parkta bir aile görüyorum. Bir örtünün üzerinde oturup piknik yapıyorlar.", "Yaşlı kadın ekmek kesiyor. Kız yemek yiyor, oğlanın elinde de küçük domatesler var.", "Hava güzel ve insanların keyfi yerinde. Bence yazın bir pazar günü.", "Biz de bunu sık yaparız. Yazın arkadaşlarla parka gideriz ve herkes bir şey getirir.", "Memleketimde insanlar piknikte neredeyse her zaman mangal yapar. Almanya’da buna her parkta izin verilmez."],
+      "questions": [["Boş zamanınızı kiminle geçiriyorsunuz?", "Çoğunlukla ailemle. Cumartesi günleri sık sık Almanca kursundan arkadaşlarla buluşuyorum."], ["Memleketinizde boş zamanınızı dışarıda nasıl geçirirdiniz?", "Orada çok daha sık dışarıdaydım, çünkü hava daha uzun süre sıcaktı. Akşamları komşularla evin önünde oturup çay içerdik."]]
+    },
+    "kueche": {
+      "title": "Baba ve çocuklar mutfakta",
+      "lines": ["Fotoğrafta mutfakta iki çocuklu bir baba görüyorum. Birlikte temizlik yapıyorlar.", "Baba bulaşık yıkıyor. Kız bir taburenin üstünde durup bir kâseyi kuruluyor. Küçük oğlanın elinde de bir bez var.", "Belki az önce yemek yediler. Bence çocuklar severek yardım ediyor.", "Bizde de çocuklar yardım eder. Oğlum sofrayı kurar, kızım odasını toplar.", "Ben çocukken bu farklıydı. Annem neredeyse her şeyi tek başına yapardı."],
+      "questions": [["Hangi ev işini severek yaparsınız, hangisini sevmezsiniz?", "Yemek yapmayı severim, çünkü o sırada müzik dinleyebilirim. Ütü yapmayı sevmem."], ["Çocuklar ev işlerine yardım etmeli mi? Neden?", "Evet, ama sadece biraz. Böylece düzenli olmayı öğrenirler. Ama okul ve oyun için de yeterli zamanları olmalı."]]
+    },
+    "waesche": {
+      "title": "Çamaşır asmak ve elektrik süpürgesi",
+      "lines": ["Fotoğrafta bir evde bir kadın ve bir adam görüyorum. İkisi de ev işi yapıyor.", "Kadın çamaşır asıyor. Adam oturma odasını süpürüyor. Önde bir çamaşır sepeti duruyor.", "Bence bu ikisi bir çift ve işi paylaşıyorlar. Belki bugün cumartesidir.", "Bizim evde de böyle yapıyoruz. Ben yemek yaparım, eşim çamaşırı yıkar.", "Eskiden ailemde ev işini sadece kadınlar yapardı. Bunu doğru bulmuyorum."],
+      "questions": [["Sizin evde ev işini kim yapıyor?", "Eşimle her şeyi birlikte yapıyoruz. Cumartesi günü bütün evi temizliyoruz."], ["Eskiden ailenizde ev işi nasıl paylaşılırdı?", "Annem yemek yapar ve temizlerdi. Babam çok çalışırdı ve evde neredeyse hiçbir şey yapmazdı. Ben sık sık küçük kardeşlerime bakardım."]]
+    }
+  },
+  "plans": {
+    "kursfest": {
+      "title": "Almanca kursunda parti",
+      "situation": "Almanca kursunuz kurs sonunda küçük bir parti yapmak istiyor. Birlikte planlayın.",
+      "notes": ["Ne zaman?", "Nerede?", "Yemek ve içecekler?", "Kim ne yapıyor?", "… (kendi fikriniz)"],
+      "lines": ["Kurs için bir parti yapmak istiyoruz. Sana en çok ne zaman uyar?", "Son cuma gününü öneriyorum. O gün herkes bir kez daha orada olur.", "Tamam. Peki nerede kutluyoruz? Belki parkta?", "Park güzel, ama belki yağmur yağar. Bence kurs sınıfı daha iyi.", "Doğru. Ne yiyip içeceğiz?", "Herkes memleketinden bir şey getirebilir. Buna ne dersin?", "Çok iyi fikir! İçecekleri birlikte alırız.", "Güzel. Sen bir liste yapabilir misin? O zaman ben de öğretmene sınıfı sorarım.", "Evet, onu yarın arada yaparım.", "Öğretmene küçük bir hediye de alalım mı?", "Evet, güzel olur. Herkes 2 euro verirse çiçek ve bir kart alabiliriz.", "Süper. O zaman cuma günü sınıfta kutluyoruz. Sen listeyi yapıyorsun, ben de sınıfı soruyorum."]
+    },
+    "baby": {
+      "title": "Bebek ziyareti",
+      "situation": "Ekibinizden bir iş arkadaşınızın bebeği oldu. Onu birlikte ziyaret etmek ve ona bir hediye vermek istiyorsunuz. Birlikte planlayın.",
+      "notes": ["Ne zaman?", "Kim geliyor?", "Ne hediye edelim?", "Ne kadar para?", "… (kendi fikriniz)"],
+      "lines": ["Duydun mu? Sara’nın bebeği oldu! Onu ne zaman ziyaret edelim?", "Hemen değil, çünkü daha dinlenmesi gerek. İki hafta sonra, cumartesi günü nasıl olur?", "Cumartesi maalesef çalışmam gerekiyor. Pazar günü de vaktin var mı?", "Evet, pazar saat 15 bana uyar.", "Başka kim geliyor? Bence çok kalabalık olmayalım.", "Bence de. Sadece Amir ile Elena’ya soralım.", "Peki ne hediye ediyoruz? Belki bebek için kıyafet?", "Kıyafeti mutlaka ailesi alır. Ben daha çok hediye çekinden yanayım.", "Tamam, hediye çeki olsun. Herkes ne kadar ödesin?", "Bence kişi başı 10 euro. Böylece toplam 40 euromuz olur.", "Önce Sara’ya bu tarihin uyup uymadığını sormamız lazım. Onu arayabilir misin?", "Evet, bu akşam ararım, sen de hediye çekini alırsın. Öyle yapalım."]
+    },
+    "flohmarkt": {
+      "title": "Bit pazarı",
+      "situation": "Cumartesi günü mahallenizde bir bit pazarı var. Orada birlikte eski eşyalarınızı satmak istiyorsunuz. Birlikte planlayın.",
+      "notes": ["Ne satalım?", "Fiyatlar?", "Kim ne getiriyor?", "Oraya nasıl gidelim?", "… (kendi fikriniz)"],
+      "lines": ["Cumartesi günü bit pazarı var. Sen ne satmak istiyorsun?", "Bende çok çocuk eşyası var, mesela ceketler ve oyuncaklar. Ya sende?", "Bende kitaplar, tabak çanak ve eski bir lamba var.", "Fiyatlar ne olsun? Bence bir kitap 1 euro olabilir.", "Evet, bir ceket de 5 euro. Çok pahalı olursa kimse bir şey almaz.", "Bir masaya da ihtiyacımız var. Sende var mı?", "Evet, masayı ben getiririm. Sen sandalye ve bozuk para getirebilir misin?", "Sorun değil. Peki oraya nasıl gideceğiz?", "Otobüsle zor olur, çünkü çok eşyamız var. Ağabeyime bizi arabayla götürür mü diye sorarım.", "İyi fikir. Yağmur yağarsa ne yaparız?", "O zaman yanımıza büyük bir şemsiye alırız.", "Güzel, o zaman cumartesi saat 7’de sende buluşuyoruz."]
+    },
+    "zoo": {
+      "title": "Hayvanat bahçesi gezisi",
+      "situation": "Hafta sonu çocuklarınızla hayvanat bahçesine gitmek istiyorsunuz. Birlikte planlayın.",
+      "notes": ["Ne zaman?", "Oraya nasıl gidelim?", "Yiyecek ve içecek?", "Yağmur yağarsa ne yapalım?", "… (kendi fikriniz)"],
+      "lines": ["Hayvanat bahçesine cumartesi mi yoksa pazar mı gidelim?", "Pazar daha iyi. Cumartesi kızımın yüzme kursu var.", "Tamam, o zaman pazar. Erken orada olmalıyız, çünkü sonra kalabalık oluyor.", "Evet, saat 10’da. Arabayla mı trenle mi gidelim?", "Ben trenden yanayım. Hayvanat bahçesinin otoparkı pahalı.", "Tamam. Orada restoranda mı yiyelim?", "O bana çok pahalı. Yanımıza sandviç ve meyve alabiliriz.", "Doğru. Sandviçleri ben yaparım, sen de meyve ve su getirirsin.", "Peki yağmur yağarsa ne yaparız?", "O zaman yüzme havuzuna gideriz. Çocuklar onu da sever.", "Ben de internetten aile biletlerinin ne kadar olduğuna bakarım.", "Teşekkürler! O zaman pazar günü saat 9’da garda buluşuyoruz."]
+    },
+    "geburtstag": {
+      "title": "Ekipte doğum günü",
+      "situation": "İş arkadaşınız Thomas gelecek hafta 50 yaşına giriyor. Ona iş yerinde sürpriz yapmak istiyorsunuz. Birlikte planlayın.",
+      "notes": ["Hediye?", "Ne zaman ve nerede?", "Pasta?", "Diğerlerine kim haber veriyor?", "… (kendi fikriniz)"],
+      "lines": ["Thomas çarşamba günü 50 yaşına giriyor. Hediye için bir fikrin var mı?", "Yemek yapmayı seviyor. Belki bir yemek kitabı?", "Bence zaten çok yemek kitabı var. Bir restoran için hediye çeki nasıl olur?", "Evet, bu daha iyi. O zaman eşiyle yemeğe gidebilir.", "Peki nerede kutlayalım? Dinlenme odasında mı?", "Evet, saat 12’de. Öğle arasında herkesin vakti var.", "Ben bir pasta yapayım mı?", "Çok iyi olur! Ama bir pasta 15 kişiye az gelir. Ben de bir tane getiririm.", "Diğerlerine kim haber veriyor?", "Ben herkese mesaj yazarım, ama Thomas’a değil.", "Odayı kullanabilir miyiz diye müdüre de sormamız lazım.", "Onu sen yapabilir misin? O zaman her şey tamam: çarşamba saat 12’de dinlenme odasında."]
+    },
+    "lernen": {
+      "title": "Sınava birlikte çalışmak",
+      "situation": "İkinizin de üç hafta sonra DTZ sınavı var ve birlikte çalışmak istiyorsunuz. Birlikte planlayın.",
+      "notes": ["Ne sıklıkla ve ne zaman?", "Nerede?", "Ne çalışalım?", "Başka kim?", "… (kendi fikriniz)"],
+      "lines": ["Sınav üç hafta sonra. Birlikte çalışalım mı?", "Evet, çok isterim. Ne sıklıkla buluşalım?", "Haftada iki kez buluşmamızı öneriyorum, salı ve perşembe günleri.", "Salı bana uyar, ama perşembe çalışıyorum. Cumartesi de olur mu?", "Evet, olur. Nerede buluşuyoruz? Benim ev çok gürültülü.", "O zaman şehir kütüphanesine gidelim. Orası sessiz.", "Peki ne çalışıyoruz? Bana en zor konuşma geliyor.", "O zaman salı konuşma, cumartesi yazma çalışırız.", "Başka birine de soralım mı? Belki Olena’ya?", "İyi fikir. O zaman soruları hep bir kişi sorabilir.", "Ben alıştırma getiririm. Orada gruplar için bir oda var mı, sorabilir misin?", "Evet, bugün sorarım. O zaman salı saat 17’de görüşürüz!"]
+    }
+  }
+}

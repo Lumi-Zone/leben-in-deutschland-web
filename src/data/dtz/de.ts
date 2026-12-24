@@ -244,10 +244,10 @@ export const brief: DtzPageCopy = {
 };
 
 export const sprechen: DtzPageCopy = {
-  title: 'DTZ Sprechen Teil 1, 2, 3: Fragen, Beispiele & Redemittel',
-  description: 'DTZ Sprechen B1: Teil 1 sich vorstellen, Teil 2 über Erfahrungen sprechen, Teil 3 gemeinsam planen. Typische Fragen, Beispielantworten und Redemittel.',
+  title: 'DTZ Sprechen Teil 1, 2, 3: Bilder, Themen, Dialoge, PDF',
+  description: 'DTZ Sprechen B1 üben: 6 Bilder mit Beispielantwort für Teil 2, 6 Themen mit Dialog für Teil 3, Fragen für Teil 1. Kostenlos, auch als PDF.',
   eyebrow: 'DTZ Sprechen',
-  h1: 'DTZ Sprechen: Teil 1, 2 und 3 mit typischen Fragen',
+  h1: 'DTZ Sprechen Teil 1, 2 und 3: Bilder, Themen und Beispiele',
   answer: 'Die mündliche DTZ-Prüfung dauert etwa 16 Minuten, meist zu zweit, ohne Vorbereitungszeit. In Teil 1 stellen Sie sich vor, in Teil 2 sprechen Sie über ein Alltagsthema und eigene Erfahrungen, in Teil 3 planen Sie mit Ihrem Partner etwas gemeinsam. Für B1 brauchen Sie mindestens 75 von 100 Punkten.',
   facts: [
     { value: '≈ 16 Min.', label: 'Dauer der mündlichen Prüfung' },
@@ -279,35 +279,10 @@ export const sprechen: DtzPageCopy = {
     {
       h2: 'Teil 2: Über Erfahrungen sprechen',
       paragraphs: ['Es geht um ein Alltagsthema, zum Beispiel Einkaufen, Wohnen, Arbeit, Gesundheit oder Freizeit, oft mit einem Bild als Ausgangspunkt. Sie beschreiben kurz, was Sie sehen, und erzählen dann von Ihren eigenen Erfahrungen. Danach sprechen Sie mit den Prüfenden darüber.'],
-      list: [
-        'Bild beschreiben: „Auf dem Bild sehe ich …“, „Im Vordergrund / Im Hintergrund …“, „Ich glaube, die Frau …“',
-        'Erfahrung erzählen: „Das kenne ich. Als ich nach Deutschland gekommen bin, …“',
-        'Vergleichen: „In meinem Heimatland ist das anders, dort …“',
-        'Meinung: „Ich finde es gut, dass …“, „Meiner Meinung nach …“',
-      ],
     },
     {
       h2: 'Teil 3: Gemeinsam etwas planen',
       paragraphs: ['Sie und Ihr Partner planen zusammen eine Aktivität, zum Beispiel ein Fest im Kurs, einen Ausflug oder einen Umzug für eine Bekannte. Sie machen Vorschläge, reagieren auf die Vorschläge des Partners und einigen sich.'],
-      list: [
-        'Vorschlag: „Wie wäre es, wenn wir …?“, „Ich schlage vor, dass …“',
-        'Zustimmen: „Gute Idee!“, „Einverstanden, das machen wir so.“',
-        'Ablehnen mit Grund: „Das ist schwierig, weil …“, „Lieber nicht, denn …“',
-        'Einigung: „Also, ich kaufe die Getränke und du …“, „Dann treffen wir uns um …“',
-      ],
-      examples: [
-        {
-          title: 'Kurzer Beispieldialog',
-          lines: [
-            'A: Wir wollen am Freitag ein Abschiedsfest im Kurs machen. Wann sollen wir anfangen?',
-            'B: Wie wäre es um 12 Uhr, nach dem Unterricht?',
-            'A: Gute Idee. Und wer bringt das Essen mit?',
-            'B: Ich kann einen Kuchen backen. Kannst du Getränke kaufen?',
-            'A: Ja, das mache ich. Wir brauchen auch Teller und Becher.',
-            'B: Dann frage ich die Kursleiterin, ob wir Geschirr von der Schule nehmen dürfen.',
-          ],
-        },
-      ],
     },
     {
       h2: 'So holen Sie mehr Punkte',

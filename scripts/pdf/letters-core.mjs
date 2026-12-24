@@ -5,7 +5,8 @@ import { readFile } from 'node:fs/promises';
 
 export const LETTER_LANGUAGES = ['de', 'en', 'tr', 'ar', 'ua', 'ru', 'fa'];
 const RTL = new Set(['ar', 'fa']);
-const HTML_LANGUAGE = { ua: 'uk' };
+export const isRtl = (lang) => RTL.has(lang);
+export const htmlLanguage = (lang) => (lang === 'ua' ? 'uk' : lang);
 const SITE = 'lid-einbuergerung.de';
 
 export const letterPdfName = (lang) => `dtz-b1-briefe-${lang}.pdf`;
@@ -24,53 +25,11 @@ export const lettersHash = (data) => createHash('sha256')
   .update(LETTER_LANGUAGES.map((lang) => renderLettersHtml({ lang, data, fonts: '', qrSvg: '' })).join('\n'))
   .digest('hex');
 
-const esc = (value) => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
-const badge = (number) => (number ? `<b class="n">${number}</b>` : '<i class="n"></i>');
+export const esc = (value) => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+export const badge = (number) => (number ? `<b class="n">${number}</b>` : '<i class="n"></i>');
 
-function germanGreeting(letter) {
-  if (letter.greeting === 'sir') return 'Sehr geehrte Damen und Herren,';
-  return `${letter.greeting === 'frau' ? 'Sehr geehrte Frau' : 'Sehr geehrter Herr'} ${letter.name},`;
-}
-
-export function renderLettersHtml({ lang, data, fonts, qrSvg }) {
-  const { ui } = data[lang];
-  const { letters } = data.de;
-  const rtl = RTL.has(lang);
-  const translate = lang === 'de' ? null : data[lang].letters;
-  const de = (text) => `<div lang="de" dir="ltr">${text}</div>`;
-  // German always stays on the left, whatever the direction of the document.
-  const row = (number, german, other) => (translate
-    ? `<div class="row">${badge(number)}${de(german)}<div class="t" lang="${HTML_LANGUAGE[lang] ?? lang}" dir="${rtl ? 'rtl' : 'ltr'}">${other ?? ''}</div></div>`
-    : `<div class="row">${badge(number)}${de(german)}</div>`);
-
-  const pages = letters.map((letter, index) => {
-    const other = translate?.[letter.id];
-    const greeting = other && ui[letter.greeting].replace('{name}', letter.name ?? '');
-    return `<section class="letter" id="brief-${letter.id}">
-  <p class="area" lang="de" dir="ltr">${index + 1} · ${esc(letter.area)}</p>
-  <h2>${esc(other?.title ?? letter.title)}</h2>
-  <h3>${esc(ui.task)}</h3>
-  ${row(0, esc(letter.situation), other && esc(other.situation))}
-  <h3>${esc(ui.points)}</h3>
-  ${letter.points.map((point, i) => row(i + 1, esc(point), other && esc(other.points[i]))).join('')}
-  <h3>${esc(ui.letter)}</h3>
-  <div class="paper">
-    <div class="row subject">${badge(0)}${de(`<strong>Betreff: ${esc(letter.subject)}</strong>`)}</div>
-    ${row(0, esc(germanGreeting(letter)), other && esc(greeting))}
-    ${letter.body.map(([point, text], i) => row(point, esc(text), other && esc(other.body[i]))).join('')}
-    ${row(0, `Mit freundlichen Grüßen<br>${esc(letter.signature)}`, other && esc(ui.closing))}
-  </div>
-  <div class="compare"><div><h4>${esc(ui.simple)}</h4>${de(esc(letter.simple))}</div><div class="better"><h4>${esc(ui.better)}</h4>${de(esc(letter.better))}</div></div>
-</section>`;
-  }).join('\n');
-
-  const promo = `<aside class="promo"><div class="qr">${qrSvg}</div><div><h3>${esc(ui.appTitle)}</h3><p>${esc(ui.appText)}</p><a href="${esc(letterQrUrl(lang))}">${esc(letterPageUrl(lang).replace('https://', ''))}</a></div></aside>`;
-
-  return `<!doctype html>
-<html lang="${HTML_LANGUAGE[lang] ?? lang}" dir="${rtl ? 'rtl' : 'ltr'}">
-<head><meta charset="utf-8"><title>DTZ B1: ${esc(ui.title)}</title>
-<style>
-${fonts}
+/** Print styles of all DTZ guides; `translate` adds the second column. */
+export const guideStyles = ({ fonts, rtl, translate }) => `${fonts}
 @page { size: A4; margin: 15mm 15mm 17mm;
   @bottom-left { content: "DTZ B1 · ${SITE}"; font: 8pt 'Noto Sans', sans-serif; color: #5b6b64; }
   @bottom-right { content: counter(page) " / " counter(pages); font: 8pt 'Noto Sans', sans-serif; color: #5b6b64; direction: ltr; }
@@ -111,7 +70,52 @@ b.n { background: #1f5f47; color: #fff; }
 .checklist { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 6mm; font-size: 10pt; }
 .checklist li { display: flex; gap: 2mm; }
 .checklist li::before { content: ''; flex: none; width: 3.6mm; height: 3.6mm; margin-top: .9mm; border: .35mm solid #1f5f47; }
-.line { height: 9mm; border-bottom: .25mm solid #9fb3aa; }
+.line { height: 9mm; border-bottom: .25mm solid #9fb3aa; }`;
+
+function germanGreeting(letter) {
+  if (letter.greeting === 'sir') return 'Sehr geehrte Damen und Herren,';
+  return `${letter.greeting === 'frau' ? 'Sehr geehrte Frau' : 'Sehr geehrter Herr'} ${letter.name},`;
+}
+
+export function renderLettersHtml({ lang, data, fonts, qrSvg }) {
+  const { ui } = data[lang];
+  const { letters } = data.de;
+  const rtl = isRtl(lang);
+  const translate = lang === 'de' ? null : data[lang].letters;
+  const de = (text) => `<div lang="de" dir="ltr">${text}</div>`;
+  // German always stays on the left, whatever the direction of the document.
+  const row = (number, german, other) => (translate
+    ? `<div class="row">${badge(number)}${de(german)}<div class="t" lang="${htmlLanguage(lang)}" dir="${rtl ? 'rtl' : 'ltr'}">${other ?? ''}</div></div>`
+    : `<div class="row">${badge(number)}${de(german)}</div>`);
+
+  const pages = letters.map((letter, index) => {
+    const other = translate?.[letter.id];
+    const greeting = other && ui[letter.greeting].replace('{name}', letter.name ?? '');
+    return `<section class="letter" id="brief-${letter.id}">
+  <p class="area" lang="de" dir="ltr">${index + 1} · ${esc(letter.area)}</p>
+  <h2>${esc(other?.title ?? letter.title)}</h2>
+  <h3>${esc(ui.task)}</h3>
+  ${row(0, esc(letter.situation), other && esc(other.situation))}
+  <h3>${esc(ui.points)}</h3>
+  ${letter.points.map((point, i) => row(i + 1, esc(point), other && esc(other.points[i]))).join('')}
+  <h3>${esc(ui.letter)}</h3>
+  <div class="paper">
+    <div class="row subject">${badge(0)}${de(`<strong>Betreff: ${esc(letter.subject)}</strong>`)}</div>
+    ${row(0, esc(germanGreeting(letter)), other && esc(greeting))}
+    ${letter.body.map(([point, text], i) => row(point, esc(text), other && esc(other.body[i]))).join('')}
+    ${row(0, `Mit freundlichen Grüßen<br>${esc(letter.signature)}`, other && esc(ui.closing))}
+  </div>
+  <div class="compare"><div><h4>${esc(ui.simple)}</h4>${de(esc(letter.simple))}</div><div class="better"><h4>${esc(ui.better)}</h4>${de(esc(letter.better))}</div></div>
+</section>`;
+  }).join('\n');
+
+  const promo = `<aside class="promo"><div class="qr">${qrSvg}</div><div><h3>${esc(ui.appTitle)}</h3><p>${esc(ui.appText)}</p><a href="${esc(letterQrUrl(lang))}">${esc(letterPageUrl(lang).replace('https://', ''))}</a></div></aside>`;
+
+  return `<!doctype html>
+<html lang="${htmlLanguage(lang)}" dir="${rtl ? 'rtl' : 'ltr'}">
+<head><meta charset="utf-8"><title>DTZ B1: ${esc(ui.title)}</title>
+<style>
+${guideStyles({ fonts, rtl, translate })}
 </style></head>
 <body>
 <section class="cover">

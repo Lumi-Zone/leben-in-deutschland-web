@@ -1,0 +1,107 @@
+{
+  "ui": {
+    "title": "DTZ speaking parts 2 and 3: 6 photos and 6 dialogues",
+    "photosTitle": "6 photos with a sample answer",
+    "photosIntro": "In part 2 each person gets a different photo. Both photos belong to one topic. Speak in three steps. The numbers show which sentence belongs to which step.",
+    "steps": ["What do I see?", "What kind of situation is it?", "What is my own experience?"],
+    "answer": "Sample answer",
+    "questions": "Possible follow-up questions",
+    "plansTitle": "6 topics with a sample dialogue",
+    "plansIntro": "In part 3 there is a sheet with a task and short notes on the table. You talk to each other for about six minutes. The numbers show which sentence belongs to which note. The partners use the informal “du” here. If you do not know each other, “Sie” is fine too.",
+    "task": "Task",
+    "notes": "Notes",
+    "dialogue": "Sample dialogue",
+    "phrases2": "Phrases for part 2",
+    "phrases3": "Phrases for part 3",
+    "topics2": "More topics for part 2",
+    "topics3": "More topics for part 3",
+    "topicsNote": "Our suggestions for practice, not an official list of topics.",
+    "download": "Download all photos and dialogues as a PDF",
+    "fileMeta": "PDF, {pages} pages, {size} KB, free",
+    "note": "The tasks, answers and dialogues are our own practice texts, not real exam tasks. The photos were made with AI and do not show real people. Do not memorise the answers: talk about yourself.",
+    "pdfIntro": "Six photos for part 2 and six planning tasks for part 3, each with a German example and an English translation. At the end you will find phrases and more topics.",
+    "studyTitle": "How to practise",
+    "study": ["Look only at the photo or the task. Cover the example.", "Speak out loud and record yourself on your phone.", "Then compare with the example and speak once more."],
+    "contents": "Contents",
+    "appTitle": "Practise the conversation with an AI examiner",
+    "appText": "In the app “DTZ B1 Prüfung: AI Trainer” you speak all three parts and get feedback. One grading per part is free. iPhone only."
+  },
+  "phrases": {
+    "2": ["In the photo I see …", "On the left / On the right / In the background there is …", "I think the people …, because …", "I know this well. In our home …", "In my home country it is different: …", "When I was a child, …", "I think it is good that …", "I don’t know the word. You need it for …"],
+    "3": ["I suggest that we …", "How about Saturday?", "What do you think of that?", "Good idea, let’s do it that way.", "I don’t like that so much, because …", "I would rather have …", "Can you bring …? Then I will do …", "So, we meet on … at …"]
+  },
+  "topics": {
+    "2": ["Housing", "Work", "Children and school", "Health", "Bus and train", "Celebrations", "Media", "Sport"],
+    "3": ["A friend’s move", "Barbecue with the neighbours", "A colleague’s farewell", "Trip with the class", "Visit in hospital", "Summer party at the daycare centre", "Bike tour", "Help for a sick neighbour"]
+  },
+  "photos": {
+    "fruehstueck": {
+      "title": "Breakfast on the balcony",
+      "lines": ["In the photo I see a family on a balcony. They are all having breakfast together.", "There are bread rolls, fruit, jam and orange juice on the table. A woman is just pouring coffee.", "I think it is the weekend, because everyone has plenty of time. The older woman may be the grandmother.", "It is similar in our home. On Sundays we have a long breakfast, but we eat flatbread, olives and eggs.", "Unfortunately that is not possible during the week, because I leave for work at 6 a.m."],
+      "questions": [["Who do you have breakfast with at the weekend?", "At the weekend I have breakfast with my husband and my children. Sometimes my sister comes too."], ["Do you think family meals are important? Why?", "Yes, very. We talk about the day while we eat. If everyone eats alone, you do not know how the others are."]]
+    },
+    "haltestelle": {
+      "title": "At the bus stop with shopping bags",
+      "lines": ["In the photo I see a man at a bus stop. It is raining and the street is wet.", "The man has a lot of shopping bags. Some bags are on the ground. Other people are waiting behind him.", "I think he was at the supermarket and did the shopping for the whole week. He looks tired.", "I know this well. I have no car and I also take the bus to go shopping.", "It was easier in my home country, because there were many small shops in our street."],
+      "questions": [["What do you buy every week?", "Every week I buy bread, milk, eggs, vegetables and fruit. I buy meat only sometimes."], ["Shopping online: what do you like about it and what not?", "I like that you do not have to carry anything. But I want to see fruit and vegetables first. That is why I prefer to buy food in a shop."]]
+    },
+    "garten": {
+      "title": "Shared garden in the city",
+      "lines": ["In the photo I see five people in a garden. They are planting vegetables together.", "On the left a woman with gloves is working. The older man has a spade. On the right a girl is helping.", "There are large apartment buildings in the background. Maybe this is a garden for all the neighbours.", "There is a garden like this near me too. I was there in spring and planted tomatoes.", "In my home country my grandparents had a big garden. We helped there every summer."],
+      "questions": [["What do you like to do outdoors in your free time?", "I like going for walks. In summer I also cycle to the lake."], ["Should cities have more parks and gardens? Why?", "Yes, I think that is important. Many families have no balcony and no garden. In a park the children can play and you get to know other people."]]
+    },
+    "picknick": {
+      "title": "Picnic in the park",
+      "lines": ["In the photo I see a family in the park. The people are sitting on a blanket and having a picnic.", "The older woman is cutting bread. The girl is eating and the boy has small tomatoes in his hand.", "The weather is nice and the people are in a good mood. I think it is a Sunday in summer.", "We often do this too. In summer we go to the park with friends and everyone brings something.", "In my home country people almost always have a barbecue as well. In Germany that is not allowed in every park."],
+      "questions": [["Who do you spend your free time with?", "Mostly with my family. On Saturdays I often meet friends from the German course."], ["How did you spend your free time outdoors in your home country?", "I was outside much more often there, because it stayed warm for longer. In the evening we sat in front of the house with the neighbours and drank tea."]]
+    },
+    "kueche": {
+      "title": "Father and children in the kitchen",
+      "lines": ["In the photo I see a father with two children in the kitchen. They are cleaning up together.", "The father is washing the dishes. The girl is standing on a stool and drying a bowl. The little boy has a cloth too.", "Maybe they have just eaten. I think the children like helping.", "The children help in our home too. My son sets the table and my daughter tidies her room.", "When I was a child, it was different. My mother did almost everything alone."],
+      "questions": [["Which housework do you like and which not?", "I like cooking, because I can listen to music while I do it. I do not like ironing."], ["Should children help in the household? Why?", "Yes, but only a little. That way they learn to keep things tidy themselves. But they also need enough time for school and for playing."]]
+    },
+    "waesche": {
+      "title": "Hanging up laundry and vacuuming",
+      "lines": ["In the photo I see a woman and a man in a flat. Both are doing housework.", "The woman is hanging up laundry. The man is vacuuming the living room. There is a laundry basket at the front.", "I think the two are a couple and share the work. Maybe today is Saturday.", "We do it like this in my home too. I cook and my wife does the laundry.", "In the past only the women in my family did housework. I do not think that is right."],
+      "questions": [["Who does the housework in your home?", "My wife and I do everything together. On Saturday we clean the whole flat."], ["How was the housework shared in your family in the past?", "My mother cooked and cleaned. My father worked a lot and did almost nothing at home. I often looked after my little brothers and sisters."]]
+    }
+  },
+  "plans": {
+    "kursfest": {
+      "title": "Party in the German course",
+      "situation": "Your German course would like to have a small party at the end of the course. Plan it together.",
+      "notes": ["When?", "Where?", "Food and drinks?", "Who does what?", "… (your own idea)"],
+      "lines": ["We want to have a party for the class. When suits you best?", "I suggest the last Friday. Then everyone is there one more time.", "Agreed. And where do we celebrate? Maybe in the park?", "The park is nice, but maybe it will rain. I think the classroom is better.", "True. What do we eat and drink?", "Everyone can bring something from their home country. What do you think of that?", "Very good idea! We buy the drinks together.", "Good. Can you make a list? Then I will ask the teacher about the room.", "Yes, I will do that tomorrow in the break.", "Shall we also buy the teacher a small present?", "Yes, I’d like that. If everyone gives 2 euros, we can buy flowers and a card.", "Great. So we celebrate on Friday in the classroom. You make the list and I ask about the room."]
+    },
+    "baby": {
+      "title": "Visiting the baby",
+      "situation": "A colleague from your team has had a baby. You would like to visit her together and give her a present. Plan it together.",
+      "notes": ["When?", "Who is coming?", "What present?", "How much money?", "… (your own idea)"],
+      "lines": ["Have you heard? Sara has had her baby! When shall we visit her?", "Not straight away, because she still needs rest. How about in two weeks, on Saturday?", "Unfortunately I have to work on Saturday. Do you have time on Sunday too?", "Yes, Sunday at 3 p.m. suits me well.", "Who else is coming? I think there should not be too many of us.", "I think so too. We will only ask Amir and Elena.", "And what do we give her? Maybe clothes for the baby?", "She will surely get clothes from her family. I would rather give a voucher.", "Good, a voucher then. How much should each person pay?", "I think 10 euros per person. Then we have 40 euros together.", "We have to ask Sara first whether the date suits her. Can you call her?", "Yes, I will call her this evening and you buy the voucher. Let’s do it that way."]
+    },
+    "flohmarkt": {
+      "title": "Flea market",
+      "situation": "There is a flea market in your neighbourhood on Saturday. You would like to sell old things there together. Plan it together.",
+      "notes": ["What to sell?", "Prices?", "Who brings what?", "How to get there?", "… (your own idea)"],
+      "lines": ["The flea market is on Saturday. What would you like to sell?", "I have a lot of children’s things, for example jackets and toys. And you?", "I have books, dishes and an old lamp.", "What prices shall we ask? I think a book can cost 1 euro.", "Yes, and a jacket 5 euros. If it is too expensive, nobody will buy anything.", "We also need a table. Do you have one?", "Yes, I will bring a table. Can you bring chairs and small change?", "No problem. And how do we get there?", "It is difficult by bus, because we have so many things. I will ask my brother if he can drive us.", "Good idea. What do we do if it rains?", "Then we take a big umbrella with us.", "Good, then we meet on Saturday at 7 a.m. at your place."]
+    },
+    "zoo": {
+      "title": "Trip to the zoo",
+      "situation": "You would like to take your children on a trip to the zoo at the weekend. Plan it together.",
+      "notes": ["When?", "How to get there?", "Food and drink?", "What if it rains?", "… (your own idea)"],
+      "lines": ["Shall we go to the zoo on Saturday or on Sunday?", "I’d prefer Sunday. My daughter has a swimming lesson on Saturday.", "Good, Sunday then. We should be there early, because it gets crowded later.", "Yes, at 10 a.m. Do we go by car or by train?", "I am for the train. The car park at the zoo is expensive.", "Agreed. Shall we eat in the restaurant there?", "That is too expensive for me. We can take sandwiches and fruit.", "True. I will make the sandwiches and you bring fruit and water.", "And what do we do if it rains?", "Then we go to the swimming pool. The children like that too.", "I will also check online how much family tickets cost.", "Thanks! Then we meet on Sunday at 9 a.m. at the station."]
+    },
+    "geburtstag": {
+      "title": "Birthday in the team",
+      "situation": "Your colleague Thomas turns 50 next week. You would like to surprise him at work. Plan it together.",
+      "notes": ["Present?", "When and where?", "Cake?", "Who tells the others?", "… (your own idea)"],
+      "lines": ["Thomas turns 50 on Wednesday. Do you have an idea for a present?", "He likes cooking. Maybe a cookbook?", "I think he already has many cookbooks. How about a voucher for a restaurant?", "Yes, that is better. Then he can go out for a meal with his wife.", "And where shall we celebrate? In the break room?", "Yes, at 12 noon. Everyone has time in the lunch break.", "Shall I bake a cake?", "Yes, please! But one cake is not enough for 15 people. I will bring another one.", "Who tells the others?", "I will write a message to everyone, but not to Thomas.", "We also have to ask the boss whether we may use the room.", "Can you do that? Then everything is clear: Wednesday at 12 noon in the break room."]
+    },
+    "lernen": {
+      "title": "Studying for the exam together",
+      "situation": "You both have the DTZ exam in three weeks and would like to study together. Plan it together.",
+      "notes": ["How often and when?", "Where?", "What to practise?", "Who else?", "… (your own idea)"],
+      "lines": ["The exam is in three weeks. Shall we study together?", "Yes, I’d love to. How often should we meet?", "I suggest that we meet twice a week, on Tuesday and Thursday.", "Tuesday suits me well, but I work on Thursday. Is Saturday possible too?", "Yes, that works. Where do we meet? It is too noisy at my place.", "Then we go to the city library. It is quiet there.", "And what do we practise? I find speaking the hardest.", "Then we practise speaking on Tuesday and writing on Saturday.", "Shall we ask someone else? Maybe Olena?", "Good idea. Then one person can always ask the questions.", "I will bring exercises. Can you ask whether they have a room for groups?", "Yes, I will do that today. See you on Tuesday at 5 p.m. then!"]
+    }
+  }
+}

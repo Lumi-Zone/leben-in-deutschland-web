@@ -1,0 +1,40 @@
+{
+  "sourceHash": "e17c9806164505387e7f02254fa699f1fd2a45cb8ef434435916de83287e33a8",
+  "files": {
+    "de": {
+      "path": "/downloads/dtz-b1-sprechen-de.pdf",
+      "bytes": 759929,
+      "pages": 15
+    },
+    "en": {
+      "path": "/downloads/dtz-b1-sprechen-en.pdf",
+      "bytes": 824244,
+      "pages": 15
+    },
+    "tr": {
+      "path": "/downloads/dtz-b1-sprechen-tr.pdf",
+      "bytes": 871501,
+      "pages": 15
+    },
+    "ar": {
+      "path": "/downloads/dtz-b1-sprechen-ar.pdf",
+      "bytes": 931163,
+      "pages": 15
+    },
+    "ua": {
+      "path": "/downloads/dtz-b1-sprechen-ua.pdf",
+      "bytes": 870428,
+      "pages": 15
+    },
+    "ru": {
+      "path": "/downloads/dtz-b1-sprechen-ru.pdf",
+      "bytes": 871848,
+      "pages": 15
+    },
+    "fa": {
+      "path": "/downloads/dtz-b1-sprechen-fa.pdf",
+      "bytes": 935044,
+      "pages": 15
+    }
+  }
+}

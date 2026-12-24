@@ -232,10 +232,10 @@ export const brief: DtzPageCopy = {
 };
 
 export const sprechen: DtzPageCopy = {
-  title: 'DTZ Speaking Parts 1, 2, 3: Questions, Examples, Phrases',
-  description: 'DTZ speaking B1: part 1 introduce yourself, part 2 talk about experiences, part 3 plan something together. Typical questions, sample answers and phrases.',
+  title: 'DTZ Speaking Parts 1, 2, 3: Pictures, Topics, Dialogues',
+  description: 'DTZ speaking B1: 6 pictures with sample answers for part 2, 6 topics with dialogues for part 3, questions for part 1. With English translation and free PDF.',
   eyebrow: 'DTZ speaking',
-  h1: 'DTZ speaking: parts 1, 2 and 3 with typical questions',
+  h1: 'DTZ speaking parts 1, 2 and 3: pictures, topics and examples',
   answer: 'The DTZ speaking test lasts about 16 minutes, usually in pairs and without preparation time. In part 1 you introduce yourself, in part 2 you talk about an everyday topic and your own experience, and in part 3 you plan something with your partner. B1 needs at least 75 of 100 points.',
   facts: [
     { value: '≈ 16 min', label: 'length of the speaking test' },
@@ -252,14 +252,11 @@ export const sprechen: DtzPageCopy = {
     },
     {
       h2: 'Part 2: talk about experiences',
-      paragraphs: ['The topic is everyday life – shopping, housing, work, health or free time – often starting from a picture. You briefly describe what you see, then talk about your own experience and discuss it with the examiners. Useful German phrases:'],
-      list: deSprechen.blocks[1].list,
+      paragraphs: ['The topic is everyday life – shopping, housing, work, health or free time – often starting from a picture. You briefly describe what you see, then talk about your own experience and discuss it with the examiners.'],
     },
     {
       h2: 'Part 3: plan something together',
-      paragraphs: ['You and your partner plan an activity, for example a class party, a trip or helping a friend move. You make suggestions, react to your partner’s ideas and agree. Useful German phrases:'],
-      list: deSprechen.blocks[2].list,
-      examples: deSprechen.blocks[2].examples,
+      paragraphs: ['You and your partner plan an activity, for example a class party, a trip or helping a friend move. You make suggestions, react to your partner’s ideas and agree.'],
     },
     {
       h2: 'How to score more points',
