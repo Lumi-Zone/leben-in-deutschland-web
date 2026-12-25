@@ -16,6 +16,7 @@ sources:
   - name: "BAMF: Naturalization test"
     url: "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
 author: "Leben in Deutschland Team"
+image: "/blog/covers/german-citizenship-requirements.jpg"
 tags: ["German citizenship", "Requirements", "Naturalization"]
 practice:
   heading: "Requirement 4: pass the Leben in Deutschland test"

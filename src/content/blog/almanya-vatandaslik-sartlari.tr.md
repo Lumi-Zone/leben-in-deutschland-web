@@ -24,6 +24,7 @@ sources:
   - name: "Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü: Çok vatandaşlığa ilişkin açıklama (PDF)"
     url: "https://nvi.gov.tr/kurumlar/nvi.gov.tr/mevzuat/nufusmevzuat/talimat/cokvatandasligailiskinaciklama.pdf"
 author: "Leben in Deutschland Team"
+image: "/blog/covers/almanya-vatandaslik-sartlari.jpg"
 tags: ["Alman vatandaşlığı", "Çifte vatandaşlık", "Süresiz oturum"]
 practice:
   heading: "Vatandaşlık testine şimdiden hazırlanın"
