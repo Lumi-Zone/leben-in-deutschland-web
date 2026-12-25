@@ -17,7 +17,6 @@ sources:
   - name: "BAMF: examen de ciudadanía"
     url: "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
 author: "Rechtsredaktion"
-image: "https://images.unsplash.com/photo-1553699357-b327e0878f79?auto=format&fit=crop&w=1600&q=80"
 tags: ["Derecho", "Naturalización", "Requisitos"]
 practice:
   heading: "Examen de ciudadanía: practique gratis ahora"

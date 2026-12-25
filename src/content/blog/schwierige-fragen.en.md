@@ -8,7 +8,6 @@ reviewedAt: 2026-10-16
 lang: en
 translationKey: "schwierige-fragen"
 author: "Leben in Deutschland Team"
-image: "https://images.unsplash.com/photo-1534644107580-3a4dbd494a95?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "BAMF: Online Test Centre"
     url: "https://oet.bamf.de/ords/oetut/f?p=514:1:0"

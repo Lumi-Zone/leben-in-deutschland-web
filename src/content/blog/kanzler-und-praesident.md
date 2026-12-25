@@ -4,7 +4,7 @@ description: "Was macht der Bundeskanzler? Was macht der Bundespräsident? Die U
 pubDate: 2026-01-16
 updatedDate: 2026-05-27
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1754295795604-b599c9d36a57?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/kanzler-und-praesident.jpg"
 tags: ["Politik", "Ämter", "Verfassung"]
 ---
 

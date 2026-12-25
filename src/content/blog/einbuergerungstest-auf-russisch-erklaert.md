@@ -6,7 +6,7 @@ pubDate: 2026-05-11
 updatedDate: 2026-10-20
 author: "Redaktion LiD"
 contentLang: ru
-image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/einbuergerungstest-auf-russisch-erklaert.jpg"
 tags: ["Einbürgerungstest", "Russisch", "Vorbereitung", "BAMF"]
 ---
 

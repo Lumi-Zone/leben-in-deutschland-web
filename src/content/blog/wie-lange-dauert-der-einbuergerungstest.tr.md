@@ -8,7 +8,6 @@ reviewedAt: 2026-05-27
 lang: tr
 translationKey: "wie-lange-dauert-der-einbuergerungstest"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "BAMF: Vatandaşlık testi örnek soru kâğıdı"
     url: "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/musterbogen_einbuergerungstest.html?nn=284310"

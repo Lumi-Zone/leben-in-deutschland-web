@@ -7,7 +7,6 @@ reviewedAt: 2026-05-27
 lang: tr
 translationKey: "33-fragen-erklaert"
 author: "Leben in Deutschland Team"
-image: "https://images.unsplash.com/photo-1571778650221-d1f5627a70ed?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "BAMF: Vatandaşlık testi ve resmî soru kataloğu"
     url: "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"

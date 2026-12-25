@@ -12,6 +12,7 @@ sources:
   - name: "BAMF: Online Test Centre"
     url: "https://oet.bamf.de/ords/oetut/f?p=514:1:0"
 author: "Leben in Deutschland Team"
+image: "/blog/covers/leben-in-deutschland-test-results.jpg"
 tags: ["Test results", "Certificate", "Leben in Deutschland"]
 ---
 

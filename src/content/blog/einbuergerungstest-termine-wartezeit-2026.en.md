@@ -8,7 +8,6 @@ reviewedAt: 2026-10-20
 lang: en
 translationKey: "einbuergerungstest-termine-wartezeit-2026"
 author: "Redaktion"
-image: "https://images.unsplash.com/photo-1606327054629-64c8b0fd6e4f?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "BAMF: Naturalisation test and test centres"
     url: "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"

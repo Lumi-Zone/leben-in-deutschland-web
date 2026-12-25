@@ -17,11 +17,11 @@ export default function ReviewsSlider({ lang = 'de', reviewsData }: ReviewsSlide
     const scrollContainerRef = React.useRef<HTMLDivElement>(null);
     const trackId = 'reviews-slider-track';
 
-    const titles: Record<string, { badge: string; heading: string }> = {
-        de: { badge: "Was Nutzer sagen", heading: "Beliebt bei Lernenden" },
-        en: { badge: "What users say", heading: "Loved by Learners" },
-        tr: { badge: "Kullanıcılar ne diyor", heading: "Öğrenciler Tarafından Seviliyor" },
-        ar: { badge: "ماذا يقول المستخدمون", heading: "محبوب من قبل المتعلمين" }
+    const titles: Record<string, { heading: string }> = {
+        de: { heading: "Beliebt bei Lernenden" },
+        en: { heading: "Loved by Learners" },
+        tr: { heading: "Öğrenciler Tarafından Seviliyor" },
+        ar: { heading: "محبوب من قبل المتعلمين" }
     };
 
     const t = titles[lang] || titles['en'];
@@ -48,12 +48,9 @@ export default function ReviewsSlider({ lang = 'de', reviewsData }: ReviewsSlide
     };
 
     return (
-        <section className="py-20 bg-[#eef2e8] overflow-hidden group relative">
-            <div className="container mx-auto px-4 mb-12 text-center">
-                <div className="bg-transparent text-green-800 text-xs font-bold px-4 py-2 rounded-full inline-block mb-6 uppercase tracking-widest">
-                    {t.badge}
-                </div>
-                <h2 className="text-3xl tracking-tight font-semibold text-gray-900">{t.heading}</h2>
+        <section className="py-14 md:py-16 bg-[#eef2e8] overflow-hidden group relative">
+            <div className="home-shell mb-8">
+                <h2>{t.heading}</h2>
             </div>
 
             {/* Buttons (Desktop) */}

@@ -8,6 +8,7 @@ reviewedAt: 2026-10-20
 lang: de
 translationKey: "einbuergerung-niedersachsen-bekenntnis-befragung"
 author: "Rechtsredaktion"
+image: "/blog/covers/einbuergerung-niedersachsen-bekenntnis-befragung.jpg"
 practice:
   heading: "Für den Einbürgerungstest in Niedersachsen üben"
   description: "Viele Behörden knüpfen ihre Fragen an Themen aus dem Einbürgerungstest. Üben Sie die Niedersachsen-Fragen und die allgemeinen Fragen mit Erklärungen – kostenlos und ohne Anmeldung."

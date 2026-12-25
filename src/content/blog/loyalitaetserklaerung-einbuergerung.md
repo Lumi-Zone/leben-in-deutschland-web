@@ -8,6 +8,7 @@ reviewedAt: 2026-10-20
 lang: de
 translationKey: "loyalitaetserklaerung-einbuergerung"
 author: "Rechtsredaktion"
+image: "/blog/covers/loyalitaetserklaerung-einbuergerung.jpg"
 sources:
   - name: "Bundesministerium der Justiz: § 10 Staatsangehörigkeitsgesetz"
     url: "https://www.gesetze-im-internet.de/stag/__10.html"

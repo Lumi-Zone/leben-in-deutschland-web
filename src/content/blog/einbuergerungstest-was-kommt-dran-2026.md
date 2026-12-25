@@ -4,7 +4,7 @@ description: "Demokratie, Geschichte, Gesellschaft und Bundesland-Fragen: Diese 
 pubDate: 2026-05-27
 updatedDate: 2026-05-27
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/einbuergerungstest-was-kommt-dran-2026.jpg"
 tags: ["Einbürgerungstest", "Themen", "Fragenkatalog", "Bundesländer", "Vorbereitung"]
 ---
 

@@ -8,7 +8,6 @@ reviewedAt: 2026-11-30
 lang: fa
 translationKey: "die-16-bundeslaender"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1716078107416-4b9a5dc765dc?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Federal Agency for Civic Education (bpb): German democracy"
     url: "https://www.bpb.de/themen/politisches-system/deutsche-demokratie/"

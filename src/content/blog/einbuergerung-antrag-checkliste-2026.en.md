@@ -17,7 +17,6 @@ sources:
     url: "https://www.stuttgart.de/organigramm/leistungen/einbuergerung-fuer-auslaender-mit-einbuergerungsanspruch-beantragen.php"
   - name: "Bavarian State Ministry of the Interior: information on naturalisation (PDF)"
     url: "https://www.stmi.bayern.de/assets/stmi/mui/einb%C3%BCrgerung.pdf"
-image: "https://images.unsplash.com/photo-1606327054629-64c8b0fd6e4f?auto=format&fit=crop&w=1600&q=80"
 tags: ["Citizenship", "Application", "Checklist", "Documents"]
 ---
 

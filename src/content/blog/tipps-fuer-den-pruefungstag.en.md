@@ -7,7 +7,6 @@ reviewedAt: 2026-05-27
 lang: en
 translationKey: "tipps-fuer-den-pruefungstag"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1665979738276-e41e815df1e1?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "BAMF: Naturalisation test"
     url: "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"

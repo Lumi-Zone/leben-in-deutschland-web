@@ -4,7 +4,7 @@ description: "Wie läuft die Einbürgerung mit Kindern? Wichtige Punkte zu Unter
 pubDate: 2026-01-29
 updatedDate: 2026-05-27
 author: "Redaktion LiD"
-image: "https://images.unsplash.com/photo-1549227082-0ea18ce30397?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/einbuergerung-mit-kindern.jpg"
 tags: ["Familie", "Kinder", "Einbürgerung", "Planung"]
 ---
 

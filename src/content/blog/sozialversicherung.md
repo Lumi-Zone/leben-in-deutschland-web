@@ -4,7 +4,7 @@ description: "Krankenversicherung, Rentenversicherung, Arbeitslosenversicherung 
 pubDate: 2025-11-27
 updatedDate: 2026-05-27
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1635585558406-23471c000853?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/sozialversicherung.jpg"
 tags: ["Soziales", "Versicherung", "Leben"]
 ---
 

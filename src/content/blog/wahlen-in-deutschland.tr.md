@@ -8,7 +8,6 @@ reviewedAt: 2026-10-20
 lang: tr
 translationKey: "wahlen-in-deutschland"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1631540698890-6bfd5d47671a?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Federal Siyasi Eğitim Merkezi (bpb): Alman demokrasisi"
     url: "https://www.bpb.de/themen/politisches-system/deutsche-demokratie/"

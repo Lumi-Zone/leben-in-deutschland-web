@@ -5,7 +5,7 @@ description: "So finden Sie einen Termin für den Einbürgerungstest oder den Le
 pubDate: 2026-04-30
 updatedDate: 2026-10-20
 author: "Redaktion"
-image: "https://images.unsplash.com/photo-1606327054629-64c8b0fd6e4f?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/einbuergerungstest-termine-wartezeit-2026.jpg"
 tags: ["Einbürgerungstest", "Anmeldung", "Wartezeit", "Planung"]
 ---
 

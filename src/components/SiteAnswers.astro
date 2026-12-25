@@ -17,7 +17,7 @@ const dtz = dtzPath('hub', lang);
         <h3>{question}</h3>
         <p>{answer}</p>
         {index === copy.items.length - 1 && (
-          <a class="home-text-link" href={getPath(dtz.path)} hreflang={dtz.lang} data-umami-event="dtz-crosslink-click" data-umami-event-location="home-answers" data-umami-event-lang={lang}>{copy.dtzLink} <span aria-hidden="true">→</span></a>
+          <a class="home-text-link" href={getPath(dtz.path)} hreflang={dtz.lang} data-umami-event="dtz-crosslink-click" data-umami-event-location="home-answers" data-umami-event-lang={lang}>{copy.dtzLink}<span class="arr" aria-hidden="true"></span></a>
         )}
       </article>
     ))}

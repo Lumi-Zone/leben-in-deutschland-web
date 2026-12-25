@@ -6,7 +6,7 @@ pubDate: 2026-10-15
 updatedDate: 2026-10-15
 author: "Redaktion LiD"
 contentLang: fa
-image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/einbuergerungstest-auf-persisch-dari-erklaert.jpg"
 tags: ["Einbürgerungstest", "Persisch", "Dari", "Vorbereitung", "BAMF"]
 ---
 

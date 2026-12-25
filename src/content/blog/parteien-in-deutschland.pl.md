@@ -8,7 +8,6 @@ reviewedAt: 2026-11-30
 lang: pl
 translationKey: "parteien-in-deutschland"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1753983932571-0428a4856397?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Federal Agency for Civic Education (bpb): The Basic Law"
     url: "https://www.bpb.de/themen/politisches-system/politik-einfach-fuer-alle/236649/das-grundgesetz-ueber-den-staat/"

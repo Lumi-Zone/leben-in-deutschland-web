@@ -17,7 +17,7 @@ sources:
   - name: "Bayerisches Staatsministerium des Innern: Informationen zur Einbürgerung (PDF)"
     url: "https://www.stmi.bayern.de/assets/stmi/mui/einb%C3%BCrgerung.pdf"
 author: "Rechtsredaktion"
-image: "https://images.unsplash.com/photo-1606327054629-64c8b0fd6e4f?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/einbuergerung-antrag-checkliste-2026.jpg"
 tags: ["Einbürgerung", "Antrag", "Checkliste", "Dokumente"]
 ---
 

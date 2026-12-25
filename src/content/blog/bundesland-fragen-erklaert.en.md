@@ -7,7 +7,6 @@ reviewedAt: 2026-05-27
 lang: en
 translationKey: "bundesland-fragen-erklaert"
 author: "Redaktion"
-image: "https://images.unsplash.com/photo-1740809220798-148c55250d87?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "BAMF: Online Test Centre with the federal state questions"
     url: "https://oet.bamf.de/ords/oetut/f?p=514:1:0"

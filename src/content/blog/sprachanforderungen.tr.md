@@ -7,7 +7,6 @@ reviewedAt: 2026-05-27
 lang: tr
 translationKey: "sprachanforderungen"
 author: "Leben in Deutschland Team"
-image: "https://images.unsplash.com/photo-1705573384249-3eff0565c04d?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Vatandaşlık Kanunu (StAG) § 10 – vatandaşlık için dil şartı (gesetze-im-internet.de)"
     url: "https://www.gesetze-im-internet.de/stag/__10.html"

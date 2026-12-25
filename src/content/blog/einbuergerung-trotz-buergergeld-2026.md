@@ -4,7 +4,7 @@ description: "Bürgergeld und Einbürgerung: Welche Regeln, Ausnahmen und Nachwe
 pubDate: 2026-05-27
 updatedDate: 2026-05-27
 author: "Rechtsredaktion"
-image: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/einbuergerung-trotz-buergergeld-2026.jpg"
 tags: ["Einbürgerung", "Bürgergeld", "Lebensunterhalt", "Voraussetzungen", "Recht"]
 ---
 

@@ -4,7 +4,7 @@ description: "Welche Bundesland-Fragen kommen im Einbürgerungstest vor? So lern
 pubDate: 2026-03-20
 updatedDate: 2026-12-25
 author: "Redaktion"
-image: "https://images.unsplash.com/photo-1740809220798-148c55250d87?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/bundesland-fragen-erklaert.jpg"
 tags: ["Bundesländer", "Fragen", "Tipps"]
 ---
 

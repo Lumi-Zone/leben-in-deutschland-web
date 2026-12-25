@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import AppInstallQr from '../../components/AppInstallQr.astro';
+import StateWappen from '../../components/StateWappen.astro';
 import Header from '../../components/Header.astro';
 import questions from '../../data/questions.json';
 import questionPdfs from '../../data/questionPdfs.json';
@@ -100,7 +101,7 @@ const schema = {
       <p class="mt-3 max-w-3xl leading-relaxed text-slate-700">{copy.statesText}</p>
       <ul class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {stateFiles.map((state) => <li class="flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white px-4 py-2 shadow-sm">
-          <a class="inline-flex min-h-11 min-w-0 items-center font-semibold text-blue-800 hover:underline" href={getPath(`${lang}/${state.slug}-fragen/`)}>{state.label}</a>
+          <a class="inline-flex min-h-11 min-w-0 items-center gap-3 font-semibold text-blue-800 hover:underline" href={getPath(`${lang}/${state.slug}-fragen/`)}><StateWappen slug={state.slug} /><span>{state.label}</span></a>
           <a class="inline-flex min-h-11 shrink-0 items-center rounded-lg bg-emerald-50 px-3 text-sm font-bold text-emerald-900 hover:bg-emerald-100" href={state.file} download={state.file.split('/').pop()} aria-label={`${copy.download}: ${state.label}`} data-umami-event="pdf-download">PDF ↓</a>
         </li>)}
       </ul>

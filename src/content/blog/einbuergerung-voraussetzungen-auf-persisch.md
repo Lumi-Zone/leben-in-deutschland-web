@@ -17,7 +17,7 @@ sources:
     url: "https://www.gesetze-im-internet.de/asylvfg_1992/__55.html"
   - name: "§ 9 AufenthG – Niederlassungserlaubnis (gesetze-im-internet.de)"
     url: "https://www.gesetze-im-internet.de/aufenthg_2004/__9.html"
-image: "https://images.unsplash.com/photo-1553699357-b327e0878f79?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/einbuergerung-voraussetzungen-auf-persisch.jpg"
 tags: ["Einbürgerung", "Persisch", "Dari", "Voraussetzungen", "Niederlassungserlaubnis"]
 ---
 

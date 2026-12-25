@@ -420,7 +420,7 @@ export function stateCatalogHash(entries, official) {
   return catalogHash(german, official);
 }
 
-export function renderStateHtml({ state, shortName, slug, entries, official, images, fonts, qrSvg }) {
+export function renderStateHtml({ state, shortName, slug, entries, official, images, fonts, qrSvg, wappen }) {
   const copy = pdfCopy.de;
   const stand = formatDate(official.catalogueStand);
   const checked = formatDate(official.answersCheckedOn);
@@ -440,6 +440,8 @@ ${documentStyles({ lang: 'de', fonts, footer: copy.footer(stand) })}
 @page :first { margin: 11mm 13mm 9mm; }
 body { font-size: 8.7pt; line-height: 1.3; }
 .cover h1 { margin-top: 1.5mm; font-size: 17pt; }
+.title { display: flex; align-items: center; gap: 4mm; }
+.title img { flex: none; height: 16mm; }
 .cover .intro { margin-top: 2mm; font-size: 9.2pt; line-height: 1.4; }
 .state { margin-top: 4mm; }
 .state h2 { font-size: 11.5pt; padding-bottom: 1mm; margin-bottom: 2.5mm; border-bottom: .5mm solid #1f5f47; }
@@ -456,8 +458,10 @@ body { font-size: 8.7pt; line-height: 1.3; }
 </head>
 <body>
 <section class="cover">
-  <p class="eyebrow">${escapeHtml(copy.eyebrow)}</p>
-  <h1>${escapeHtml(`Fragenkatalog ${name}: 10 Fragen mit Antworten`)}</h1>
+  <div class="title"><img src="${escapeHtml(wappen)}" alt=""><div>
+    <p class="eyebrow">${escapeHtml(copy.eyebrow)}</p>
+    <h1>${escapeHtml(`Fragenkatalog ${name}: 10 Fragen mit Antworten`)}</h1>
+  </div></div>
   <p class="intro">Im Test kommen 3 von diesen 10 Fragen vor, dazu 30 allgemeine Fragen. Sie haben 60 Minuten Zeit. Für die Einbürgerung brauchen Sie mindestens 17 richtige Antworten. Die richtige Antwort ist hier immer fett und mit einem Haken markiert.</p>
 </section>
 <section class="state"><h2>${escapeHtml(`Fragen 301–310: ${state}`)}</h2><div class="columns">${questions.map((entry) => renderGermanQuestion(entry, images)).join('')}</div></section>

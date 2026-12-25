@@ -15,7 +15,6 @@ sources:
   - name: "Alman Dışişleri Bakanlığı: Alman vatandaşlığının korunması"
     url: "https://www.germany.info/us-de/service/staatsangehoerigkeit/beibehaltung-der-deutschen-staatsangehoerigkeit-1216762"
 author: "Rechtsredaktion"
-image: "https://images.unsplash.com/photo-1654163601053-ea0362be3429?auto=format&fit=crop&w=1600&q=80"
 tags: ["Hukuk", "Vatandaşlık", "Çifte vatandaşlık"]
 ---
 

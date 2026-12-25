@@ -10,13 +10,13 @@ const LABELS = {
         region: 'App-Screenshots',
         eyebrow: 'Die App im Überblick',
         title: 'So fühlt sich Lernen mit Plan an.',
-        subtitle: 'Von der ersten Frage bis zur Prüfung: Entdecken Sie alle wichtigen Funktionen in einer ruhigen, klaren Lernumgebung.',
+        subtitle: 'Von der ersten Frage bis zur Prüfung: Entdecke alle wichtigen Funktionen in einer ruhigen, klaren Lernumgebung.',
         highlights: ['300 offizielle Fragen', '13 Sprachen', 'Prüfung & Fortschritt'],
         swipeHint: 'Wischen zum Entdecken',
         instructions: 'App-Screenshots. Mit den Pfeiltasten, Home und Ende navigieren. Nach dem letzten Screenshot beginnt es wieder beim ersten.',
         previous: 'Vorheriger Screenshot',
-        next: 'Naechster Screenshot',
-        pagination: 'Screenshot auswaehlen',
+        next: 'Nächster Screenshot',
+        pagination: 'Screenshot auswählen',
         slide: (index: number, total: number) => `App-Screenshot ${index} von ${total}`,
         goTo: (index: number, total: number) => `Screenshot ${index} von ${total} anzeigen`,
         status: (index: number, total: number) => `Screenshot ${index} von ${total}`,
@@ -37,19 +37,19 @@ const LABELS = {
         status: (index: number, total: number) => `Screenshot ${index} of ${total}`,
     },
     tr: {
-        region: 'Uygulama ekran goruntuleri',
+        region: 'Uygulama ekran görüntüleri',
         eyebrow: 'Uygulamayı keşfedin',
         title: 'Planlı ve sakin bir öğrenme deneyimi.',
         subtitle: 'İlk sorudan sınav gününe kadar ihtiyacınız olan tüm özellikleri sade bir öğrenme ortamında keşfedin.',
         highlights: ['300 resmî soru', '13 dil', 'Sınav ve ilerleme'],
         swipeHint: 'Keşfetmek için kaydırın',
-        instructions: 'Uygulama ekran goruntuleri. Yon tuslari, Home ve End ile gezinin. Son ekrandan sonra ilk ekrana doner.',
-        previous: 'Onceki ekran goruntusu',
-        next: 'Sonraki ekran goruntusu',
-        pagination: 'Ekran goruntusu sec',
-        slide: (index: number, total: number) => `Uygulama ekran goruntusu ${index} / ${total}`,
-        goTo: (index: number, total: number) => `${index} / ${total} ekran goruntusunu goster`,
-        status: (index: number, total: number) => `Ekran goruntusu ${index} / ${total}`,
+        instructions: 'Uygulama ekran görüntüleri. Yön tuşları, Home ve End ile gezinin. Son ekrandan sonra ilk ekrana döner.',
+        previous: 'Önceki ekran görüntüsü',
+        next: 'Sonraki ekran görüntüsü',
+        pagination: 'Ekran görüntüsü seç',
+        slide: (index: number, total: number) => `Uygulama ekran görüntüsü ${index} / ${total}`,
+        goTo: (index: number, total: number) => `${index} / ${total} ekran görüntüsünü göster`,
+        status: (index: number, total: number) => `Ekran görüntüsü ${index} / ${total}`,
     },
     ar: {
         region: 'لقطات شاشة التطبيق',
@@ -271,11 +271,7 @@ export default function PhoneSlider({ lang = 'de' }: PhoneSliderProps) {
 
             <header className="relative z-20 mx-auto mb-6 grid max-w-6xl gap-6 px-5 text-left sm:px-8 md:mb-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end lg:px-12">
                 <div className="max-w-2xl">
-                    <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#d3dfc6] bg-white/70 px-3 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-[#526948] shadow-sm backdrop-blur">
-                        <span className="h-1.5 w-1.5 rounded-full bg-[#648c42]" aria-hidden="true" />
-                        {labels.eyebrow}
-                    </div>
-                    <h2 className="font-sans text-3xl font-semibold leading-[1.08] tracking-[-0.025em] text-[#1a3025] sm:text-4xl md:text-5xl">
+                    <h2 className="text-[#1a3025]">
                         {labels.title}
                     </h2>
                     <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#64735c] sm:text-base">
@@ -331,7 +327,7 @@ export default function PhoneSlider({ lang = 'de' }: PhoneSliderProps) {
                 tabIndex={0}
                 aria-describedby={`${instructionsId} ${statusId}`}
                 aria-label={labels.region}
-                className="relative z-0 flex gap-4 overflow-x-auto snap-x snap-mandatory px-[calc(50%-123px)] pb-6 pt-2 scrollbar-hide snap-always focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#547c3d] sm:gap-6 sm:px-[calc(50%-138px)] md:gap-8 md:px-[calc(50%-155px)]"
+                className="relative z-0 flex gap-4 overflow-x-auto snap-x snap-mandatory px-[calc(50%-123px)] pb-6 pt-2 scrollbar-hide snap-always focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#547c3d] sm:gap-6 sm:px-[calc(50%-138px)] md:gap-8 md:px-[calc(50%-125px)]"
                 style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
             >
                 {loopedSliders.map((src, index) => {
@@ -349,18 +345,18 @@ export default function PhoneSlider({ lang = 'de' }: PhoneSliderProps) {
                             aria-roledescription={isCenterCopy ? 'slide' : undefined}
                             aria-label={isCenterCopy ? labels.slide(originalIndex + 1, sliders.length) : undefined}
                             aria-current={isCenterCopy && isActive ? 'true' : undefined}
-                            className={`relative aspect-[1290/2796] w-[246px] shrink-0 transform snap-center snap-always overflow-hidden rounded-[1.7rem] border border-white/70 bg-white shadow-[0_24px_50px_-24px_rgba(52,40,29,0.6)] transition-all duration-500 sm:w-[276px] md:w-[310px] ${isActive ? 'scale-100 opacity-100' : 'scale-[0.94] opacity-60 hover:scale-[0.97] hover:opacity-90'}`}
+                            className={`relative aspect-[1290/2796] w-[246px] shrink-0 transform snap-center snap-always overflow-hidden rounded-[1.7rem] border border-white/70 bg-white shadow-[0_24px_50px_-24px_rgba(52,40,29,0.6)] transition-all duration-500 sm:w-[276px] md:w-[250px] ${isActive ? 'scale-100 opacity-100' : 'scale-[0.94] opacity-60 hover:scale-[0.97] hover:opacity-90'}`}
                         >
                             <picture className="block h-full w-full">
                                 <source
                                     type="image/avif"
                                     srcSet={`${src}-323.avif 323w, ${src}-645.avif 645w`}
-                                    sizes="(min-width: 768px) 310px, (min-width: 640px) 276px, 246px"
+                                    sizes="(min-width: 768px) 250px, (min-width: 640px) 276px, 246px"
                                 />
                                 <source
                                     type="image/webp"
                                     srcSet={`${src}-323.webp 323w, ${src}-645.webp 645w`}
-                                    sizes="(min-width: 768px) 310px, (min-width: 640px) 276px, 246px"
+                                    sizes="(min-width: 768px) 250px, (min-width: 640px) 276px, 246px"
                                 />
                                 <img
                                     src={`${src}.png`}

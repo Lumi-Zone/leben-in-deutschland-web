@@ -5,7 +5,7 @@ pubDate: 2026-03-12
 updatedDate: 2026-05-27
 reviewedAt: 2026-11-16
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1708685889312-5d651c262b36?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/das-grundgesetz.jpg"
 sources:
   - name: "Bundesministerium der Justiz: Grundgesetz für die Bundesrepublik Deutschland"
     url: "https://www.gesetze-im-internet.de/gg/BJNR000010949.html"

@@ -17,6 +17,7 @@ sources:
   - name: "Freie und Hansestadt Hamburg – Antrag auf Einbürgerung"
     url: "https://www.hamburg.de/resource/blob/92168/a6e48b12cc25ecdf403def1cd7eea427/download-amt-m-m5-eb-antragsformular-volljaehrig-data.pdf"
 author: "Rechtsredaktion"
+image: "/blog/covers/einbuergerung-trotz-schulden.jpg"
 tags: ["Einbürgerung", "Finanzen", "Lebensunterhalt", "Antrag", "Dokumente", "Recht"]
 ---
 

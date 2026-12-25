@@ -4,7 +4,7 @@ description: "So ist der Einbürgerungstest aufgebaut: 33 Fragen, Themen, Bundes
 pubDate: 2026-04-24
 updatedDate: 2026-05-27
 author: "Leben in Deutschland Team"
-image: "https://images.unsplash.com/photo-1571778650221-d1f5627a70ed?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/33-fragen-erklaert.jpg"
 tags: ["Teststruktur", "Themen", "Fragenkatalog", "Politik"]
 ---
 

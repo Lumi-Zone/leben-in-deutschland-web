@@ -8,6 +8,7 @@ reviewedAt: 2026-10-20
 lang: de
 translationKey: "einbuergerung-ohne-pass"
 author: "Rechtsredaktion"
+image: "/blog/covers/einbuergerung-ohne-pass.jpg"
 sources:
   - name: "§ 10 StAG – Einbürgerungsanspruch (gesetze-im-internet.de)"
     url: "https://www.gesetze-im-internet.de/stag/__10.html"

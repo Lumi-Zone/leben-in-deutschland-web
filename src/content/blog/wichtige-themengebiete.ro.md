@@ -8,7 +8,6 @@ reviewedAt: 2026-11-30
 lang: ro
 translationKey: "wichtige-themengebiete"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1712762056200-50d8f803ba10?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "BAMF: Naturalisation test and official question catalogue"
     url: "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"

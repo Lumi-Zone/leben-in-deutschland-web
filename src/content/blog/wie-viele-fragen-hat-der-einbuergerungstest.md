@@ -11,7 +11,7 @@ sources:
   - name: "BAMF: Online-Testcenter und Fragenkatalog"
     url: "https://oet.bamf.de/ords/oetut/f?p=514:1:0"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/wie-viele-fragen-hat-der-einbuergerungstest.jpg"
 tags: ["Einbürgerungstest", "Fragen", "Teststruktur", "Bundesländer", "BAMF"]
 ---
 

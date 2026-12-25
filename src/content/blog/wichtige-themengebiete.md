@@ -5,7 +5,7 @@ description: "Welche Themen kommen im Einbürgerungstest vor? Demokratie, Geschi
 pubDate: 2025-10-08
 updatedDate: 2026-05-27
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1712762056200-50d8f803ba10?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/wichtige-themengebiete.jpg"
 tags: ["Themen", "Lernen", "Politik", "Geschichte"]
 ---
 

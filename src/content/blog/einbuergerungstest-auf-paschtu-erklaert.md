@@ -6,7 +6,7 @@ pubDate: 2026-10-15
 updatedDate: 2026-10-15
 author: "Redaktion LiD"
 contentLang: ps
-image: "https://images.unsplash.com/photo-1553699357-b327e0878f79?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/einbuergerungstest-auf-paschtu-erklaert.jpg"
 tags: ["Einbürgerungstest", "Paschtu", "Vorbereitung", "BAMF"]
 ---
 

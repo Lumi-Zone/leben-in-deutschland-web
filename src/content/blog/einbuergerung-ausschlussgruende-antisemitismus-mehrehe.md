@@ -8,6 +8,7 @@ reviewedAt: 2026-10-20
 lang: de
 translationKey: "einbuergerung-ausschlussgruende-antisemitismus-mehrehe"
 author: "Rechtsredaktion"
+image: "/blog/covers/einbuergerung-ausschlussgruende-antisemitismus-mehrehe.jpg"
 sources:
   - name: "Bundesministerium der Justiz: § 11 Staatsangehörigkeitsgesetz"
     url: "https://www.gesetze-im-internet.de/stag/__11.html"

@@ -6,6 +6,7 @@ pubDate: 2026-10-14
 updatedDate: 2026-10-14
 reviewedAt: 2026-10-14
 author: "Redaktion"
+image: "/blog/covers/einbuergerungstest-stuttgart.jpg"
 tags: ["Einbürgerungstest", "Stuttgart", "Baden-Württemberg", "Prüfstelle", "Anmeldung", "Einbürgerung", "Behörde"]
 sources:
   - name: "vhs stuttgart: Einbürgerungstest"

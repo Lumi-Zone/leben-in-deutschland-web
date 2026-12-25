@@ -8,6 +8,7 @@ reviewedAt: 2026-10-20
 lang: de
 translationKey: "einbuergerung-gespraech-fragen-bekenntnis"
 author: "Rechtsredaktion"
+image: "/blog/covers/einbuergerung-gespraech-fragen-bekenntnis.jpg"
 sources:
   - name: "Bundesministerium der Justiz: § 10 Staatsangehörigkeitsgesetz"
     url: "https://www.gesetze-im-internet.de/stag/__10.html"

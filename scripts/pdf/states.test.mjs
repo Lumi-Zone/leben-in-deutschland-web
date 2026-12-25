@@ -14,7 +14,7 @@ const images = Object.fromEntries(entries.filter((entry) => entry.image).map((en
 test('every state document holds its own ten questions with one marked answer each', () => {
   assert.equal(states.length, 16);
   for (const state of states) {
-    const html = renderStateHtml({ state, slug: 'slug', entries, official, images, fonts: '', qrSvg: '<svg></svg>' });
+    const html = renderStateHtml({ state, slug: 'slug', entries, official, images, fonts: '', qrSvg: '<svg></svg>', wappen: 'wappen.png' });
     const blocks = html.split('<article class="q"').slice(1);
     const ids = blocks.map((block) => Number(block.match(/data-question="(\d+)"/)[1]));
     assert.deepEqual(ids, entries.filter((entry) => entry.state === state).map((entry) => entry.id), state);

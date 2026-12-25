@@ -7,7 +7,6 @@ reviewedAt: 2026-05-27
 lang: tr
 translationKey: "aufenthaltstitel-und-einbuergerung"
 author: "Rechtsberatung Team"
-image: "https://images.unsplash.com/photo-1581553673739-c4906b5d0de8?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Vatandaşlık Kanunu (StAG) § 10 – vatandaşlığa alınma hakkı (gesetze-im-internet.de)"
     url: "https://www.gesetze-im-internet.de/stag/__10.html"

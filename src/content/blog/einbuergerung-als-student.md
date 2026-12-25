@@ -17,6 +17,7 @@ sources:
   - name: "Stadt Köln – Anrechenbare Aufenthaltszeiten"
     url: "https://www.stadt-koeln.de/artikel/06298/index.html"
 author: "Rechtsredaktion"
+image: "/blog/covers/einbuergerung-als-student.jpg"
 tags: ["Einbürgerung", "Aufenthaltstitel", "Studium", "Voraussetzungen", "Dokumente", "Lebensunterhalt"]
 ---
 

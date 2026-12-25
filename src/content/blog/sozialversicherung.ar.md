@@ -7,7 +7,6 @@ reviewedAt: 2026-11-30
 lang: ar
 translationKey: "sozialversicherung"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1635585558406-23471c000853?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "BAMF: Integration courses"
     url: "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/integrationskurse-node.html"

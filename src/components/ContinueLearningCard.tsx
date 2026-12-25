@@ -10,7 +10,6 @@ interface Labels {
     startCta: string;
     solvedLabel: string;
     lastLabel: string;
-    noProgress: string;
 }
 
 interface Props {
@@ -38,11 +37,14 @@ export default function ContinueLearningCard({ lang, totalQuestions, labels }: P
         return Math.min(100, Math.round((solvedCount / totalQuestions) * 100));
     }, [solvedCount, totalQuestions]);
 
-    const continueHref = getPath(`${lang}/frage/${progress.lastQuestionId ?? 1}`);
+    const continueHref = getPath(`${lang}/frage/${progress.lastQuestionId}`);
     const startHref = getPath(`${lang}/frage/1`);
 
+    // First-time visitors have nothing to continue; the hero already offers the start.
+    if (!progress.lastQuestionId) return null;
+
     return (
-        <section className="py-10">
+        <section>
             <div className="container mx-auto px-4">
                 <div className="max-w-5xl mx-auto premium-panel p-6 md:p-8">
                     <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
@@ -50,9 +52,9 @@ export default function ContinueLearningCard({ lang, totalQuestions, labels }: P
                             <span className="chip mb-4">
                                 {labels.title}
                             </span>
-                            <h3 className="section-heading mb-2">
+                            <h2 className="section-heading mb-2">
                                 {labels.subtitle}
-                            </h3>
+                            </h2>
                             <p className="text-sm text-slate-600 mb-5">
                                 {labels.solvedLabel}: <strong>{solvedCount}</strong> / {totalQuestions}
                             </p>
@@ -64,13 +66,7 @@ export default function ContinueLearningCard({ lang, totalQuestions, labels }: P
                                 />
                             </div>
                             <div className="text-sm text-slate-600">
-                                {progress.lastQuestionId ? (
-                                    <>
-                                        {labels.lastLabel}: <strong>#{progress.lastQuestionId}</strong>
-                                    </>
-                                ) : (
-                                    labels.noProgress
-                                )}
+                                {labels.lastLabel}: <strong>#{progress.lastQuestionId}</strong>
                             </div>
                         </div>
 
@@ -80,8 +76,8 @@ export default function ContinueLearningCard({ lang, totalQuestions, labels }: P
                                 onClick={() =>
                                     trackEvent('continue-learning-click', {
                                         lang,
-                                        has_progress: Boolean(progress.lastQuestionId),
-                                        target_question_id: progress.lastQuestionId ?? 1,
+                                        has_progress: true,
+                                        target_question_id: progress.lastQuestionId,
                                     })
                                 }
                                 className="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-blue-600 text-white font-semibold hover:bg-blue-700 transition-colors shadow-sm"

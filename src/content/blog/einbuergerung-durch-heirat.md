@@ -5,6 +5,7 @@ description: "Die Ehe mit einer deutschen Person kann den Weg zur Einbürgerung 
 pubDate: 2026-10-05
 updatedDate: 2026-10-05
 author: "Rechtsredaktion"
+image: "/blog/covers/einbuergerung-durch-heirat.jpg"
 tags: ["Einbürgerung", "Familie", "Voraussetzungen", "Antrag", "Recht", "Dokumente"]
 ---
 

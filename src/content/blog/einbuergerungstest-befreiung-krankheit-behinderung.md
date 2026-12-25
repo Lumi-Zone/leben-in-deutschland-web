@@ -5,6 +5,7 @@ description: "Wann ist eine Befreiung vom Einbürgerungstest wegen Krankheit, Be
 pubDate: 2026-08-24
 updatedDate: 2026-08-24
 author: "Rechtsredaktion"
+image: "/blog/covers/einbuergerungstest-befreiung-krankheit-behinderung.jpg"
 tags: ["Einbürgerung", "Recht", "Voraussetzungen", "Einbürgerungstest", "Behinderung", "Krankheit"]
 ---
 

@@ -7,7 +7,6 @@ reviewedAt: 2026-11-30
 lang: pl
 translationKey: "b1-pruefung-vorbereitung-plan"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1612536816763-78c1f4aa6f10?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "BAMF – Integrationskurse"
     url: "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/integrationskurse-node.html"

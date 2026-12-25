@@ -5,7 +5,7 @@ description: "Deutschland hat 16 Bundesländer. Hier lernen Sie die wichtigsten 
 pubDate: 2026-03-05
 updatedDate: 2026-05-27
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1716078107416-4b9a5dc765dc?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/die-16-bundeslaender.jpg"
 tags: ["Geografie", "Bundesländer", "Föderalismus"]
 ---
 

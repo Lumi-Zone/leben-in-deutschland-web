@@ -8,7 +8,6 @@ reviewedAt: 2026-11-30
 lang: ps
 translationKey: "wahlen-in-deutschland"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1631540698890-6bfd5d47671a?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Federal Agency for Civic Education (bpb): German democracy"
     url: "https://www.bpb.de/themen/politisches-system/deutsche-demokratie/"

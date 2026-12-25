@@ -6,6 +6,7 @@ pubDate: 2026-10-14
 updatedDate: 2026-10-14
 reviewedAt: 2026-10-14
 author: "Redaktion"
+image: "/blog/covers/einbuergerungstest-frankfurt.jpg"
 tags: ["Einbürgerungstest", "Frankfurt", "Hessen", "Prüfstelle", "Anmeldung", "Einbürgerung", "Behörde"]
 practice:
   heading: "In Frankfurt vorbereiten: Hessen-Fragen üben"

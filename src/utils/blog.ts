@@ -1,5 +1,6 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { getPath } from './navigation';
 
 const BLOG_FALLBACK_IMAGES = {
   legal:
@@ -76,7 +77,17 @@ export function getReadingMinutes(content: string): number {
 
 const UNSPLASH_WIDTHS = [480, 768, 1024, 1366, 1600];
 
+/** Self-hosted covers: <name>.jpg (1280×720, also the social preview) plus the WebP widths below, written by scripts/blog-cover.mjs. */
+const LOCAL_COVER = /^\/blog\/covers\/[a-z0-9-]+\.jpg$/;
+const LOCAL_COVER_WIDTHS = [480, 768, 1280];
+
+const localCoverVariant = (image: string, width: number) => getPath(image.replace(/\.jpg$/, `-${width}.webp`));
+
 export function getOptimizedImageUrl(image: string, width: number): string {
+  if (LOCAL_COVER.test(image)) {
+    return localCoverVariant(image, LOCAL_COVER_WIDTHS.find((candidate) => candidate >= width) ?? 1280);
+  }
+
   if (image.startsWith('https://images.unsplash.com/')) {
     const url = new URL(image);
     url.searchParams.set('auto', 'format');
@@ -90,6 +101,10 @@ export function getOptimizedImageUrl(image: string, width: number): string {
 }
 
 export function getOptimizedImageSrcset(image: string): string | undefined {
+  if (LOCAL_COVER.test(image)) {
+    return LOCAL_COVER_WIDTHS.map((width) => `${localCoverVariant(image, width)} ${width}w`).join(', ');
+  }
+
   if (!image.startsWith('https://images.unsplash.com/')) return undefined;
 
   return UNSPLASH_WIDTHS.map((width) => `${getOptimizedImageUrl(image, width)} ${width}w`).join(', ');

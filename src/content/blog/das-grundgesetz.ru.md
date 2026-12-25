@@ -7,7 +7,6 @@ reviewedAt: 2026-11-16
 lang: ru
 translationKey: "das-grundgesetz"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1708685889312-5d651c262b36?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Федеральное министерство юстиции: Основной закон Федеративной Республики Германия"
     url: "https://www.gesetze-im-internet.de/gg/BJNR000010949.html"

@@ -1,12 +1,14 @@
 ---
 import { dtzPath } from '../../data/dtz';
 import Layout from '../../layouts/Layout.astro';
-import DtzCrossLink from '../../components/DtzCrossLink.astro';
+import DtzAppShowcase from '../../components/DtzAppShowcase.astro';
 import SiteAnswers from '../../components/SiteAnswers.astro';
+import StateWappen from '../../components/StateWappen.astro';
 import PdfBanner from '../../components/PdfBanner.astro';
 import { PDF_ROUTE, isPdfLanguage, pdfLandingContent } from '../../data/pdfLandingContent';
 import { siteAnswersSchema } from '../../data/siteAnswers';
 import questions from '../../data/questions.json';
+import { homeCopy } from '../../i18n/home';
 import { useTranslations } from '../../i18n/ui';
 import { fillState, homeSearchCopy, searchCopy, stateCopy, QUESTION_SOURCE_URL } from '../../i18n/seo';
 import { getSeoLandingContent } from '../../data/seoLandingContent';
@@ -16,11 +18,10 @@ import PhoneSlider from '../../components/PhoneSlider';
 import AppInstallQr from '../../components/AppInstallQr.astro';
 import ReviewsSlider from '../../components/ReviewsSlider';
 import ContinueLearningCard from '../../components/ContinueLearningCard';
-import OnboardingStarter from '../../components/OnboardingStarter';
 import { getReviews } from '../../data/reviews';
 import { GERMAN_STATES, getStateDisplayName } from '../../data/germanStates';
 import { getCollection } from 'astro:content';
-import { getBlogImageAlt, getOptimizedImageUrl, resolveBlogImage } from '../../utils/blog';
+import { getBlogImageAlt, getOptimizedImageUrl } from '../../utils/blog';
 import { SUPPORTED_LANGUAGES, type SupportedLang } from '../../types/language';
 import { getLocalizedQuestionText } from '../../utils/questions';
 import { stripHtml } from '../../utils/seo';
@@ -33,11 +34,12 @@ export function getStaticPaths() {
 
 const { lang } = Astro.props as { lang: SupportedLang };
 const t = useTranslations(lang);
+const copy = homeCopy[lang];
 import Header from '../../components/Header.astro';
 import SocialLinks from '../../components/SocialLinks.astro';
 import { SOCIAL_PROFILE_URLS } from '../../utils/social';
 import { getPath } from '../../utils/navigation';
-import { getBlogLanguages } from '../../utils/blogTranslations';
+import { getBlogLanguages, getPostImage } from '../../utils/blogTranslations';
 
 const siteUrl = Astro.site || 'https://lid-einbuergerung.de';
 const homeUrl = new URL(getPath(`${lang}/`), siteUrl).href;
@@ -57,17 +59,21 @@ const nativeGuideCopy = {
 const nativeExplainers = blogPosts.filter((post) => post.data.contentLang === explainerLanguage);
 /** The short card copy describes the test explainer; other native-language guides keep their own titles. */
 const isNativeTestExplainer = (post: (typeof blogPosts)[number]) => post.slug.startsWith('einbuergerungstest-auf-');
-const recentBlogPosts = blogPosts
+const sortedBlogPosts = blogPosts
   .filter((post) => nativeExplainers.length ? nativeExplainers.includes(post) : post.data.lang === blogLanguage)
-	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || a.id.localeCompare(b.id))
+	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf() || a.id.localeCompare(b.id));
+/** The newest posts first, but no photo twice in the row while another post is available. */
+const distinctPhotoPosts = sortedBlogPosts.filter((post, index) =>
+  sortedBlogPosts.findIndex((other) => getPostImage(other, blogPosts) === getPostImage(post, blogPosts)) === index);
+const recentBlogPosts = [...new Set([...distinctPhotoPosts, ...sortedBlogPosts])]
 	.slice(0, 3)
 	.map((post) => ({
 		...post,
 		title: isNativeTestExplainer(post) ? nativeGuideCopy?.title ?? post.data.title : post.data.title,
 		description: isNativeTestExplainer(post) ? nativeGuideCopy?.description ?? post.data.description : post.data.description,
 		url: getPath(`${post.data.lang}/blog/${post.data.translationKey ?? post.slug}/`),
-		image: resolveBlogImage(post),
-		imageCard: getOptimizedImageUrl(resolveBlogImage(post), 768),
+		image: getPostImage(post, blogPosts),
+		imageCard: getOptimizedImageUrl(getPostImage(post, blogPosts), 768),
 		imageAlt: getBlogImageAlt(post.data.title),
 	}));
 const stateLinks = GERMAN_STATES;
@@ -294,82 +300,80 @@ const homeSchemaGraph = {
 	<main class="home-page">
         <section class="home-hero home-shell">
             <div>
-				<p class="home-eyebrow"><i aria-hidden="true"></i>{isGerman ? 'Dein nächstes Kapitel beginnt hier' : lang === 'tr' ? 'Yeni bir hayat, ilk adım burada' : lang === 'en' ? 'Your next chapter starts here' : 'Einbürgerungstest · 2027'}</p>
 				<h1>{isGerman ? <>Einbürgerungstest 2027 <em>online üben.</em></> : lang === 'tr' ? <>Almanya vatandaşlık testi 2027: <em>online çalış.</em></> : lang === 'en' ? <>German citizenship test 2027: <em>practice online.</em></> : t('hero.title')}</h1>
                 <p class="home-description">{isGerman ? 'Mach Deutschland zu deinem Zuhause. Bereite dich mit allen offiziellen Fragen auf deinen Einbürgerungstest vor – in deinem Tempo, in deiner Sprache.' : lang === 'tr' ? 'Almanya’yı evin yap. Tüm resmî sorularla vatandaşlık sınavına kendi hızında, kendi dilinde hazırlan.' : lang === 'en' ? 'Make Germany your home. Prepare for your citizenship test with all official questions, at your pace and in your language.' : heroDescription}</p>
                 <div class="home-actions">
-                    <a class="home-button" href={getPath(`${lang}/frage/1`)} data-umami-event="start-quiz-click" data-umami-event-location="home-hero" data-umami-event-lang={lang}>{t('home.start_quiz')} <span aria-hidden="true">↗</span></a>
-                    <a class="home-button secondary" href={getPath(`${lang}/exam`)} data-umami-event="start-exam-click" data-umami-event-location="home-hero" data-umami-event-lang={lang}>{t('features.exam.title')} <span aria-hidden="true">→</span></a>
+                    <a class="home-button" href={getPath(`${lang}/frage/1`)} data-umami-event="start-quiz-click" data-umami-event-location="home-hero" data-umami-event-lang={lang}>{t('home.start_quiz')}<span class="arr" aria-hidden="true"></span></a>
+                    <a class="home-button secondary" href={getPath(`${lang}/exam`)} data-umami-event="start-exam-click" data-umami-event-location="home-hero" data-umami-event-lang={lang}>{t('features.exam.title')}<span class="arr" aria-hidden="true"></span></a>
                 </div>
-                <div class="home-trust"><span><b aria-hidden="true">✓</b>{isGerman ? 'Kostenlos online lernen' : lang === 'tr' ? 'Ücretsiz çevrimiçi öğren' : 'Free online practice'}</span><span><b aria-hidden="true">✓</b>{isGerman ? 'Ohne Anmeldung' : lang === 'tr' ? 'Kayıt gerektirmez' : 'No account needed'}</span></div>
+                <div class="home-trust"><span><b aria-hidden="true">✓</b>{copy.trust.free}</span><span><b aria-hidden="true">✓</b>{copy.trust.noAccount}</span></div>
+                <a class="home-dtz-hint" href="#dtz-app" data-umami-event="dtz-crosslink-click" data-umami-event-location="home-hero" data-umami-event-lang={lang}><img src={getPath('dtz/app-icon-96.webp')} alt="" width="40" height="40" decoding="async" /><span>{copy.dtz.hint}</span><span class="arr" aria-hidden="true"></span></a>
             </div>
             <HomePractice client:load lang={lang} question={buildQuestionSessionItem(questions[0], lang)} labels={{title:t('features.practice.title'),correct:t('question.correct'),wrong:t('question.wrong'),answer:t('question.correct_answer'),next:t('home.continue_cta')}} />
         </section>
         <div class="home-stats home-shell">
-            <div class="home-stat"><strong>300</strong><span>{isGerman ? 'Offizielle' : lang === 'tr' ? 'Resmî' : 'Official'}<br/>{isGerman ? 'BAMF-Fragen' : lang === 'tr' ? 'BAMF sorusu' : 'BAMF questions'}</span></div>
-            <div class="home-stat"><strong>16</strong><span>{t('progress.topic_land')}</span></div>
-            <div class="home-stat"><strong>{SUPPORTED_LANGUAGES.length}</strong><span>{isGerman ? 'Sprachen.' : lang === 'tr' ? 'Dil.' : 'Languages.'}<br/>{isGerman ? 'Ein Ziel.' : lang === 'tr' ? 'Tek hedef.' : 'One goal.'}</span></div>
-            <div class="home-stat"><strong>33</strong><span>{isGerman ? 'Fragen pro' : lang === 'tr' ? 'Deneme sınavı' : 'Questions per'}<br/>{isGerman ? 'Probeprüfung' : lang === 'tr' ? 'sorusu' : 'practice exam'}</span></div>
+            <div class="home-stat"><strong>300</strong><span>{copy.stats.questions}</span></div>
+            <div class="home-stat"><strong>16</strong><span>{copy.stats.states}</span></div>
+            <div class="home-stat"><strong>{SUPPORTED_LANGUAGES.length}</strong><span>{copy.stats.languages}</span></div>
+            <div class="home-stat"><strong>33</strong><span>{copy.stats.exam}</span></div>
         </div>
+
+        <div class="home-learning home-shell"><ContinueLearningCard client:idle lang={lang} totalQuestions={questions.length} labels={{title:t('home.continue_title'),subtitle:isGerman ? 'Mach genau dort weiter, wo du aufgehört hast.' : t('home.continue_subtitle'),continueCta:t('home.continue_cta'),startCta:t('home.continue_start'),solvedLabel:t('home.continue_solved'),lastLabel:t('home.continue_last')}} /></div>
 
         {isPdfLanguage(lang) && <div class="home-section home-shell"><PdfBanner lang={lang} /></div>}
 
+        <div class="home-section home-shell"><DtzAppShowcase lang={lang} /></div>
+
         <section class="home-section home-shell" id="wichtige-seiten">
             <div class="home-section-head">
-                <div><p class="home-eyebrow">{t('features.badge')}</p><h2>{isGerman ? <>Ein Ziel. Dein eigener Weg.</> : t('features.title')}</h2></div>
+                <div><h2>{isGerman ? <>Ein Ziel. Dein eigener Weg.</> : t('features.title')}</h2></div>
                 <p>{isGerman ? 'Ob erste Frage oder letzte Generalprobe: Finde den Lernmodus, der gerade zu dir passt.' : t('features.practice.desc')}</p>
             </div>
             <div class="home-modes">
                 {[
-                    {n:'01',icon:'learn',title:t('features.learn.title'),description:t('features.learn.desc'),href:getPath(`${lang}/frage/1`),label:t('home.start_quiz'),meta:isGerman ? '300 FRAGEN · SCHRITT FÜR SCHRITT' : '300 · BAMF'},
-                    {n:'02',icon:'exam',title:t('features.exam.title'),description:t('features.exam.desc'),href:getPath(`${lang}/exam`),label:t('home.start_exam'),meta:isGerman ? '33 FRAGEN · 60 MINUTEN' : '33 · 60 MIN'},
-                    {n:'03',icon:'progress',title:t('home.progress_cta'),description:t('home.continue_subtitle'),href:getPath(`${lang}/progress`),label:t('home.progress_cta'),meta:isGerman ? 'DEIN FORTSCHRITT IM BLICK' : t('home.continue_title')},
+                    {icon:'learn',title:t('features.learn.title'),description:isGerman ? 'Geh alle Fragen in Ruhe durch und sieh sofort die richtige Antwort.' : t('features.learn.desc'),href:getPath(`${lang}/frage/1`),label:t('home.start_quiz'),meta:isGerman ? '300 Fragen, Schritt für Schritt' : '300 · BAMF'},
+                    {icon:'exam',title:t('features.exam.title'),description:isGerman ? 'Teste dich wie in der echten Prüfung und sieh, ob du bereit bist.' : t('features.exam.desc'),href:getPath(`${lang}/exam`),label:t('home.start_exam'),meta:isGerman ? '33 Fragen, 60 Minuten' : '33 · 60 MIN'},
+                    {icon:'progress',title:t('home.progress_cta'),description:isGerman ? 'Sieh, was du schon kannst, und übe schwierige Fragen noch einmal.' : t('home.continue_subtitle'),href:getPath(`${lang}/progress`),label:t('home.progress_cta'),meta:isGerman ? 'Dein Lernstand' : t('home.continue_title')},
                 ].map((mode) => <a class={`home-mode ${mode.icon}`} href={mode.href}>
-                    <div class="mode-top"><span class="mode-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">{mode.icon === 'learn' ? <><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Z"/><path d="M12 6v14"/></> : mode.icon === 'exam' ? <><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6M12 2v3"/></> : <><path d="M4 20h16M6 16v-4M12 16V8M18 16V4"/></>}</svg></span><span class="mode-number">{mode.n}</span></div>
-                    <p class="mode-meta">{mode.meta}</p><h3>{mode.title}</h3><p class="mode-description">{mode.description}</p><span class="mode-link">{mode.label}<span aria-hidden="true">↗</span></span>
+                    <div class="mode-top"><span class="mode-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">{mode.icon === 'learn' ? <><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Z"/><path d="M12 6v14"/></> : mode.icon === 'exam' ? <><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6M12 2v3"/></> : <><path d="M4 20h16M6 16v-4M12 16V8M18 16V4"/></>}</svg></span></div>
+                    <p class="mode-meta">{mode.meta}</p><h3>{mode.title}</h3><p class="mode-description">{mode.description}</p><span class="mode-link">{mode.label}<span class="arr" aria-hidden="true"></span></span>
                 </a>)}
             </div>
-            <DtzCrossLink lang={lang} location="home-modes" variant="home" />
         </section>
 
         <section class="home-section home-shell" id="beispiel-fragen">
-            <div class="home-section-head"><div><p class="home-eyebrow">{isGerman ? 'KLEINE SCHRITTE. ECHTER FORTSCHRITT.' : t('home.start_quiz')}</p><h2>{t('home.sample_questions')}</h2></div><a class="home-text-link" href={getPath(`${lang}/frage/1`)}>{t('home.start_quiz')} <span aria-hidden="true">→</span></a></div>
+            <div class="home-section-head"><div><h2>{t('home.sample_questions')}</h2></div><a class="home-text-link" href={getPath(`${lang}/frage/1`)}>{t('home.start_quiz')}<span class="arr" aria-hidden="true"></span></a></div>
             <div class="home-questions">
                 {questions.slice(0,6).map((q)=><a class="home-question" href={getPath(`${lang}/frage/${q.id}`)} data-umami-event="sample-question-opened" data-umami-event-lang={lang} data-umami-event-question-id={q.id}>
-                    <div class="question-meta"><span>{String(q.id).padStart(2,'0')}</span><span>{q.area}</span><span aria-hidden="true">↗</span></div><h3>{getLocalizedQuestionText(q,lang)}</h3>
+                    <div class="question-meta"><span>{String(q.id).padStart(2,'0')}</span><span>{q.area}</span><span class="arr" aria-hidden="true"></span></div><h3>{getLocalizedQuestionText(q,lang)}</h3>
                 </a>)}
             </div>
-            <div class="home-question-links"><a class="home-text-link" href={getPath(`${lang}/fragen/`)}>{searchCopy[lang].catalog} →</a><a class="home-text-link" href={getPath(`${lang}/favorites`)}>♡ {t('home.favorites_cta')}</a><a class="home-text-link" href={getPath(`${lang}/focus`)}>{t('features.practice.title')} →</a></div>
+            <div class="home-question-links"><a class="home-text-link" href={getPath(`${lang}/fragen/`)}>{searchCopy[lang].catalog}<span class="arr" aria-hidden="true"></span></a><a class="home-text-link" href={getPath(`${lang}/favorites`)}>♡ {t('home.favorites_cta')}</a><a class="home-text-link" href={getPath(`${lang}/focus`)}>{t('features.practice.title')}<span class="arr" aria-hidden="true"></span></a></div>
         </section>
 
         <section class="home-section home-shell" id="bundesland-fragen">
             <div class="home-states">
-                <div class="home-section-head"><div><p class="home-eyebrow">16 BUNDESLÄNDER</p><h2>{isGerman ? <>Dein Zuhause.<br/>Deine Fragen.</> : t('progress.topic_land')}</h2></div><p>{isGerman ? 'Berlin, Bayern oder irgendwo dazwischen? Lerne die 10 Zusatzfragen für das Bundesland, in dem du lebst, online oder als PDF.' : lang === 'tr' ? 'Yaşadığın eyaleti seç ve sınavda çıkacak 10 ek soruya hazırlan.' : lang === 'en' ? 'Choose where you live and prepare for your state’s 10 additional questions.' : t('features.learn.desc')}</p></div>
-                <div class="home-state-grid">{stateLinks.map((state)=><a href={getPath(`${lang}/${state.slug}-fragen`)} data-umami-event="state-page-opened" data-umami-event-state={state.name} data-umami-event-lang={lang}><span>{getStateDisplayName(state, lang)}</span><span aria-hidden="true">↗</span></a>)}</div>
+                <div class="home-section-head"><div><h2>{isGerman ? <>Dein Zuhause.<br/>Deine Fragen.</> : t('progress.topic_land')}</h2></div><p>{isGerman ? 'Berlin, Bayern oder irgendwo dazwischen? Lerne die 10 Zusatzfragen für das Bundesland, in dem du lebst, online oder als PDF.' : lang === 'tr' ? 'Yaşadığın eyaleti seç ve sınavda çıkacak 10 ek soruya hazırlan.' : lang === 'en' ? 'Choose where you live and prepare for your state’s 10 additional questions.' : t('features.learn.desc')}</p></div>
+                <div class="home-state-grid">{stateLinks.map((state)=><a href={getPath(`${lang}/${state.slug}-fragen`)} data-umami-event="state-page-opened" data-umami-event-state={state.name} data-umami-event-lang={lang}><span class="home-state-name"><StateWappen slug={state.slug} />{getStateDisplayName(state, lang)}</span><span class="arr" aria-hidden="true"></span></a>)}</div>
             </div>
         </section>
 
-        <div class="home-learning home-shell">
-            <ContinueLearningCard client:visible lang={lang} totalQuestions={questions.length} labels={{title:t('home.continue_title'),subtitle:t('home.continue_subtitle'),continueCta:t('home.continue_cta'),startCta:t('home.continue_start'),solvedLabel:t('home.continue_solved'),lastLabel:t('home.continue_last'),noProgress:t('home.continue_no_progress')}} />
-            <OnboardingStarter client:visible lang={lang} labels={{title:t('features.badge'),subtitle:t('features.title'),learn:t('home.start_quiz'),exam:t('home.start_exam'),progress:t('home.progress_cta'),continueLearn:t('home.continue_cta'),dismiss:t('nav.close_menu')}} />
-        </div>
-
         <section class="home-section home-shell home-mobile-app" id="app">
             <PhoneSlider client:visible lang={lang} />
-            <div class="home-app-downloads"><p>{isGerman ? 'Dein Lernbegleiter. Immer dabei.' : t('question.practice_app')}</p><div class="home-actions"><a class="home-button" href={homeStore.ios} data-umami-event="app-store-click" data-umami-event-location="home-app" data-umami-event-lang={lang}>App Store <span aria-hidden="true">↗</span></a><a class="home-button secondary" href={homeStore.android} data-umami-event="play-store-click" data-umami-event-location="home-app" data-umami-event-lang={lang}>Google Play <span aria-hidden="true">↗</span></a></div><AppInstallQr lang={lang} placement="home-qr" /></div>
+            <div class="home-app-downloads"><p><img src={getPath('logo.svg')} alt="" width="52" height="52" loading="lazy" />{isGerman ? 'Dein Lernbegleiter. Immer dabei.' : t('question.practice_app')}</p><div class="home-actions"><a class="home-button" href={homeStore.ios} data-umami-event="app-store-click" data-umami-event-location="home-app" data-umami-event-lang={lang}>App Store<span class="arr" aria-hidden="true"></span></a><a class="home-button secondary" href={homeStore.android} data-umami-event="play-store-click" data-umami-event-location="home-app" data-umami-event-lang={lang}>Google Play<span class="arr" aria-hidden="true"></span></a></div><AppInstallQr lang={lang} placement="home-qr" /></div>
         </section>
 
         <section class="home-section home-shell home-blog" data-home-guides={lang}>
-            <div class="home-section-head"><div><p class="home-eyebrow">{t('nav.blog')}</p><h2>{isGerman ? 'Gut vorbereitet. Gut informiert.' : t('blog.title')}</h2></div><a class="home-text-link" href={getPath(`${blogLanguage}/blog/#lernwege`)}>{t('nav.blog')} <span aria-hidden="true">→</span></a></div>
-            <div class="home-blog-grid">{recentBlogPosts.map((post)=><article><a href={post.url} data-umami-event="blog-post-opened" data-umami-event-location="home-section" data-umami-event-lang={lang} data-umami-event-slug={post.data.translationKey ?? post.slug}><div class="home-blog-image"><img src={post.imageCard} alt={nativeGuideCopy ? post.title : post.imageAlt} width="768" height="480" loading="lazy" decoding="async"/></div><p class="home-blog-date">{post.data.pubDate.toLocaleDateString(lang)}</p><h3>{post.title}</h3><p class="home-blog-description">{post.description}</p><span class="home-text-link">{t('blog.read_more')} <span aria-hidden="true">↗</span></span></a></article>)}</div>
+            <div class="home-section-head"><div><h2>{isGerman ? 'Gut vorbereitet. Gut informiert.' : t('blog.title')}</h2></div><a class="home-text-link" href={getPath(`${blogLanguage}/blog/#lernwege`)}>{t('nav.blog')}<span class="arr" aria-hidden="true"></span></a></div>
+            <div class="home-blog-grid">{recentBlogPosts.map((post)=><article><a href={post.url} data-umami-event="blog-post-opened" data-umami-event-location="home-section" data-umami-event-lang={lang} data-umami-event-slug={post.data.translationKey ?? post.slug}><div class="home-blog-image"><img src={post.imageCard} alt={nativeGuideCopy ? post.title : post.imageAlt} width="768" height="480" loading="lazy" decoding="async"/></div><p class="home-blog-date">{post.data.pubDate.toLocaleDateString(lang === 'ua' ? 'uk' : lang, { day: 'numeric', month: 'long', year: 'numeric' })}</p><h3>{post.title}</h3><p class="home-blog-description">{post.description}</p><span class="home-text-link">{t('blog.read_more')}<span class="arr" aria-hidden="true"></span></span></a></article>)}</div>
         </section>
 
         <div class="home-reviews"><ReviewsSlider client:visible lang={lang} reviewsData={reviewsData}/></div>
 
         <SiteAnswers lang={lang} />
 
-        <section class="home-resources home-shell"><h2>{isGerman ? 'Alles für deine Vorbereitung' : t('features.title')}</h2><nav aria-label={isGerman ? 'Wichtige Seiten' : 'Resources'}>{importantPages.map((page)=><a href={page.href}>{page.label}<span aria-hidden="true">↗</span></a>)}</nav><p class="mt-6">{searchCopy[lang].independence}</p><p class="mt-3"><a class="home-text-link" href={QUESTION_SOURCE_URL}>{searchCopy[lang].source} ↗</a></p><p class="mt-3"><a class="home-text-link" href={getPath('de/blog/redaktionsrichtlinien/')} lang="de">Redaktionsrichtlinien & Quellen →</a></p></section>
+        <section class="home-resources home-shell"><h2>{isGerman ? 'Alles für deine Vorbereitung' : t('features.title')}</h2><nav aria-label={isGerman ? 'Wichtige Seiten' : 'Resources'}>{importantPages.map((page)=><a href={page.href}>{page.label}<span class="arr" aria-hidden="true"></span></a>)}</nav><div class="home-sources"><p>{searchCopy[lang].independence}</p><p><a class="home-text-link" href={QUESTION_SOURCE_URL}>{searchCopy[lang].source}<span class="arr" aria-hidden="true"></span></a><a class="home-text-link" href={getPath('de/blog/redaktionsrichtlinien/')} lang="de">Redaktionsrichtlinien & Quellen<span class="arr" aria-hidden="true"></span></a></p></div></section>
 
-        <footer class="home-footer"><div class="home-shell"><div class="home-footer-top"><a class="home-footer-brand" href={getPath(`${lang}/`)}><img src={getPath('logo.svg')} width="36" height="36" alt=""/><span>Leben in<br/>Deutschland<span class="footer-brand-dot">.</span></span></a><p>{isGerman ? 'Dein nächstes Kapitel beginnt mit einer Frage.' : t('hero.title')}</p><a class="home-text-link" href={getPath(`${lang}/frage/1`)}>{t('home.start_quiz')} ↗</a></div><div class="home-footer-bottom"><p>© {new Date().getFullYear()} Leben in Deutschland</p><nav aria-label={t('nav.imprint')}>{[['terms-of-service',t('nav.tos')],['datenschutz',t('nav.privacy')],['impressum',t('nav.imprint')],['subscription-terms',t('nav.subscription')],['support',t('nav.support')]].map(([path,label])=><a href={getPath(`${lang}/${path}`)}>{label}</a>)}<a href={getPath(dtzPath('hub', lang).path)} data-umami-event="dtz-crosslink-click" data-umami-event-location="home-footer" data-umami-event-lang={lang}>DTZ B1</a></nav><div class="home-footer-social"><span>{t('social.follow')}</span><SocialLinks location="footer" lang={lang} /></div></div></div></footer>
+        <footer class="home-footer"><div class="home-shell"><div class="home-footer-top"><a class="home-footer-brand" href={getPath(`${lang}/`)}><img src={getPath('logo.svg')} width="36" height="36" alt=""/><span>Leben in<br/>Deutschland<span class="footer-brand-dot">.</span></span></a><p>{isGerman ? 'Dein nächstes Kapitel beginnt mit einer Frage.' : t('hero.title')}</p><a class="home-text-link" href={getPath(`${lang}/frage/1`)}>{t('home.start_quiz')}<span class="arr" aria-hidden="true"></span></a></div><div class="home-footer-bottom"><p>© {new Date().getFullYear()} Leben in Deutschland</p><nav aria-label={t('nav.imprint')}>{[['terms-of-service',t('nav.tos')],['datenschutz',t('nav.privacy')],['impressum',t('nav.imprint')],['subscription-terms',t('nav.subscription')],['support',t('nav.support')]].map(([path,label])=><a href={getPath(`${lang}/${path}`)}>{label}</a>)}<a href={getPath(dtzPath('hub', lang).path)} data-umami-event="dtz-crosslink-click" data-umami-event-location="home-footer" data-umami-event-lang={lang}>DTZ B1</a></nav><div class="home-footer-social"><span>{t('social.follow')}</span><SocialLinks location="footer" lang={lang} /></div></div></div></footer>
     </main>
 </Layout>

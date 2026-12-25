@@ -7,7 +7,6 @@ reviewedAt: 2026-05-27
 lang: tr
 translationKey: "die-europaeische-union"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1565904121916-88485bb9f8a8?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Federal Siyasi Eğitim Merkezi (bpb): Alman demokrasisi"
     url: "https://www.bpb.de/themen/politisches-system/deutsche-demokratie/"

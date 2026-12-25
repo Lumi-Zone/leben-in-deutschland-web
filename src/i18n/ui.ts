@@ -48,7 +48,7 @@ export const ui = {
         'features.exam.desc': 'Simulieren Sie die echte Prüfung, um Ihre Bereitschaft unter Testbedingungen zu bewerten.',
         'home.sample_questions': 'Beispielfragen',
         'home.start_quiz': 'Lernen starten',
-        'home.start_exam': 'Exam starten (33 Fragen)',
+        'home.start_exam': 'Prüfung starten (33 Fragen)',
         'home.favorites_cta': 'Favoriten',
         'home.progress_cta': 'Fortschritt',
         'home.no_results': 'Keine Ergebnisse gefunden.',

@@ -7,7 +7,6 @@ reviewedAt: 2026-05-27
 lang: tr
 translationKey: "wie-bestehe-ich-den-einbuergerungstest"
 author: "Leben in Deutschland Team"
-image: "https://images.unsplash.com/photo-1529739195191-4246f11b3382?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "BAMF: Vatandaşlık testi ve resmî soru kataloğu"
     url: "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"

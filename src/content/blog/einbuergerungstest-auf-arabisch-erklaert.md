@@ -6,7 +6,7 @@ pubDate: 2026-05-11
 updatedDate: 2026-10-20
 author: "Redaktion LiD"
 contentLang: ar
-image: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/einbuergerungstest-auf-arabisch-erklaert.jpg"
 tags: ["Einbürgerungstest", "Arabisch", "Vorbereitung", "BAMF"]
 ---
 

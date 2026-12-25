@@ -16,6 +16,7 @@ sources:
   - name: "§ 10 StAG – Einbürgerung und Miteinbürgerung minderjähriger Kinder"
     url: "https://www.gesetze-im-internet.de/stag/__10.html"
 author: "Rechtsredaktion"
+image: "/blog/covers/deutsche-staatsangehoerigkeit-durch-geburt.jpg"
 tags: ["Einbürgerung", "Kinder", "Familie", "Staatsbürgerschaft", "Recht"]
 ---
 

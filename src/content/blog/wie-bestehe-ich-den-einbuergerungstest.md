@@ -4,7 +4,7 @@ description: "So bestehen Sie den Einbürgerungstest: Format verstehen, richtig 
 pubDate: 2025-10-01
 updatedDate: 2026-05-27
 author: "Leben in Deutschland Team"
-image: "https://images.unsplash.com/photo-1529739195191-4246f11b3382?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/wie-bestehe-ich-den-einbuergerungstest.jpg"
 tags: ["Tipps", "Vorbereitung", "Einbürgerungstest"]
 ---
 

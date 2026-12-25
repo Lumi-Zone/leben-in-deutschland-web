@@ -4,7 +4,7 @@ description: "Was bedeutet Religionsfreiheit im Alltag? Einfache Erklärung mit 
 pubDate: 2025-12-11
 updatedDate: 2026-05-27
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1563902244988-42d466e79b25?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/religionsfreiheit.jpg"
 tags: ["Religion", "Freiheit", "Grundrechte"]
 ---
 

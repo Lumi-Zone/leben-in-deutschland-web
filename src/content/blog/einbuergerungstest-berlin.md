@@ -6,6 +6,7 @@ pubDate: 2026-10-14
 updatedDate: 2026-10-14
 reviewedAt: 2026-10-14
 author: "Redaktion"
+image: "/blog/covers/einbuergerungstest-berlin.jpg"
 tags: ["Einbürgerungstest", "Berlin", "Prüfstelle", "Anmeldung", "Einbürgerung", "Behörde"]
 practice:
   heading: "Für den Einbürgerungstest in Berlin üben"

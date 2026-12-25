@@ -5,6 +5,7 @@ description: "Nach der Einbürgerungsurkunde folgen Ausweis, Pass und einige Mel
 pubDate: 2026-10-19
 updatedDate: 2026-10-19
 author: "Rechtsredaktion"
+image: "/blog/covers/einbuergerungsurkunde-erhalten-was-danach.jpg"
 sources:
   - name: "Bundesministerium der Justiz: § 16 Staatsangehörigkeitsgesetz"
     url: "https://www.gesetze-im-internet.de/stag/__16.html"

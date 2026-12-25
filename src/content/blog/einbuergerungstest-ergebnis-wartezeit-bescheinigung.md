@@ -5,6 +5,7 @@ description: "Wann kommt das Ergebnis vom Einbürgerungstest? Erfahren Sie alles
 pubDate: 2026-08-21
 updatedDate: 2026-08-21
 author: "Leben in Deutschland Team"
+image: "/blog/covers/einbuergerungstest-ergebnis-wartezeit-bescheinigung.jpg"
 tags: ["Einbürgerungstest", "Ergebnis", "Bescheinigung", "Wartezeit", "BAMF", "Prüfung"]
 ---
 

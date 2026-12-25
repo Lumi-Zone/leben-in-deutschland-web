@@ -7,7 +7,6 @@ reviewedAt: 2026-05-27
 lang: tr
 translationKey: "einbuergerungstest-2026-fiese-fallen"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "BAMF: Vatandaşlık testi için çevrimiçi test merkezi"
     url: "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/OnlineTestcenter/online-testcenter-node.html"

@@ -7,7 +7,6 @@ reviewedAt: 2026-11-30
 lang: pl
 translationKey: "religionsfreiheit"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1563902244988-42d466e79b25?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Bundeszentrale für politische Bildung (bpb) – Das Grundgesetz über den Staat"
     url: "https://www.bpb.de/themen/politisches-system/politik-einfach-fuer-alle/236649/das-grundgesetz-ueber-den-staat/"

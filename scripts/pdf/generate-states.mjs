@@ -1,6 +1,7 @@
 import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 
 import { GERMAN_STATES } from '../../src/data/germanStates.ts';
 import { renderQrSvg } from '../../src/utils/qrcode.ts';
@@ -24,7 +25,7 @@ try {
   const files = {};
   for (const { name, shortName, slug } of GERMAN_STATES) {
     const htmlFile = path.join(workDirectory, `${slug}.html`);
-    await writeFile(htmlFile, renderStateHtml({ state: name, shortName, slug, entries, official, images, fonts: fontFaces(), qrSvg }));
+    await writeFile(htmlFile, renderStateHtml({ state: name, shortName, slug, entries, official, images, fonts: fontFaces(), qrSvg, wappen: pathToFileURL(path.resolve(`public/wappen/${slug}.png`)).href }));
     const pdf = await printPdf(client, htmlFile);
     await writeFile(path.join('public/downloads', statePdfFileName(slug)), pdf);
     files[slug] = { path: `/downloads/${statePdfFileName(slug)}`, bytes: pdf.length, pages: countPages(pdf) };

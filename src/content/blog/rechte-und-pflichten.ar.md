@@ -7,7 +7,6 @@ reviewedAt: 2026-11-30
 lang: ar
 translationKey: "rechte-und-pflichten"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1687289133469-b2a07a13b78b?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Federal Agency for Civic Education (bpb): The Basic Law"
     url: "https://www.bpb.de/themen/politisches-system/politik-einfach-fuer-alle/236649/das-grundgesetz-ueber-den-staat/"

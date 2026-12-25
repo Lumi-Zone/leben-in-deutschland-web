@@ -4,7 +4,7 @@ description: "Was bedeuten BAMF, 300 Fragen, Orientierungskurs und Leben in Deut
 pubDate: 2026-04-30
 updatedDate: 2026-12-25
 author: "Redaktion"
-image: "https://images.unsplash.com/photo-1553699357-b327e0878f79?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/bamf-300-fragen-integrationskurs-orientierungskurs.jpg"
 tags: ["BAMF", "300 Fragen", "Integrationskurs", "Orientierungskurs", "Einbürgerungstest"]
 ---
 

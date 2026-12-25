@@ -7,7 +7,6 @@ reviewedAt: 2026-05-27
 lang: en
 translationKey: "einbuergerung-mit-kindern"
 author: "Redaktion LiD"
-image: "https://images.unsplash.com/photo-1549227082-0ea18ce30397?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Section 10 StAG – entitlement to naturalisation, including spouses and minor children (gesetze-im-internet.de)"
     url: "https://www.gesetze-im-internet.de/stag/__10.html"

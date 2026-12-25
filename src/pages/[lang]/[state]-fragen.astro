@@ -6,6 +6,7 @@ import questions from '../../data/questions.json';
 import { useTranslations } from '../../i18n/ui';
 import StateQuestionExplorer from '../../components/StateQuestionExplorer';
 import StateStudyGuide from '../../components/StateStudyGuide.astro';
+import StateWappen from '../../components/StateWappen.astro';
 import StatePdfDownload from '../../components/StatePdfDownload.astro';
 import statePdfs from '../../data/statePdfs.json';
 import { statePdfContent } from '../../data/statePdfContent';
@@ -146,6 +147,7 @@ const breadcrumbSchema = {
       </div>
 
       <div class="premium-panel p-6 md:p-8 text-center mb-8">
+        <StateWappen slug={stateSlug} size={72} class="mx-auto mb-4" />
         <span class="chip mb-2">{t("progress.topic_land")}</span>
         <h1 class="section-heading">{stateHeading}</h1>
         <p class="section-subtitle max-w-2xl mx-auto">

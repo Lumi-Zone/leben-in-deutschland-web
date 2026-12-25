@@ -7,7 +7,6 @@ reviewedAt: 2026-05-27
 lang: tr
 translationKey: "einbuergerung-trotz-buergergeld-2026"
 author: "Rechtsredaktion"
-image: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Vatandaşlık Kanunu (StAG) § 10 – vatandaşlığa alınma hakkı ve geçim istisnaları (gesetze-im-internet.de)"
     url: "https://www.gesetze-im-internet.de/stag/__10.html"

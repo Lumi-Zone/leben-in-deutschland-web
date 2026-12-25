@@ -4,7 +4,7 @@ description: "Der Einbürgerungstest kostet laut BAMF 25 Euro. Dazu können indi
 pubDate: 2026-05-27
 updatedDate: 2026-05-27
 author: "Rechtsredaktion"
-image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/was-kostet-der-einbuergerungstest.jpg"
 tags: ["Einbürgerungstest", "Kosten", "Gebühren", "Anmeldung", "BAMF"]
 ---
 

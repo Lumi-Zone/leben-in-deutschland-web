@@ -7,7 +7,6 @@ reviewedAt: 2026-10-20
 lang: tr
 translationKey: "kosten-einbuergerung-2026"
 author: "Redaktion"
-image: "https://images.unsplash.com/photo-1711344397160-b23d5deaa012?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Vatandaşlık Kanunu (StAG) § 38 – harçlar (gesetze-im-internet.de)"
     url: "https://www.gesetze-im-internet.de/stag/__38.html"

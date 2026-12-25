@@ -10,7 +10,7 @@ sources:
   - name: "BAMF: Einbürgerungstest"
     url: "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
 author: "Leben in Deutschland Team"
-image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/kann-ich-den-einbuergerungstest-online-machen.jpg"
 tags: ["Einbürgerungstest", "Online üben", "Prüfstelle", "BAMF", "Vorbereitung"]
 ---
 

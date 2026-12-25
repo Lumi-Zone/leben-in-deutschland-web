@@ -4,7 +4,7 @@ description: "Ein einfacher Plan für die B1-Prüfung: So lernen Sie neben Arbei
 pubDate: 2026-04-03
 updatedDate: 2026-05-27
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1612536816763-78c1f4aa6f10?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/b1-pruefung-vorbereitung-plan.jpg"
 tags: ["Sprache", "B1", "Lernen", "Vorbereitung"]
 ---
 

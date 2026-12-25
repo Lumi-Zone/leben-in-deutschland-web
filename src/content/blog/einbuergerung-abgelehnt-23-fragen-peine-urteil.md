@@ -8,6 +8,7 @@ reviewedAt: 2026-10-20
 lang: de
 translationKey: "einbuergerung-abgelehnt-23-fragen-peine-urteil"
 author: "Rechtsredaktion"
+image: "/blog/covers/einbuergerung-abgelehnt-23-fragen-peine-urteil.jpg"
 sources:
   - name: "VG Braunschweig, Urteil vom 20.02.2025 – 4 A 114/24 (VORIS)"
     url: "https://voris.wolterskluwer-online.de/browse/document/bc57aec8-5c6f-4f2a-9613-27ebf7a2458d"

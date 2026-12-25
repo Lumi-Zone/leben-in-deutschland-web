@@ -10,7 +10,7 @@ sources:
   - name: "BAMF: Online-Testcenter und Fragenkatalog"
     url: "https://oet.bamf.de/ords/oetut/f?p=514:1:0"
 author: "Leben in Deutschland Team"
-image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/einbuergerungstest-app-2026.jpg"
 tags: ["Einbürgerungstest App", "Einbürgerungstest", "Leben in Deutschland", "Online üben", "BAMF"]
 ---
 

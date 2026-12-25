@@ -7,7 +7,6 @@ reviewedAt: 2026-05-27
 lang: tr
 translationKey: "einbuergerung-mit-kindern"
 author: "Redaktion LiD"
-image: "https://images.unsplash.com/photo-1549227082-0ea18ce30397?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Vatandaşlık Kanunu (StAG) § 10 – eşler ve reşit olmayan çocuklar dahil vatandaşlığa alınma hakkı (gesetze-im-internet.de)"
     url: "https://www.gesetze-im-internet.de/stag/__10.html"

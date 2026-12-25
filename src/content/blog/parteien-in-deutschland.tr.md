@@ -8,7 +8,6 @@ reviewedAt: 2026-05-27
 lang: tr
 translationKey: "parteien-in-deutschland"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1753983932571-0428a4856397?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Federal Siyasi Eğitim Merkezi (bpb): Anayasa (Grundgesetz)"
     url: "https://www.bpb.de/themen/politisches-system/politik-einfach-fuer-alle/236649/das-grundgesetz-ueber-den-staat/"

@@ -7,7 +7,6 @@ reviewedAt: 2026-05-27
 lang: en
 translationKey: "was-kostet-der-einbuergerungstest"
 author: "Rechtsredaktion"
-image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "BAMF: Naturalisation in Germany"
     url: "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung.html?nn=284310"

@@ -7,7 +7,6 @@ reviewedAt: 2026-05-27
 lang: tr
 translationKey: "bearbeitungszeit-einbuergerung"
 author: "Redaktion"
-image: "https://images.unsplash.com/photo-1501555790667-ba7ea28b4cea?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Vatandaşlık Kanunu (StAG) § 10 – vatandaşlığa alınma hakkı (gesetze-im-internet.de)"
     url: "https://www.gesetze-im-internet.de/stag/__10.html"

@@ -23,8 +23,9 @@ export function getTopicPosts(posts: BlogPost[], lang: SupportedLang, topicSlug:
   return posts.filter((post) => post.data.lang === lang && getPostTopics(post, posts, lang).some((topic) => topic.slug === topicSlug));
 }
 
+/** All editions of a guide share the cover of the German one. */
 export function getPostImage(post: BlogPost, posts: BlogPost[]): string {
-  return resolveBlogImage(post.data.image ? post : getSourcePost(post, posts));
+  return resolveBlogImage(getSourcePost(post, posts));
 }
 
 /** Other editions of the same guide, in the site's language order. */

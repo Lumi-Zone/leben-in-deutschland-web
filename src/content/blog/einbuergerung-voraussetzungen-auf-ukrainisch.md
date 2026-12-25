@@ -19,7 +19,7 @@ sources:
     url: "https://www.gesetze-im-internet.de/aufenthg_2004/__9.html"
   - name: "§ 51 AufenthG – Erlöschen des Aufenthaltstitels (gesetze-im-internet.de)"
     url: "https://www.gesetze-im-internet.de/aufenthg_2004/__51.html"
-image: "https://images.unsplash.com/photo-1553699357-b327e0878f79?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/einbuergerung-voraussetzungen-auf-ukrainisch.jpg"
 tags: ["Einbürgerung", "Ukrainisch", "Paragraf 24", "Voraussetzungen"]
 ---
 

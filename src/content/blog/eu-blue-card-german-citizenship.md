@@ -14,6 +14,7 @@ sources:
   - name: "BAMF: Einbürgerungstest"
     url: "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
 author: "Leben in Deutschland Team"
+image: "/blog/covers/eu-blue-card-german-citizenship.jpg"
 tags: ["Blaue Karte EU", "Einbürgerung", "Aufenthaltstitel", "Voraussetzungen"]
 practice:
   heading: "Die Voraussetzung, die Sie diese Woche erledigen können"

@@ -5,6 +5,7 @@ description: "Was bedeutet soziale Marktwirtschaft? Lernen Sie Angebot, Nachfrag
 pubDate: 2026-11-02
 updatedDate: 2026-11-02
 author: "Lern-Coach Team"
+image: "/blog/covers/soziale-marktwirtschaft-einfach-erklaert.jpg"
 sources:
   - name: "BAMF: Gesamtfragenkatalog zum Test Leben in Deutschland und zum Einbürgerungstest"
     url: "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf?__blob=publicationFile&v=22"

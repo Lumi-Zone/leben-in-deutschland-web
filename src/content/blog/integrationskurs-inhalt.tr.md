@@ -7,7 +7,6 @@ reviewedAt: 2026-10-20
 lang: tr
 translationKey: "integrationskurs-inhalt"
 author: "Redaktion LiD"
-image: "https://images.unsplash.com/photo-1758270704925-fa59d93119c1?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "BAMF: Uyum kursları"
     url: "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/integrationskurse-node.html"

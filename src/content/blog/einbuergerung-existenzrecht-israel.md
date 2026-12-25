@@ -8,6 +8,7 @@ reviewedAt: 2026-10-20
 lang: de
 translationKey: "einbuergerung-existenzrecht-israel"
 author: "Rechtsredaktion"
+image: "/blog/covers/einbuergerung-existenzrecht-israel.jpg"
 practice:
   heading: "Die Israel-Fragen im Einbürgerungstest üben"
   description: "Seit 2024 enthält der Test Fragen zu jüdischem Leben, Antisemitismus und Israel. Üben Sie zum Beispiel die Frage zu Deutschlands besonderer Verantwortung für Israel – mit Erklärung."

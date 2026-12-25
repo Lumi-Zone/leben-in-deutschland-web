@@ -41,7 +41,7 @@ export default function HomePractice({ question, lang, labels }: Props) {
       <div className="practice-feedback" aria-live="polite" aria-atomic="true">
         {selected !== null && <p>{selected === question.correctIndex ? labels.correct : `${labels.wrong} ${labels.answer} ${question.optionsLocalized[question.correctIndex]}`}</p>}
       </div>
-      <a className="practice-next" href={getPath(`${lang}/frage/${selected === null ? question.id : question.id + 1}`)}>{labels.next}<span aria-hidden="true">↗</span></a>
+      <a className="practice-next" href={getPath(`${lang}/frage/${selected === null ? question.id : question.id + 1}`)}>{labels.next}<span className="arr" aria-hidden="true" /></a>
     </div>
   );
 }

@@ -7,7 +7,6 @@ reviewedAt: 2026-10-20
 lang: en
 translationKey: "test-wiederholen"
 author: "Leben in Deutschland Team"
-image: "https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "BAMF: Naturalisation test and official question catalogue"
     url: "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"

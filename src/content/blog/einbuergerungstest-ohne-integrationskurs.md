@@ -5,6 +5,7 @@ description: "Sie möchten den Einbürgerungstest ohne Integrationskurs machen? 
 pubDate: 2026-09-21
 updatedDate: 2026-09-21
 author: "Rechtsredaktion"
+image: "/blog/covers/einbuergerungstest-ohne-integrationskurs.jpg"
 tags: ["Einbürgerungstest", "Anmeldung", "Einbürgerung", "Vorbereitung", "BAMF"]
 ---
 

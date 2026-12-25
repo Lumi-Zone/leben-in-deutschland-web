@@ -7,7 +7,6 @@ reviewedAt: 2026-11-30
 lang: it
 translationKey: "kanzler-und-praesident"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1754295795604-b599c9d36a57?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Bundeszentrale für politische Bildung (bpb) – Deutsche Demokratie"
     url: "https://www.bpb.de/themen/politisches-system/deutsche-demokratie/"

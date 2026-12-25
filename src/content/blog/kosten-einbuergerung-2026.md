@@ -4,7 +4,7 @@ description: "Was kostet die Einbürgerung? Antrag, Einbürgerungstest, Sprachze
 pubDate: 2026-01-09
 updatedDate: 2026-10-20
 author: "Redaktion"
-image: "https://images.unsplash.com/photo-1711344397160-b23d5deaa012?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/kosten-einbuergerung-2026.jpg"
 tags: ["Kosten", "Gebühren", "Finanzen"]
 ---
 

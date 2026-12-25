@@ -5,6 +5,7 @@ description: "DDR, Berliner Mauer und deutsche Einheit verstehen: eine einfache 
 pubDate: 2026-08-31
 updatedDate: 2026-08-31
 author: "Redaktion LiD"
+image: "/blog/covers/deutsche-teilung-wiedervereinigung-einfach-erklaert.jpg"
 tags: ["Orientierungskurs", "Geschichte", "Deutsche Teilung", "Wiedervereinigung", "Demokratie", "B1"]
 ---
 

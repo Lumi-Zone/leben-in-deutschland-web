@@ -8,7 +8,6 @@ reviewedAt: 2026-10-16
 lang: tr
 translationKey: "einbuergerungstest-schnell-lernen-7-tage-plan"
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "BAMF: Çevrimiçi test merkezi"
     url: "https://oet.bamf.de/ords/oetut/f?p=514:1:0"

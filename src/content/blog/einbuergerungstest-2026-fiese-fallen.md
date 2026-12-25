@@ -4,7 +4,7 @@ description: "Viele verlieren Punkte durch kleine Fehler. Diese 9 typischen Fehl
 pubDate: 2026-05-27
 updatedDate: 2026-05-27
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/einbuergerungstest-2026-fiese-fallen.jpg"
 tags: ["Einbürgerungstest", "Fehler vermeiden", "Vorbereitung", "BAMF", "Prüfung"]
 ---
 

@@ -7,7 +7,6 @@ reviewedAt: 2026-05-27
 lang: tr
 translationKey: "urlaub-waehrend-einbuergerung"
 author: "Rechtsberatung Team"
-image: "https://images.unsplash.com/photo-1657358846130-3305fd8fcd30?auto=format&fit=crop&w=1600&q=80"
 sources:
   - name: "Oturum Kanunu (AufenthG) § 51 – oturum izninin sona ermesi (gesetze-im-internet.de)"
     url: "https://www.gesetze-im-internet.de/aufenthg_2004/__51.html"

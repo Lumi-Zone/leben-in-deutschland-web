@@ -5,7 +5,7 @@ description: "Der Einbürgerungstest dauert 60 Minuten. So teilen Sie die Zeit f
 pubDate: 2026-05-27
 updatedDate: 2026-05-27
 author: "Lern-Coach Team"
-image: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1600&q=80"
+image: "/blog/covers/wie-lange-dauert-der-einbuergerungstest.jpg"
 tags: ["Einbürgerungstest", "Dauer", "60 Minuten", "Prüfungstag", "Zeitmanagement"]
 ---
 
