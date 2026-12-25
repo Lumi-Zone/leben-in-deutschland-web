@@ -6,6 +6,7 @@ import { getPath } from '../utils/navigation';
 import { getCollection } from 'astro:content';
 import { getBlogLanguages } from '../utils/blogTranslations';
 import type { SupportedLang } from '../types/language';
+import { PDF_ROUTE, isPdfLanguage, pdfLandingContent } from '../data/pdfLandingContent';
 import { dtzStoreUrl } from '../utils/dtzApp';
 import { DTZ_GUIDE_KEYS, dtzPath, type DtzGuideKey } from '../data/dtz';
 import type { DtzProductPage } from '../data/dtz/appStore';
@@ -60,6 +61,7 @@ const navLinks: NavLink[] = isDtz
   : [
       { href: getPath(`${lang}/frage/1`), label: t('home.start_quiz'), destination: 'questions' },
       { href: getPath(`${lang}/exam`), label: t('features.exam.title'), destination: 'exam' },
+      ...(isPdfLanguage(lang) ? [{ href: getPath(`${lang}/${PDF_ROUTE}`), label: pdfLandingContent[lang].navLabel, destination: 'question-pdf' }] : []),
       { href: getPath(`${lang}/support`), label: t('nav.support'), destination: 'support' },
       { href: getPath(`${blogLanguage}/blog`), label: t('nav.blog'), destination: 'blog', featured: true },
     ];

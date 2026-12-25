@@ -3,6 +3,8 @@ import { dtzPath } from '../../data/dtz';
 import Layout from '../../layouts/Layout.astro';
 import DtzCrossLink from '../../components/DtzCrossLink.astro';
 import SiteAnswers from '../../components/SiteAnswers.astro';
+import PdfBanner from '../../components/PdfBanner.astro';
+import { PDF_ROUTE, isPdfLanguage, pdfLandingContent } from '../../data/pdfLandingContent';
 import { siteAnswersSchema } from '../../data/siteAnswers';
 import questions from '../../data/questions.json';
 import { useTranslations } from '../../i18n/ui';
@@ -99,6 +101,8 @@ const seoKeywords = isGerman
 		'einbürgerungstest',
 		'bamf',
 		'300 fragen',
+		'einbürgerungstest fragenkatalog',
+		'fragenkatalog pdf',
 		'integrationskurs',
 		'bundesland fragen',
 		'bayern fragen',
@@ -117,6 +121,11 @@ const importantPages = [
 		description: searchCopy[lang].description,
 		href: getPath(`${lang}/fragen/`),
 	},
+	...(isPdfLanguage(lang) ? [{
+		label: pdfLandingContent[lang].catalogueLink,
+		description: pdfLandingContent[lang].description,
+		href: getPath(`${lang}/${PDF_ROUTE}/`),
+	}] : []),
 	{
 		label: isGerman ? 'Leben in Deutschland App' : t("question.practice_app"),
 		description: isGerman ? 'Die App für iOS und Android mit Lernmodus, Prüfungssimulation und Fortschritt.' : t("features.exam.desc"),
@@ -303,6 +312,8 @@ const homeSchemaGraph = {
             <div class="home-stat"><strong>33</strong><span>{isGerman ? 'Fragen pro' : lang === 'tr' ? 'Deneme sınavı' : 'Questions per'}<br/>{isGerman ? 'Probeprüfung' : lang === 'tr' ? 'sorusu' : 'practice exam'}</span></div>
         </div>
 
+        {isPdfLanguage(lang) && <div class="home-section home-shell"><PdfBanner lang={lang} /></div>}
+
         <section class="home-section home-shell" id="wichtige-seiten">
             <div class="home-section-head">
                 <div><p class="home-eyebrow">{t('features.badge')}</p><h2>{isGerman ? <>Ein Ziel. Dein eigener Weg.</> : t('features.title')}</h2></div>
@@ -333,7 +344,7 @@ const homeSchemaGraph = {
 
         <section class="home-section home-shell" id="bundesland-fragen">
             <div class="home-states">
-                <div class="home-section-head"><div><p class="home-eyebrow">16 BUNDESLÄNDER</p><h2>{isGerman ? <>Dein Zuhause.<br/>Deine Fragen.</> : t('progress.topic_land')}</h2></div><p>{isGerman ? 'Berlin, Bayern oder irgendwo dazwischen? Lerne die 10 Zusatzfragen für das Bundesland, in dem du lebst.' : lang === 'tr' ? 'Yaşadığın eyaleti seç ve sınavda çıkacak 10 ek soruya hazırlan.' : lang === 'en' ? 'Choose where you live and prepare for your state’s 10 additional questions.' : t('features.learn.desc')}</p></div>
+                <div class="home-section-head"><div><p class="home-eyebrow">16 BUNDESLÄNDER</p><h2>{isGerman ? <>Dein Zuhause.<br/>Deine Fragen.</> : t('progress.topic_land')}</h2></div><p>{isGerman ? 'Berlin, Bayern oder irgendwo dazwischen? Lerne die 10 Zusatzfragen für das Bundesland, in dem du lebst, online oder als PDF.' : lang === 'tr' ? 'Yaşadığın eyaleti seç ve sınavda çıkacak 10 ek soruya hazırlan.' : lang === 'en' ? 'Choose where you live and prepare for your state’s 10 additional questions.' : t('features.learn.desc')}</p></div>
                 <div class="home-state-grid">{stateLinks.map((state)=><a href={getPath(`${lang}/${state.slug}-fragen`)} data-umami-event="state-page-opened" data-umami-event-state={state.name} data-umami-event-lang={lang}><span>{getStateDisplayName(state, lang)}</span><span aria-hidden="true">↗</span></a>)}</div>
             </div>
         </section>

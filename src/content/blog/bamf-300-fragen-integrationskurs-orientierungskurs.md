@@ -2,7 +2,7 @@
 title: "BAMF Fragenkatalog 2026: 300 Fragen und Orientierungskurs"
 description: "Was bedeuten BAMF, 300 Fragen, Orientierungskurs und Leben in Deutschland? Die Begriffe einfach erklärt."
 pubDate: 2026-04-30
-updatedDate: 2026-05-27
+updatedDate: 2026-12-25
 author: "Redaktion"
 image: "https://images.unsplash.com/photo-1553699357-b327e0878f79?auto=format&fit=crop&w=1600&q=80"
 tags: ["BAMF", "300 Fragen", "Integrationskurs", "Orientierungskurs", "Einbürgerungstest"]
@@ -12,6 +12,8 @@ Wer nach **Leben in Deutschland**, **Einbürgerung** oder **Einbürgerungstest**
 
 ## Was bedeutet BAMF beim Einbürgerungstest?
 Das **BAMF** ist das Bundesamt für Migration und Flüchtlinge. Für die Vorbereitung ist es wichtig, weil das BAMF den offiziellen Fragenkatalog und Musterfragen bereitstellt.
+
+Den **[Fragenkatalog mit allen 300 Fragen und Antworten](/de/fragen/)** können Sie hier online üben. Es gibt auch den **[gesamten Fragenkatalog als PDF](/de/einbuergerungstest-fragen-pdf/)** mit markierten Antworten.
 
 ## Warum sprechen alle von 300 Fragen?
 Viele sagen einfach „300 Fragen“. Gemeint sind meist die 300 allgemeinen Fragen. Dazu kommen für Sie noch die 10 Fragen zu Ihrem Bundesland.

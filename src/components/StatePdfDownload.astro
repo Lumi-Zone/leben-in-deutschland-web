@@ -1,0 +1,21 @@
+---
+import statePdfs from '../data/statePdfs.json';
+import { statePdfContent } from '../data/statePdfContent';
+import { PDF_ROUTE, isPdfLanguage, pdfLandingContent } from '../data/pdfLandingContent';
+import { fillState } from '../i18n/seo';
+import type { SupportedLang } from '../types/language';
+import { getPath } from '../utils/navigation';
+
+interface Props { lang: SupportedLang; stateSlug: string; stateDisplayName: string }
+const { lang, stateSlug, stateDisplayName } = Astro.props;
+const copy = statePdfContent[lang];
+const file = statePdfs.files[stateSlug as keyof typeof statePdfs.files];
+---
+<section class="mb-8 flex flex-col gap-4 rounded-2xl border border-emerald-200 bg-emerald-50 p-6 md:flex-row md:items-center md:justify-between" aria-labelledby="state-pdf-title" data-state-pdf={stateSlug}>
+  <div class="min-w-0">
+    <h2 id="state-pdf-title" class="text-xl font-bold text-slate-950">{fillState(copy.heading, stateDisplayName)}</h2>
+    <p class="mt-2 leading-relaxed text-slate-700">{copy.text}</p>
+    {isPdfLanguage(lang) && <p class="mt-2"><a class="text-link" href={getPath(`${lang}/${PDF_ROUTE}/`)}>{pdfLandingContent[lang].catalogueLink} →</a></p>}
+  </div>
+  <a class="inline-flex min-h-12 shrink-0 items-center justify-center gap-3 rounded-xl bg-emerald-800 px-6 py-3 font-bold text-white hover:bg-emerald-900" href={file.path} download={file.path.split('/').pop()} data-umami-event="pdf-download">{copy.download} <span aria-hidden="true">↓</span></a>
+</section>

@@ -3,6 +3,8 @@ export type StateNameScript = 'ar' | 'fa' | 'ps' | 'ru' | 'ua';
 export interface GermanState {
     name: string;
     slug: string;
+    /** Common abbreviation that people type into search engines. */
+    shortName?: string;
     /** Names in non-Latin scripts, so pages match searches like "سوالات ایالت بایرن". */
     localNames: Record<StateNameScript, string>;
 }
@@ -17,7 +19,7 @@ export const GERMAN_STATES: GermanState[] = [
     { slug: 'hessen', name: 'Hessen', localNames: { ar: 'هيسن', fa: 'هسن', ps: 'هېسن', ru: 'Гессен', ua: 'Гессен' } },
     { slug: 'mecklenburg-vorpommern', name: 'Mecklenburg-Vorpommern', localNames: { ar: 'مكلنبورغ فوربومرن', fa: 'مکلنبورگ-فورپومرن', ps: 'مکلنبورګ-فورپومرن', ru: 'Мекленбург-Передняя Померания', ua: 'Мекленбург-Передня Померанія' } },
     { slug: 'niedersachsen', name: 'Niedersachsen', localNames: { ar: 'ساكسونيا السفلى', fa: 'نیدرزاکسن', ps: 'نیدرزاکسن', ru: 'Нижняя Саксония', ua: 'Нижня Саксонія' } },
-    { slug: 'nordrhein-westfalen', name: 'Nordrhein-Westfalen', localNames: { ar: 'شمال الراين وستفاليا', fa: 'نوردراین-وستفالن', ps: 'نوردراین-وستفالن', ru: 'Северный Рейн-Вестфалия', ua: 'Північний Рейн-Вестфалія' } },
+    { slug: 'nordrhein-westfalen', name: 'Nordrhein-Westfalen', shortName: 'NRW', localNames: { ar: 'شمال الراين وستفاليا', fa: 'نوردراین-وستفالن', ps: 'نوردراین-وستفالن', ru: 'Северный Рейн-Вестфалия', ua: 'Північний Рейн-Вестфалія' } },
     { slug: 'rheinland-pfalz', name: 'Rheinland-Pfalz', localNames: { ar: 'راينلاند بفالتس', fa: 'راینلاند-فالتس', ps: 'راینلاند-فالتس', ru: 'Рейнланд-Пфальц', ua: 'Рейнланд-Пфальц' } },
     { slug: 'saarland', name: 'Saarland', localNames: { ar: 'سارلاند', fa: 'زارلند', ps: 'زارلند', ru: 'Саар', ua: 'Саар' } },
     { slug: 'sachsen', name: 'Sachsen', localNames: { ar: 'ساكسونيا', fa: 'زاکسن', ps: 'زاکسن', ru: 'Саксония', ua: 'Саксонія' } },

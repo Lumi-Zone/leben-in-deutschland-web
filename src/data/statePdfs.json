@@ -1,0 +1,86 @@
+{
+  "createdOn": "2026-12-25",
+  "sourceHash": "48dd604c28b3091eecb8f8c33867a50647df3d744d1add68cf7ec1fd7414ea4b",
+  "files": {
+    "baden-wuerttemberg": {
+      "path": "/downloads/leben-in-deutschland-test-baden-wuerttemberg-fragen-antworten.pdf",
+      "bytes": 81844,
+      "pages": 1
+    },
+    "bayern": {
+      "path": "/downloads/leben-in-deutschland-test-bayern-fragen-antworten.pdf",
+      "bytes": 81229,
+      "pages": 1
+    },
+    "berlin": {
+      "path": "/downloads/leben-in-deutschland-test-berlin-fragen-antworten.pdf",
+      "bytes": 77782,
+      "pages": 1
+    },
+    "brandenburg": {
+      "path": "/downloads/leben-in-deutschland-test-brandenburg-fragen-antworten.pdf",
+      "bytes": 82010,
+      "pages": 1
+    },
+    "bremen": {
+      "path": "/downloads/leben-in-deutschland-test-bremen-fragen-antworten.pdf",
+      "bytes": 80195,
+      "pages": 1
+    },
+    "hamburg": {
+      "path": "/downloads/leben-in-deutschland-test-hamburg-fragen-antworten.pdf",
+      "bytes": 78704,
+      "pages": 1
+    },
+    "hessen": {
+      "path": "/downloads/leben-in-deutschland-test-hessen-fragen-antworten.pdf",
+      "bytes": 80813,
+      "pages": 1
+    },
+    "mecklenburg-vorpommern": {
+      "path": "/downloads/leben-in-deutschland-test-mecklenburg-vorpommern-fragen-antworten.pdf",
+      "bytes": 82598,
+      "pages": 1
+    },
+    "niedersachsen": {
+      "path": "/downloads/leben-in-deutschland-test-niedersachsen-fragen-antworten.pdf",
+      "bytes": 82078,
+      "pages": 1
+    },
+    "nordrhein-westfalen": {
+      "path": "/downloads/leben-in-deutschland-test-nordrhein-westfalen-fragen-antworten.pdf",
+      "bytes": 80916,
+      "pages": 1
+    },
+    "rheinland-pfalz": {
+      "path": "/downloads/leben-in-deutschland-test-rheinland-pfalz-fragen-antworten.pdf",
+      "bytes": 82256,
+      "pages": 1
+    },
+    "saarland": {
+      "path": "/downloads/leben-in-deutschland-test-saarland-fragen-antworten.pdf",
+      "bytes": 80963,
+      "pages": 1
+    },
+    "sachsen": {
+      "path": "/downloads/leben-in-deutschland-test-sachsen-fragen-antworten.pdf",
+      "bytes": 80118,
+      "pages": 1
+    },
+    "sachsen-anhalt": {
+      "path": "/downloads/leben-in-deutschland-test-sachsen-anhalt-fragen-antworten.pdf",
+      "bytes": 80976,
+      "pages": 1
+    },
+    "schleswig-holstein": {
+      "path": "/downloads/leben-in-deutschland-test-schleswig-holstein-fragen-antworten.pdf",
+      "bytes": 83084,
+      "pages": 1
+    },
+    "thueringen": {
+      "path": "/downloads/leben-in-deutschland-test-thueringen-fragen-antworten.pdf",
+      "bytes": 82434,
+      "pages": 1
+    }
+  }
+}

@@ -55,7 +55,7 @@ For one learner the study set has 310 questions (300 general and 10 for the stat
 - [General questions and answers](https://lid-einbuergerung.de/de/fragen/): [English](https://lid-einbuergerung.de/en/fragen/), [Türkçe](https://lid-einbuergerung.de/tr/fragen/), [العربية](https://lid-einbuergerung.de/ar/fragen/), [فارسی](https://lid-einbuergerung.de/fa/fragen/)
 - [Choose a federal state](https://lid-einbuergerung.de/de/fragen/#bundeslaender): each state page includes the 10 questions, answers, images and a link to a mock test for that state.
 - [Exam simulation (33 questions)](https://lid-einbuergerung.de/de/exam/)
-- [Questions as PDF](https://lid-einbuergerung.de/de/einbuergerungstest-fragen-pdf/)
+- [Complete question catalogue as PDF (Gesamtfragenkatalog with marked answers)](https://lid-einbuergerung.de/de/einbuergerungstest-fragen-pdf/): all 460 questions, free, also with [English](https://lid-einbuergerung.de/en/einbuergerungstest-fragen-pdf/), [Turkish](https://lid-einbuergerung.de/tr/einbuergerungstest-fragen-pdf/), [Arabic](https://lid-einbuergerung.de/ar/einbuergerungstest-fragen-pdf/) and [Ukrainian](https://lid-einbuergerung.de/ua/einbuergerungstest-fragen-pdf/) translation. The same page offers a one-page German PDF with the 10 state questions for each of the 16 federal states.
 - [Blog](https://lid-einbuergerung.de/de/blog/)
 
 ## Official sources

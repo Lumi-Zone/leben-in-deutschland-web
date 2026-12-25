@@ -34,16 +34,23 @@ interface PdfLandingCopy {
   faq: ReadonlyArray<{ question: string; answer: string }>;
   /** Link text on the /fragen/ catalogue page. */
   catalogueLink: string;
+  /** Card on the home page and the catalogue. */
+  bannerTitle: string;
+  bannerText: string;
+  /** Short label in the main navigation. */
+  navLabel: string;
+  statesTitle: string;
+  statesText: string;
 }
 
 export const pdfLandingContent: Record<PdfLanguage, PdfLandingCopy> = {
   de: {
-    title: 'Leben in Deutschland Test: 300 Fragen und Antworten als PDF',
-    description: 'Kostenloses PDF mit allen 300 Fragen und den 160 Bundesland-Fragen. Jede richtige Antwort ist markiert und im BAMF-Testcenter geprüft. Ohne Anmeldung.',
-    keywords: 'test leben in deutschland 300 fragen und antworten pdf, leben in deutschland test pdf, einbürgerungstest fragen pdf, einbürgerungstest fragen zum ausdrucken, leben in deutschland test pdf mit antworten',
+    title: 'Leben in Deutschland Test Fragenkatalog: 300 Fragen und Antworten PDF',
+    description: 'Gesamter Fragenkatalog als kostenloses PDF: alle 300 Fragen und 160 Bundesland-Fragen mit markierten Antworten. Zum Ausdrucken, ohne Anmeldung.',
+    keywords: 'gesamtfragenkatalog leben in deutschland, einbürgerungstest fragenkatalog pdf, gesamter fragenkatalog, kompletter fragenkatalog, test leben in deutschland 300 fragen und antworten pdf, leben in deutschland test pdf, einbürgerungstest fragen pdf, einbürgerungstest fragen zum ausdrucken, leben in deutschland test pdf mit antworten',
     eyebrow: 'Kostenloser Download',
-    heading: 'Einbürgerungstest: alle Fragen und Antworten als PDF',
-    lead: 'Laden Sie alle 300 allgemeinen Fragen und die 160 Fragen der Bundesländer kostenlos herunter. Die richtige Antwort ist immer markiert. Sie können das PDF am Handy lesen oder ausdrucken.',
+    heading: 'Gesamter Fragenkatalog zum Einbürgerungstest als PDF',
+    lead: 'Laden Sie den kompletten Fragenkatalog für den Test „Leben in Deutschland“ und den Einbürgerungstest kostenlos herunter: alle 300 allgemeinen Fragen und die 160 Fragen der Bundesländer. Die richtige Antwort ist immer markiert. Sie können das PDF am Handy lesen oder ausdrucken.',
     download: 'PDF herunterladen',
     fileMeta: (pages, size) => `${pages} Seiten · ${size} MB · ohne Anmeldung`,
     note: 'Dies ist ein unabhängiges Lernangebot. Das BAMF veröffentlicht den offiziellen Fragenkatalog ohne markierte Lösungen.',
@@ -73,11 +80,18 @@ export const pdfLandingContent: Record<PdfLanguage, PdfLandingCopy> = {
     faq: [
       { question: 'Ist das PDF kostenlos?', answer: 'Ja. Sie laden es ohne Anmeldung und ohne E-Mail-Adresse herunter.' },
       { question: 'Ist das ein offizielles Dokument des BAMF?', answer: 'Nein. Die Fragen stammen aus dem offiziellen Katalog des BAMF, das PDF ist aber ein unabhängiges Lernangebot. Maßgeblich ist immer der Katalog des BAMF.' },
+      { question: 'Was ist der Gesamtfragenkatalog?', answer: 'So nennt das BAMF seinen Katalog mit allen Fragen zum Test „Leben in Deutschland“ und zum Einbürgerungstest. Beide Tests nutzen dieselben 460 Fragen. Im PDF des BAMF sind die richtigen Antworten nicht markiert, in unserem PDF schon.' },
+      { question: 'Gibt es den Fragenkatalog auch nur für mein Bundesland?', answer: 'Ja. Für jedes der 16 Bundesländer gibt es ein eigenes PDF mit den 10 Landesfragen auf einer Seite.' },
       { question: 'Warum 460 Fragen und nicht 300 oder 310?', answer: 'Für Ihren Test gelten 310 Fragen: 300 allgemeine Fragen und 10 Fragen zu Ihrem Bundesland. Das PDF enthält alle 16 Bundesländer, darum sind es 460. Lernen Sie nur Ihr Bundesland.' },
       { question: 'Kann ich das PDF ausdrucken?', answer: 'Ja. Das PDF hat das Format A4. Die richtigen Antworten sind auch im Schwarz-Weiß-Druck gut zu erkennen.' },
       { question: 'Reicht das PDF für die Vorbereitung?', answer: 'Mit dem PDF lernen Sie alle Fragen kennen. Machen Sie vor der Prüfung trotzdem Probetests mit 33 Fragen. So sehen Sie, welche Antworten Sie noch nicht sicher wissen.' },
     ],
-    catalogueLink: 'Alle Fragen und Antworten als PDF herunterladen',
+    catalogueLink: 'Gesamter Fragenkatalog als PDF',
+    bannerTitle: 'Kompletter Fragenkatalog als PDF',
+    bannerText: 'Alle 460 Fragen zum Einbürgerungstest und zum Test „Leben in Deutschland“ mit markierten Antworten. Zum Lesen auf dem Handy oder zum Ausdrucken.',
+    navLabel: 'Fragenkatalog PDF',
+    statesTitle: 'Fragenkatalog nach Bundesland als PDF',
+    statesText: 'Für jedes Bundesland gibt es ein eigenes PDF mit den 10 Landesfragen und den richtigen Antworten auf einer A4-Seite.',
   },
   ar: {
     title: 'أسئلة الامتحان السياسي في ألمانيا مترجمة PDF مع الإجابات',
@@ -120,6 +134,11 @@ export const pdfLandingContent: Record<PdfLanguage, PdfLandingCopy> = {
       { question: 'هل الملف كافٍ للاستعداد؟', answer: 'يعرّفك الملف على جميع الأسئلة. لكن جرّب قبل الامتحان اختبارات من 33 سؤالًا لتعرف الإجابات التي لم تحفظها جيدًا.' },
     ],
     catalogueLink: 'تحميل جميع الأسئلة والإجابات بصيغة PDF',
+    bannerTitle: 'جميع الأسئلة والإجابات في ملف PDF واحد',
+    bannerText: '460 سؤالًا بالألمانية مع الترجمة العربية والإجابات الصحيحة محددة. للقراءة على الهاتف أو للطباعة.',
+    navLabel: 'أسئلة PDF',
+    statesTitle: 'أسئلة كل ولاية بصيغة PDF',
+    statesText: 'لكل ولاية ملف PDF خاص بالألمانية يضم أسئلتها العشرة مع الإجابات الصحيحة في صفحة A4 واحدة.',
   },
   tr: {
     title: 'Leben in Deutschland testi PDF: 300 soru ve cevap Türkçe',
@@ -162,6 +181,11 @@ export const pdfLandingContent: Record<PdfLanguage, PdfLandingCopy> = {
       { question: 'Hazırlık için PDF yeterli mi?', answer: 'PDF ile tüm soruları öğrenirsiniz. Yine de sınavdan önce 33 soruluk denemeler yapın. Böylece hangi cevaplardan henüz emin olmadığınızı görürsünüz.' },
     ],
     catalogueLink: 'Tüm soruları ve cevapları PDF olarak indir',
+    bannerTitle: 'Tüm sorular ve cevaplar tek PDF’te',
+    bannerText: '460 sorunun tamamı Almanca ve Türkçe, doğru cevapları işaretli. Telefonda okuyun veya yazdırın.',
+    navLabel: 'Sorular PDF',
+    statesTitle: 'Eyalet eyalet sorular PDF olarak',
+    statesText: 'Her eyalet için 10 eyalet sorusunu ve doğru cevaplarını tek A4 sayfada toplayan ayrı bir Almanca PDF var.',
   },
   ua: {
     title: 'Leben in Deutschland PDF українською: 300 запитань з відповідями',
@@ -204,6 +228,11 @@ export const pdfLandingContent: Record<PdfLanguage, PdfLandingCopy> = {
       { question: 'Чи достатньо PDF для підготовки?', answer: 'З PDF ви вивчите всі запитання. Але перед іспитом пройдіть пробні тести з 33 запитань, щоб побачити, які відповіді ви ще знаєте невпевнено.' },
     ],
     catalogueLink: 'Завантажити всі запитання та відповіді у PDF',
+    bannerTitle: 'Усі запитання та відповіді в одному PDF',
+    bannerText: '460 запитань німецькою та українською з позначеними правильними відповідями. Читайте на телефоні або роздрукуйте.',
+    navLabel: 'Запитання PDF',
+    statesTitle: 'Запитання кожної землі у PDF',
+    statesText: 'Для кожної федеральної землі є окремий PDF німецькою: 10 запитань із правильними відповідями на одній сторінці A4.',
   },
   en: {
     title: 'Leben in Deutschland test PDF: all 300 questions and answers',
@@ -246,5 +275,10 @@ export const pdfLandingContent: Record<PdfLanguage, PdfLandingCopy> = {
       { question: 'Is the PDF enough to prepare?', answer: 'The PDF shows you every question. Still, take 33-question practice tests before the exam, so you can see which answers you do not know well yet.' },
     ],
     catalogueLink: 'Download all questions and answers as a PDF',
+    bannerTitle: 'All questions and answers in one PDF',
+    bannerText: 'All 460 questions in German and English with the correct answers marked. Read it on your phone or print it.',
+    navLabel: 'Questions PDF',
+    statesTitle: 'Questions for each federal state as a PDF',
+    statesText: 'Each federal state has its own PDF in German with the 10 state questions and correct answers on one A4 page.',
   },
 };

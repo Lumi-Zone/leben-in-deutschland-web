@@ -3,6 +3,7 @@ import { mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+import sharp from 'sharp';
 
 // Prints local HTML files with headless Chrome; shared by the PDF generators.
 const CHROME = process.env.CHROME_PATH ?? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
@@ -26,6 +27,18 @@ export function fontFaces() {
     const subset = file.match(/-(latin-ext|latin|cyrillic|arabic)-\d+-normal/)[1];
     return `@font-face { font-family: '${family}'; font-weight: ${weight}; src: url('${url}') format('woff2'); unicode-range: ${UNICODE_RANGES[subset]}; }`;
   }).join('\n');
+}
+
+/** Print-sized JPEGs on white: the source PNGs have alpha and would otherwise dominate the file size. */
+export async function prepareImages(entries, directory) {
+  const images = {};
+  for (const image of new Set(entries.map((entry) => entry.image).filter(Boolean))) {
+    const target = path.join(directory, `${path.basename(image, '.png')}.jpg`);
+    const { width, height } = await sharp(image).metadata();
+    await sharp(image).flatten({ background: '#ffffff' }).jpeg({ quality: 82, mozjpeg: true }).toFile(target);
+    images[image] = { src: pathToFileURL(target).href, wide: width / height >= 1.6 };
+  }
+  return images;
 }
 
 export function startChrome(profile) {

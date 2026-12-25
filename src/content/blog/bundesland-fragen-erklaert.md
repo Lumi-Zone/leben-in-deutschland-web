@@ -2,7 +2,7 @@
 title: "Bundesland-Fragen im Einbürgerungstest: 10 Fragen einfach erklärt"
 description: "Welche Bundesland-Fragen kommen im Einbürgerungstest vor? So lernen Sie die 10 Fragen für Ihr Bundesland."
 pubDate: 2026-03-20
-updatedDate: 2026-05-27
+updatedDate: 2026-12-25
 author: "Redaktion"
 image: "https://images.unsplash.com/photo-1740809220798-148c55250d87?auto=format&fit=crop&w=1600&q=80"
 tags: ["Bundesländer", "Fragen", "Tipps"]
@@ -28,6 +28,8 @@ Sie müssen nur die Fragen für das Bundesland lernen, in dem Sie **aktuell geme
 
 *   Beispiel: Wenn Sie in **München** wohnen, lernen Sie die 10 Fragen für **Bayern**.
 *   Wenn Sie in **Köln** wohnen, lernen Sie die 10 Fragen für **Nordrhein-Westfalen**.
+
+Für jedes Bundesland gibt es ein kostenloses **[PDF mit den 10 Landesfragen und Antworten](/de/einbuergerungstest-fragen-pdf/#bundeslaender)**, zum Beispiel für **[Bayern](/de/bayern-fragen/)**, **[Berlin](/de/berlin-fragen/)** und **[Nordrhein-Westfalen](/de/nordrhein-westfalen-fragen/)**.
 
 ## In der App üben
 In unserer App können Sie ganz einfach Ihr Bundesland auswählen. Gehen Sie auf die Startseite und wählen Sie Ihr Land aus (z.B. "Baden-Württemberg Fragen"). Wir filtern dann automatisch die richtigen Zusatzfragen für Sie.

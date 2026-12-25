@@ -279,32 +279,11 @@ function groupByState(entries) {
   return [...groups.entries()].sort(([left], [right]) => left.localeCompare(right, 'de'));
 }
 
-/** Everything the printed page needs is passed in, so the same data always yields the same document. */
-export function renderCatalogHtml({ lang, entries, official, images, fonts, qrSvg, localNames = {} }) {
-  const copy = pdfCopy[lang];
-  const stand = formatDate(official.catalogueStand);
-  const checked = formatDate(official.answersCheckedOn);
-  const url = appUrl(lang);
-  const render = lang === 'de' ? renderGermanQuestion : (entry) => renderBilingualQuestion(lang, entry, images);
-  const general = entries.filter((entry) => !entry.state);
-  const sections = Array.from({ length: Math.ceil(general.length / 50) }, (_, index) => general.slice(index * 50, (index + 1) * 50));
-  const states = groupByState(entries.filter((entry) => entry.state));
-  const landing = `${SITE_ORIGIN}/${lang}/${LANDING_ROUTE}/`;
-  const credited = entries.filter((entry) => entry.credit);
-  const contents = [
-    ...sections.map((section) => [`general-${section[0].number}`, copy.generalHeading(section[0].number, section.at(-1).number)]),
-    ...states.map(([state]) => [`state-${state}`, copy.stateHeading(state, localNames)]),
-  ];
-
-  return `<!doctype html>
-<html lang="${HTML_LANGUAGE[lang] ?? lang}" dir="${RTL_LANGUAGES.has(lang) ? 'rtl' : 'ltr'}">
-<head>
-<meta charset="utf-8">
-<title>${escapeHtml(copy.title)}</title>
-<style>
-${fonts}
+/** Print styles shared by the full catalogue and the state PDFs. */
+function documentStyles({ lang, fonts, footer }) {
+  return `${fonts}
 @page { size: A4; margin: 13mm 13mm 16mm;
-  @bottom-left { content: "${copy.footer(stand)}"; font: 7.5pt 'Noto Sans', 'Noto Sans Arabic', sans-serif; color: #5b6b64; }
+  @bottom-left { content: "${footer}"; font: 7.5pt 'Noto Sans', 'Noto Sans Arabic', sans-serif; color: #5b6b64; }
   @bottom-right { content: counter(page) " / " counter(pages); font: 7.5pt 'Noto Sans', sans-serif; color: #5b6b64; direction: ltr; }
 }
 @page :first { margin: 15mm; @bottom-left { content: none; } @bottom-right { content: none; } }
@@ -364,7 +343,33 @@ ${RTL_LANGUAGES.has(lang) ? '.t { font-size: 10pt; line-height: 1.5; }' : ''}
 `}
 .credits { margin-top: 7mm; font-size: 8pt; break-inside: avoid; }
 .credits h3 { font-size: 9.5pt; margin-bottom: 1mm; }
-.credits li { list-style: none; }
+.credits li { list-style: none; }`;
+}
+
+/** Everything the printed page needs is passed in, so the same data always yields the same document. */
+export function renderCatalogHtml({ lang, entries, official, images, fonts, qrSvg, localNames = {} }) {
+  const copy = pdfCopy[lang];
+  const stand = formatDate(official.catalogueStand);
+  const checked = formatDate(official.answersCheckedOn);
+  const url = appUrl(lang);
+  const render = lang === 'de' ? renderGermanQuestion : (entry) => renderBilingualQuestion(lang, entry, images);
+  const general = entries.filter((entry) => !entry.state);
+  const sections = Array.from({ length: Math.ceil(general.length / 50) }, (_, index) => general.slice(index * 50, (index + 1) * 50));
+  const states = groupByState(entries.filter((entry) => entry.state));
+  const landing = `${SITE_ORIGIN}/${lang}/${LANDING_ROUTE}/`;
+  const credited = entries.filter((entry) => entry.credit);
+  const contents = [
+    ...sections.map((section) => [`general-${section[0].number}`, copy.generalHeading(section[0].number, section.at(-1).number)]),
+    ...states.map(([state]) => [`state-${state}`, copy.stateHeading(state, localNames)]),
+  ];
+
+  return `<!doctype html>
+<html lang="${HTML_LANGUAGE[lang] ?? lang}" dir="${RTL_LANGUAGES.has(lang) ? 'rtl' : 'ltr'}">
+<head>
+<meta charset="utf-8">
+<title>${escapeHtml(copy.title)}</title>
+<style>
+${documentStyles({ lang, fonts, footer: copy.footer(stand) })}
 </style>
 </head>
 <body>
@@ -395,6 +400,75 @@ ${states.map(([state, group]) => `<section class="section" id="state-${escapeHtm
   ${renderPromo({ title: copy.endTitle, text: copy.endText, qrSvg, url })}
   <div class="credits"><h3>${escapeHtml(copy.credits)}</h3><ul>${credited.map((entry) => `<li>${escapeHtml(copy.creditQuestion(entry))}: ${escapeHtml(entry.credit)}</li>`).join('')}</ul></div>
 </section>
+</body>
+</html>`;
+}
+
+/** One German page per state, made to print on a single sheet; the file name carries the words people search for. */
+export function statePdfFileName(slug) {
+  return `leben-in-deutschland-test-${slug}-fragen-antworten.pdf`;
+}
+
+export function stateEntries(entries, state) {
+  return entries.filter((entry) => entry.state === state);
+}
+
+/** Covers the German text only: a corrected translation must not mark the state PDFs as stale. */
+export function stateCatalogHash(entries, official) {
+  const german = entries.filter((entry) => entry.state)
+    .map(({ id, number, state, image, credit, correct, de }) => ({ id, number, state, image, credit, correct, de }));
+  return catalogHash(german, official);
+}
+
+export function renderStateHtml({ state, shortName, slug, entries, official, images, fonts, qrSvg }) {
+  const copy = pdfCopy.de;
+  const stand = formatDate(official.catalogueStand);
+  const checked = formatDate(official.answersCheckedOn);
+  const questions = stateEntries(entries, state);
+  const name = shortName ? `${state} (${shortName})` : state;
+  const statePage = `${SITE_ORIGIN}/de/${slug}-fragen/`;
+  const landing = `${SITE_ORIGIN}/de/${LANDING_ROUTE}/`;
+  const link = (url) => `<a href="${url}">${url.replace('https://', '')}</a>`;
+  const credited = questions.filter((entry) => entry.credit);
+  return `<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>${escapeHtml(`Leben in Deutschland Test und Einbürgerungstest ${name}: 10 Fragen und Antworten`)}</title>
+<style>
+${documentStyles({ lang: 'de', fonts, footer: copy.footer(stand) })}
+@page :first { margin: 11mm 13mm 9mm; }
+body { font-size: 8.7pt; line-height: 1.3; }
+.cover h1 { margin-top: 1.5mm; font-size: 17pt; }
+.cover .intro { margin-top: 2mm; font-size: 9.2pt; line-height: 1.4; }
+.state { margin-top: 4mm; }
+.state h2 { font-size: 11.5pt; padding-bottom: 1mm; margin-bottom: 2.5mm; border-bottom: .5mm solid #1f5f47; }
+.q { padding-bottom: 2.4mm; }
+.q img.wide { max-height: 24mm; }
+.q img.tall { max-height: 31mm; }
+.promo { margin-top: 2mm; padding: 3mm 4mm; }
+.promo .qr { width: 23mm; height: 23mm; }
+.promo h3 { font-size: 11pt; }
+.promo p { margin: 1mm 0; font-size: 9pt; }
+.legal { margin-top: 3mm; font-size: 7.4pt; }
+.legal p + p { margin-top: .5mm; }
+</style>
+</head>
+<body>
+<section class="cover">
+  <p class="eyebrow">${escapeHtml(copy.eyebrow)}</p>
+  <h1>${escapeHtml(`Fragenkatalog ${name}: 10 Fragen mit Antworten`)}</h1>
+  <p class="intro">Im Test kommen 3 von diesen 10 Fragen vor, dazu 30 allgemeine Fragen. Sie haben 60 Minuten Zeit. Für die Einbürgerung brauchen Sie mindestens 17 richtige Antworten. Die richtige Antwort ist hier immer fett und mit einem Haken markiert.</p>
+</section>
+<section class="state"><h2>${escapeHtml(`Fragen 301–310: ${state}`)}</h2><div class="columns">${questions.map((entry) => renderGermanQuestion(entry, images)).join('')}</div></section>
+${renderPromo({ title: copy.appTitle, text: copy.appText, qrSvg, url: appUrl('de') })}
+<div class="legal">
+  <p>Alle 300 allgemeinen Fragen als PDF: ${link(landing)}</p>
+  <p>Diese 10 Fragen online üben: ${link(statePage)}</p>
+  <p>${escapeHtml(copy.source(stand, checked))}</p>
+  <p>${escapeHtml(copy.independence)}</p>
+  ${credited.length ? `<p>${escapeHtml(copy.credits)}: ${credited.map((entry) => escapeHtml(`${copy.creditQuestion(entry)}: ${entry.credit}`)).join('; ')}</p>` : ''}
+</div>
 </body>
 </html>`;
 }

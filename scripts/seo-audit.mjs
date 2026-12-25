@@ -342,7 +342,18 @@ for (const lang of ['de', 'ar', 'tr', 'ua', 'en']) {
   assertPage(page && !page.noindex, `${url}: PDF page must be indexable`);
   assertPage(page?.body.includes(`data-pdf-download="${lang}"`), `${url}: missing PDF download button`);
   assertPage(page?.body.includes('oet.bamf.de') && page?.body.includes('bamf.de/'), `${url}: official sources must be rendered`);
-  assertPage(pages.get(`${origin}/${lang}/fragen/`)?.anchors.includes(`/${lang}/einbuergerungstest-fragen-pdf/`), `${lang}: catalogue must link to the PDF page`);
+  for (const route of ['', 'fragen/']) {
+    const source = pages.get(`${origin}/${lang}/${route}`);
+    assertPage(source?.body.includes(`data-pdf-banner="${lang}"`) && source.anchors.includes(`/${lang}/einbuergerungstest-fragen-pdf/`), `${lang}/${route}: missing PDF card or link to the PDF page`);
+  }
+}
+const statePdfs = JSON.parse(await readFile('src/data/statePdfs.json', 'utf8')).files;
+for (const { url } of statePages) {
+  const slug = new URL(url).pathname.match(/\/([a-z-]+)-fragen\/$/)[1];
+  assertPage(pages.get(url)?.body.includes(`href="${statePdfs[slug].path}"`), `${url}: missing state PDF download`);
+}
+for (const { path: file } of Object.values(statePdfs)) {
+  assertPage(pages.get(`${origin}/de/einbuergerungstest-fragen-pdf/`)?.body.includes(`href="${file}"`), `${file}: missing from the PDF page`);
 }
 if (errors.length) {
   console.error(errors.slice(0, 40).join('\n'));
