@@ -14,7 +14,7 @@ import { fillState, homeSearchCopy, searchCopy, stateCopy, QUESTION_SOURCE_URL }
 import { getSeoLandingContent } from '../../data/seoLandingContent';
 import HomePractice from '../../components/HomePractice';
 import { buildQuestionSessionItem } from '../../utils/questions';
-import PhoneSlider from '../../components/PhoneSlider';
+import AppShowcase from '../../components/AppShowcase.astro';
 import AppInstallQr from '../../components/AppInstallQr.astro';
 import ReviewsSlider from '../../components/ReviewsSlider';
 import ContinueLearningCard from '../../components/ContinueLearningCard';
@@ -359,7 +359,7 @@ const homeSchemaGraph = {
         </section>
 
         <section class="home-section home-shell home-mobile-app" id="app">
-            <PhoneSlider client:visible lang={lang} />
+            <AppShowcase lang={lang} />
             <div class="home-app-downloads"><p><img src={getPath('logo.svg')} alt="" width="52" height="52" loading="lazy" />{isGerman ? 'Dein Lernbegleiter. Immer dabei.' : t('question.practice_app')}</p><div class="home-actions"><a class="home-button" href={homeStore.ios} data-umami-event="app-store-click" data-umami-event-location="home-app" data-umami-event-lang={lang}>App Store<span class="arr" aria-hidden="true"></span></a><a class="home-button secondary" href={homeStore.android} data-umami-event="play-store-click" data-umami-event-location="home-app" data-umami-event-lang={lang}>Google Play<span class="arr" aria-hidden="true"></span></a></div><AppInstallQr lang={lang} placement="home-qr" /></div>
         </section>
 

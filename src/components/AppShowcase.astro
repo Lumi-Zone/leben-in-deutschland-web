@@ -1,0 +1,77 @@
+---
+// Home page showcase for the Leben in Deutschland app: solid cards with real app
+// screens (public/app-screens, 640×1120, cut below the fold). Static on purpose:
+// no carousel, no fading. On phones the cards sit in a plain swipeable row.
+import { getPath } from '../utils/navigation';
+import { appShowcaseCopy } from '../i18n/appShowcase';
+import type { SupportedLang } from '../types/language';
+
+interface Props { lang: SupportedLang }
+const { lang } = Astro.props;
+const t = appShowcaseCopy[lang];
+
+/** The practice screen shows the translation in the visitor's language where a capture exists. */
+const QUESTION_LOCALE: Partial<Record<SupportedLang, string>> = { de: 'tr', fa: 'en', ps: 'en' };
+const cards = [
+  { key: 'language', screen: `question-${QUESTION_LOCALE[lang] ?? lang}`, ...t.language },
+  { key: 'exam', screen: 'exam', ...t.exam },
+  { key: 'states', screen: 'states', ...t.states },
+  { key: 'stats', screen: 'stats', ...t.stats },
+  { key: 'dark', screen: 'dark', ...t.dark },
+];
+---
+<div class="home-section-head">
+  <div><h2 id="app-show-title">{t.title}</h2></div>
+  <p>{t.text}</p>
+</div>
+<div class="app-show" role="region" aria-labelledby="app-show-title" tabindex="0">
+  {cards.map((card) => (
+    <article class={`app-card ${card.key}`}>
+      <div class="app-card-copy"><h3>{card.title}</h3><p>{card.text}</p></div>
+      <div class="app-phone"><img src={getPath(`app-screens/${card.screen}.webp`)} alt={`App: ${card.title}`} width="640" height="1120" loading="lazy" decoding="async" /></div>
+    </article>
+  ))}
+</div>
+
+<style>
+  .app-show { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px; }
+  .app-show:focus-visible { outline: 3px solid #1f5f47; outline-offset: 4px; border-radius: 24px; }
+  .app-card { grid-column: span 2; display: flex; flex-direction: column; min-height: 500px; overflow: hidden; border-radius: 24px; color: #1d2320; }
+  .app-card.language { background: #cbbddb; }
+  .app-card.exam { background: #eba98a; }
+  .app-card.states { background: #b5cee2; }
+  .app-card.stats { background: #bdd1ab; }
+  .app-card.dark { background: #1b332b; color: #fbf7f2; }
+  .app-card-copy { padding: 30px 30px 26px; }
+  h3 { font-size: 1.4rem; line-height: 1.22; font-weight: 700; letter-spacing: -.025em; text-wrap: balance; }
+  .app-card p { margin-top: 10px; font-size: 1rem; line-height: 1.55; text-wrap: pretty; }
+
+  /* The phone runs off the bottom edge of its card. */
+  .app-phone { flex: none; width: 250px; height: 336px; margin-top: auto; overflow: hidden; margin-inline: auto; padding: 7px 7px 0; border-radius: 42px 42px 0 0; background: #14110f; box-shadow: 0 0 0 1px rgb(255 255 255 / .16); }
+  .app-phone img { display: block; width: 100%; height: auto; border-radius: 35px 35px 0 0; }
+
+  .app-card.language, .app-card.exam { grid-column: span 3; flex-direction: row; justify-content: space-between; min-height: 0; height: 480px; }
+  .app-card.language .app-card-copy, .app-card.exam .app-card-copy { display: flex; flex-direction: column; justify-content: space-between; flex: 1; min-width: 0; padding: 40px 20px 40px 36px; }
+  .app-card.language h3, .app-card.exam h3 { font-size: 1.75rem; }
+  .app-card.language .app-phone, .app-card.exam .app-phone { width: 274px; height: auto; margin: 40px 30px 0 0; }
+  :global([dir='rtl']) .app-card.language .app-card-copy, :global([dir='rtl']) .app-card.exam .app-card-copy { padding: 40px 36px 40px 20px; }
+  :global([dir='rtl']) .app-card.language .app-phone, :global([dir='rtl']) .app-card.exam .app-phone { margin: 40px 0 0 30px; }
+
+  @media (max-width: 1240px) {
+    .app-card.language, .app-card.exam { height: 450px; }
+    .app-card.language h3, .app-card.exam h3 { font-size: 1.4rem; }
+    .app-card.language .app-phone, .app-card.exam .app-phone { width: 250px; }
+  }
+  @media (max-width: 1080px) {
+    .app-show { display: flex; gap: 14px; margin-inline: calc(50% - 50vw); padding-inline: calc(50vw - 50%); scroll-padding-inline: 32px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; }
+    .app-show::-webkit-scrollbar { display: none; }
+    .app-show:focus-visible { outline-offset: -3px; }
+    .app-show .app-card { flex: 0 0 min(300px, 80vw); flex-direction: column; min-height: 0; height: auto; scroll-snap-align: start; border-radius: 20px; }
+    .app-show .app-card .app-card-copy { display: block; flex: 1 0 auto; padding: 24px 22px 22px; }
+    .app-show .app-card h3 { font-size: 1.3rem; }
+    .app-show .app-card .app-phone { width: 232px; height: 330px; margin: 0 auto; overflow: hidden; }
+  }
+  @media (max-width: 760px) {
+    .app-show { scroll-padding-inline: 16px; }
+  }
+</style>
