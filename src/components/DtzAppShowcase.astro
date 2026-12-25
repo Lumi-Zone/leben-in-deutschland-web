@@ -1,0 +1,122 @@
+---
+// Home page showcase for the second app, "DTZ B1 Prüfung: AI Trainer".
+// The phones are cut out of the App Store screenshots (public/dtz/phones/<locale>).
+import { getPath } from '../utils/navigation';
+import { DTZ_APP, dtzBadge, dtzStoreUrl } from '../utils/dtzApp';
+import { dtzPath } from '../data/dtz';
+import { DTZ_HUB_LANGS } from '../data/dtz/types';
+import { homeCopy } from '../i18n/home';
+import { renderQrSvg } from '../utils/qrcode';
+import type { SupportedLang } from '../types/language';
+
+interface Props { lang: SupportedLang }
+const { lang } = Astro.props;
+const t = homeCopy[lang].dtz;
+const guide = dtzPath('hub', (DTZ_HUB_LANGS as readonly string[]).includes(lang) ? lang : 'en');
+const badge = dtzBadge(lang);
+const storeUrl = dtzStoreUrl('web_dtz_badge', 'integration');
+const qrUrl = dtzStoreUrl('web_dtz_qr', 'integration');
+const qrSvg = renderQrSvg(qrUrl, { title: t.qr, dark: '#123d3b', light: '#ffffff' });
+
+/** Languages the store screenshots exist in; everyone else sees the English app. */
+const PHONE_LOCALE: Partial<Record<SupportedLang, string>> = { de: 'de', tr: 'tr', ar: 'ar', ua: 'uk', ru: 'ru', ro: 'ro' };
+const phones = ['plan', 'brief', 'sprechen'].map((name, index) => ({
+  name,
+  src: getPath(`dtz/phones/${PHONE_LOCALE[lang] ?? 'en'}/${name}.webp`),
+  alt: t.screens[index],
+}));
+---
+<section class="dtz-show" id="dtz-app" aria-labelledby="dtz-show-title" data-dtz-cta>
+  <div class="dtz-show-copy">
+    <div class="dtz-show-app">
+      <img src={getPath(DTZ_APP.icon)} alt="" width="64" height="64" loading="lazy" decoding="async" />
+      <p>{DTZ_APP.name}</p>
+    </div>
+    <h2 id="dtz-show-title">{t.title}</h2>
+    <p class="dtz-show-text">{t.text}</p>
+    <ul>
+      {t.points.map((point) => (
+        <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4.5 10.5 3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>{point}</li>
+      ))}
+    </ul>
+    <div class="dtz-show-get">
+      <div class="dtz-show-qr" data-qr-target={qrUrl}><div set:html={qrSvg} /><p>{t.qr}</p></div>
+      <div class="dtz-show-actions">
+        <a
+          class="dtz-show-badge"
+          href={storeUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-umami-event="dtz-app-store-click"
+          data-umami-event-location="home-showcase"
+          data-umami-event-channel="badge"
+          data-umami-event-lang={lang}
+        ><img src={getPath(badge.src)} alt={t.badgeAlt} width={Math.round(badge.width * 1.3)} height="52" loading="lazy" decoding="async" /></a>
+        <a
+          class="dtz-show-guide"
+          href={getPath(guide.path)}
+          hreflang={guide.lang}
+          data-umami-event="dtz-crosslink-click"
+          data-umami-event-location="home-showcase"
+          data-umami-event-lang={lang}
+        >{t.guide}<span class="arr" aria-hidden="true"></span></a>
+      </div>
+    </div>
+    <p class="dtz-show-meta">{t.meta}</p>
+  </div>
+  <div class="dtz-show-phones">
+    {phones.map((phone) => (
+      <img class={`phone-${phone.name}`} src={phone.src} alt={phone.alt} width="480" height="1021" loading="lazy" decoding="async" />
+    ))}
+  </div>
+</section>
+
+<style>
+  .dtz-show { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr); gap: 32px; overflow: hidden; border-radius: 24px; background: #1b5452; color: #fbf7f2; scroll-margin-top: 104px; }
+  .dtz-show-copy { padding: 52px 0 48px 52px; }
+  :global([dir='rtl']) .dtz-show-copy { padding: 52px 52px 48px 0; }
+  .dtz-show-app { display: flex; align-items: center; gap: 16px; font-weight: 650; line-height: 1.35; }
+  .dtz-show-app img { flex: none; border-radius: 15px; box-shadow: 0 0 0 1px rgb(255 255 255 / .28), 0 8px 20px -8px rgb(0 0 0 / .5); }
+  h2 { margin-top: 26px; font-size: clamp(1.75rem, 2.9vw, 2.45rem); line-height: 1.15; font-weight: 700; letter-spacing: -.035em; text-wrap: balance; }
+  .dtz-show-text { margin-top: 16px; line-height: 1.65; color: #d9e6e1; max-width: 54ch; }
+  ul { display: grid; gap: 12px; margin-top: 24px; }
+  li { display: flex; gap: 12px; line-height: 1.5; font-weight: 550; }
+  li svg { flex: none; width: 20px; height: 20px; margin-top: 2px; color: #f4e5b8; }
+  .dtz-show-get { display: flex; align-items: center; gap: 24px; margin-top: 32px; }
+  .dtz-show-qr { flex: none; width: 132px; text-align: center; }
+  .dtz-show-qr > div { border-radius: 8px; overflow: hidden; background: #fff; }
+  .dtz-show-qr :global(svg) { display: block; width: 100%; height: auto; }
+  .dtz-show-qr p { margin-top: 8px; font-size: .8rem; line-height: 1.35; color: #d9e6e1; }
+  .dtz-show-actions { display: grid; justify-items: start; gap: 12px; }
+  .dtz-show-badge { display: block; border-radius: 9px; }
+  .dtz-show-badge img { display: block; height: 52px; width: auto; }
+  .dtz-show-guide { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 650; text-decoration: underline; text-decoration-color: #7fa9a1; text-underline-offset: 5px; }
+  .dtz-show-guide:hover { text-decoration-color: currentColor; }
+  .dtz-show a:focus-visible { outline: 3px solid #f4e5b8; outline-offset: 3px; }
+  .dtz-show-meta { margin-top: 18px; font-size: .85rem; line-height: 1.5; color: #c3d6d0; }
+
+  /* Three phones: the graded letter in front, the other two behind it, all running off the bottom edge. */
+  .dtz-show-phones { position: relative; min-height: 560px; }
+  .dtz-show-phones img { position: absolute; width: 45%; max-width: 262px; height: auto; border-radius: 13.5% / 6.4%; box-shadow: 0 30px 50px -18px rgb(3 25 24 / .6); }
+  .phone-brief { z-index: 2; top: 48px; left: 50%; transform: translateX(-50%); }
+  .phone-plan { top: 128px; left: 2%; }
+  .phone-sprechen { top: 128px; right: 2%; }
+
+  @media (max-width: 1000px) {
+    .dtz-show { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .dtz-show-copy, :global([dir='rtl']) .dtz-show-copy { padding: 40px 40px 0; }
+    .dtz-show-phones { min-height: 440px; max-width: 620px; width: 100%; margin-inline: auto; }
+  }
+  @media (max-width: 760px) {
+    .dtz-show { border-radius: 18px; scroll-margin-top: 88px; }
+    .dtz-show-copy, :global([dir='rtl']) .dtz-show-copy { padding: 26px 22px 0; }
+    .dtz-show-app img { width: 56px; height: 56px; }
+    h2 { margin-top: 20px; }
+    .dtz-show-qr { display: none; }
+    .dtz-show-get { margin-top: 24px; }
+    .dtz-show-meta { margin-top: 10px; }
+    .dtz-show-phones { min-height: 0; height: 88vw; max-height: 420px; }
+    .phone-brief { top: 28px; }
+    .phone-plan, .phone-sprechen { top: 72px; }
+  }
+</style>
