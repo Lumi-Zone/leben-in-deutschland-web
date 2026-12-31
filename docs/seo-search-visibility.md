@@ -2,6 +2,12 @@
 
 Bu değişiklikler mevcut Astro / GitHub Pages yayını içindir. Yeni alan adına veya farklı bir hosting hizmetine taşımayın; canonical adresler `https://lid-einbuergerung.de` üzerinde kalır.
 
+## 31 Aralık 2026 kalan beş dilde soru açıklamaları
+
+- Lehçe, Peştuca, Romence, İtalyanca ve İspanyolcada dil başına 460 yeni açıklama var. Site haritası artık 12 dilde toplam 5.520 soru adresi içeriyor.
+- Her dilde ana sayfa yerel sınav rehberine, katalog hem açıklamalı sorulara hem de iki dilli PDF sayfasına bağlantı veriyor. İndirme sayfaları 11 dilde mevcut.
+- Search Console’da `/(pl|ps|ro|it|es)/frage/[0-9]+/$` filtresiyle gösterim ve tıklamaları dil bazında izleyin. Yapay zekâ araçlarından gelen yönlendirmeleri Umami üzerinden karşılaştırın.
+
 ## 31 Aralık 2026 Rusça ve Ukraynaca soru açıklamaları
 
 - [Rusça katalog](https://lid-einbuergerung.de/ru/fragen/) ve [Ukraynaca katalog](https://lid-einbuergerung.de/ua/fragen/) 300 genel ve 160 eyalet sorusunu açıklıyor. İki dilde de 179 açıklama, BAMF kaynağının yanında ilgili mevzuata bağlantı veriyor.

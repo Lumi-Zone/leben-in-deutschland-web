@@ -14,12 +14,12 @@ export const searchCopy: Record<SupportedLang, SearchCopy> = {
   ar: { catalog: 'أسئلة الامتحان السياسي في ألمانيا مع الحل والشرح بالعربية', description: 'تدرّب على 300 سؤال عام و10 أسئلة لولايتك من اختبار التجنيس وLeben in Deutschland. اقرأ السؤال بالألمانية وترجمته وشرح الإجابة بالعربية مجانًا.', source: 'كتالوج الأسئلة الرسمي (BAMF)', independence: 'منصة تعليمية مستقلة وليست موقعًا تابعًا لـBAMF. الترجمات للمساعدة على التعلّم؛ يُجرى الامتحان بالألمانية.' },
   ua: { catalog: 'Leben in Deutschland — 300 запитань із поясненнями українською', description: 'Вивчайте 300 загальних запитань тесту на громадянство Німеччини та 10 запитань своєї землі. Німецький текст, переклад, відповіді й пояснення українською.', source: 'Офіційний каталог запитань (BAMF)', independence: 'Незалежний навчальний ресурс, не сайт BAMF. Переклади допомагають у навчанні; іспит проводиться німецькою.' },
   ru: { catalog: 'Leben in Deutschland — 300 вопросов с объяснениями на русском', description: 'Разберите 300 общих вопросов теста на гражданство Германии и 10 вопросов своей земли. Немецкий текст, перевод, ответы и объяснения на русском языке.', source: 'Официальный каталог вопросов (BAMF)', independence: 'Независимый учебный ресурс, не сайт BAMF. Переводы помогают в обучении; экзамен проводится на немецком.' },
-  pl: { catalog: 'Wszystkie 300 pytań testu na obywatelstwo', description: 'Ćwicz bezpłatnie 300 ogólnych pytań testu na obywatelstwo Niemiec z odpowiedziami i wybierz 10 pytań dla swojego kraju związkowego.', source: 'Oficjalny katalog pytań (BAMF)', independence: 'Niezależna platforma edukacyjna, nie strona BAMF. Tłumaczenia pomagają w nauce; egzamin odbywa się po niemiecku.' },
+  pl: { catalog: 'Leben in Deutschland po polsku – 300 pytań z wyjaśnieniami', description: 'Ćwicz za darmo 300 pytań ogólnych i 10 pytań o swój land. Tekst niemiecki, polskie tłumaczenie i wyjaśnienie każdej odpowiedzi.', source: 'Oficjalny katalog pytań (BAMF)', independence: 'Niezależna platforma edukacyjna, nie strona BAMF. Tłumaczenia pomagają w nauce; egzamin odbywa się po niemiecku.' },
   fa: { catalog: '۳۰۰ سؤال آزمون شهروندی آلمان با پاسخ تشریحی فارسی', description: '۳۰۰ سؤال عمومی و ۱۰ سؤال ایالت خود را برای آزمون تابعیت آلمان رایگان تمرین کنید. متن آلمانی، ترجمه و دلیل پاسخ درست را به فارسی و دری بخوانید.', source: 'فهرست رسمی سؤالات (BAMF)', independence: 'منبع آموزشی مستقل است و وب‌سایت BAMF نیست. ترجمه‌ها کمک‌آموزشی هستند؛ آزمون به زبان آلمانی برگزار می‌شود.' },
-  ps: { catalog: 'د آلمان د تابعیت ازموینې ټولې ۳۰۰ پوښتنې', description: 'د تابعیت ازموینې ۳۰۰ عمومي پوښتنې له ځوابونو سره وړیا تمرین کړئ او د خپل ایالت ۱۰ پوښتنې وټاکئ.', source: 'د پوښتنو رسمي لړلیک (BAMF)', independence: 'دا یوه خپلواکه زده‌کړیزه سرچینه ده، د BAMF وېب‌پاڼه نه ده. ژباړې د زده‌کړې مرسته ده؛ ازموینه په آلماني ژبه ده.' },
-  ro: { catalog: 'Toate cele 300 de întrebări pentru testul de cetățenie', description: 'Exersează gratuit cele 300 de întrebări generale pentru cetățenia germană cu răspunsuri și alege cele 10 întrebări pentru landul tău.', source: 'Catalogul oficial de întrebări (BAMF)', independence: 'Resursă de studiu independentă, nu un site BAMF. Traducerile ajută la învățare; examenul se desfășoară în germană.' },
-  it: { catalog: 'Tutte le 300 domande del test di cittadinanza', description: 'Esercitati gratis con le 300 domande generali del test di cittadinanza tedesca e le risposte. Scegli le 10 domande del tuo Land.', source: 'Catalogo ufficiale delle domande (BAMF)', independence: 'Risorsa didattica indipendente, non un sito BAMF. Le traduzioni aiutano lo studio; l’esame si svolge in tedesco.' },
-  es: { catalog: 'Las 300 preguntas del examen de ciudadanía', description: 'Practica gratis las 300 preguntas generales del examen de ciudadanía alemana con respuestas y elige las 10 preguntas de tu estado federado.', source: 'Catálogo oficial de preguntas (BAMF)', independence: 'Recurso educativo independiente, no es una web del BAMF. Las traducciones ayudan a estudiar; el examen se realiza en alemán.' },
+  ps: { catalog: 'Leben in Deutschland – ۳۰۰ پوښتنې له پښتو تشریح سره', description: '۳۰۰ عمومي او د خپل ایالت ۱۰ پوښتنې وړیا تمرین کړئ. د جرمني متن تر څنګ پښتو ژباړه او د سم ځواب دلیل ولولئ.', source: 'د پوښتنو رسمي لړلیک (BAMF)', independence: 'دا یوه خپلواکه زده‌کړیزه سرچینه ده، د BAMF وېب‌پاڼه نه ده. ژباړې د زده‌کړې مرسته ده؛ ازموینه په آلماني ژبه ده.' },
+  ro: { catalog: 'Leben in Deutschland – 300 de întrebări explicate în română', description: 'Exersează gratuit 300 de întrebări generale și 10 despre landul tău. Citește textul german, traducerea și explicațiile în română.', source: 'Catalogul oficial de întrebări (BAMF)', independence: 'Resursă de studiu independentă, nu un site BAMF. Traducerile ajută la învățare; examenul se desfășoară în germană.' },
+  it: { catalog: 'Leben in Deutschland – 300 domande spiegate in italiano', description: 'Studia gratis le 300 domande generali e le 10 del tuo Land. Leggi il testo tedesco, la traduzione e la spiegazione in italiano.', source: 'Catalogo ufficiale delle domande (BAMF)', independence: 'Risorsa didattica indipendente, non un sito BAMF. Le traduzioni aiutano lo studio; l’esame si svolge in tedesco.' },
+  es: { catalog: 'Leben in Deutschland – 300 preguntas explicadas en español', description: 'Practica gratis las 300 preguntas generales y las 10 de tu estado. Lee el texto alemán y consulta la traducción y la explicación en español.', source: 'Catálogo oficial de preguntas (BAMF)', independence: 'Recurso educativo independiente, no es una web del BAMF. Las traducciones ayudan a estudiar; el examen se realiza en alemán.' },
 };
 
 /** Home pages introduce preparation; catalogues focus on questions and answers. */
@@ -27,6 +27,26 @@ export const homeSearchCopy: Partial<Record<SupportedLang, { title: string; desc
   tr: {
     title: 'Leben in Deutschland testi Türkçe | Ücretsiz online hazırlık',
     description: 'Leben in Deutschland ve Almanya vatandaşlık testine Türkçe çeviriler, ücretsiz soru alıştırmaları ve deneme sınavıyla hazırlan. Gerçek sınav Almanca yapılır.',
+  },
+  pl: {
+    title: 'Leben in Deutschland po polsku – test na obywatelstwo Niemiec',
+    description: 'Przygotuj się do egzaminu po niemiecku. Skorzystaj z wyjaśnień po polsku, pobierz dwujęzyczny PDF i rozwiąż bezpłatny test próbny z 33 pytaniami.',
+  },
+  ro: {
+    title: 'Leben in Deutschland în română – test de cetățenie germană',
+    description: 'Pregătește-te pentru examenul în germană cu explicații în română. Descarcă PDF-ul bilingv și încearcă gratuit o simulare cu 33 de întrebări.',
+  },
+  it: {
+    title: 'Leben in Deutschland in italiano – test di cittadinanza',
+    description: 'Preparati all’esame in tedesco con le spiegazioni in italiano. Scarica il PDF bilingue e fai una simulazione gratuita di 33 domande.',
+  },
+  es: {
+    title: 'Leben in Deutschland en español – examen de nacionalidad',
+    description: 'Prepara el examen en alemán con explicaciones en español. Descarga el PDF bilingüe y haz un simulacro gratuito de 33 preguntas.',
+  },
+  ps: {
+    title: 'Leben in Deutschland په پښتو – د جرمني تابعیت ازموینه',
+    description: 'د جرمني ژبې ازموینې ته په پښتو تشریحاتو چمتو شئ. دوه ژبی PDF ډاونلوډ کړئ او د ۳۳ پوښتنو وړیا تمریني ازموینه وکړئ.',
   },
   ru: {
     title: 'Leben in Deutschland на русском | Подготовка к тесту',

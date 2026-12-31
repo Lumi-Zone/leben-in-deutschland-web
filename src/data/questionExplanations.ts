@@ -5,13 +5,18 @@ import tr from './questionContent/tr.json';
 import ar from './questionContent/ar.json';
 import ru from './questionContent/ru.json';
 import ua from './questionContent/ua.json';
+import pl from './questionContent/pl.json';
+import ro from './questionContent/ro.json';
+import it from './questionContent/it.json';
+import es from './questionContent/es.json';
+import ps from './questionContent/ps.json';
 import fa from './questionContent/fa.json';
 
 // Per-question explanations live in questionContent/<lang>.json, keyed by question id.
 // All languages provide summary and whyCorrect. Full versions also contain the
 // longer sections read by questionDeepDives.ts.
 type FullExplanationLanguage = 'de' | 'en' | 'tr';
-type ShortExplanationLanguage = 'ar' | 'fa' | 'ru' | 'ua';
+type ShortExplanationLanguage = keyof typeof localizedExplanations;
 export type ExplanationLanguage = FullExplanationLanguage | ShortExplanationLanguage;
 export interface LegalBasis { label: string; url: string }
 export interface QuestionContent {
@@ -34,9 +39,14 @@ export interface QuestionExplanation extends ExplanationText {
 export const questionContent: Record<FullExplanationLanguage, Record<string, QuestionContent | undefined>> = { de, en, tr };
 
 // Short explanations share the statutory references from the German catalogue.
-const localizedExplanations: Record<ShortExplanationLanguage, Record<string, ExplanationText | undefined>> = { ar, fa, ru, ua };
+const localizedExplanations = { ar, fa, ru, ua, pl, ps, ro, it, es } satisfies Record<string, Record<string, ExplanationText>>;
 
 const sourceName: Record<ExplanationLanguage, string> = {
+  pl: 'Oficjalny katalog pytań BAMF',
+  ro: 'Catalogul oficial de întrebări BAMF',
+  it: 'Catalogo ufficiale delle domande del BAMF',
+  es: 'Catálogo oficial de preguntas del BAMF',
+  ps: 'د BAMF د پوښتنو رسمي کتالوګ',
   ru: 'Официальный каталог вопросов BAMF',
   ua: 'Офіційний каталог запитань BAMF',
   de: 'Offizieller BAMF-Fragenkatalog',
@@ -47,6 +57,11 @@ const sourceName: Record<ExplanationLanguage, string> = {
 };
 
 export const explanationLabels: Record<ExplanationLanguage, { title: string; why: string; source: string; reviewed: string; legalBasis?: string; fallback: string }> = {
+  pl: { legalBasis: 'Podstawa prawna', title: 'Krótkie wyjaśnienie', why: 'Dlaczego ta odpowiedź jest prawidłowa?', source: 'Źródło', reviewed: 'Data weryfikacji', fallback: '' },
+  ro: { legalBasis: 'Temei legal', title: 'Explicație pe scurt', why: 'De ce este corect acest răspuns?', source: 'Sursă', reviewed: 'Data verificării', fallback: '' },
+  it: { legalBasis: 'Base giuridica', title: 'Spiegazione breve', why: 'Perché questa risposta è corretta?', source: 'Fonte', reviewed: 'Data di verifica', fallback: '' },
+  es: { legalBasis: 'Fundamento jurídico', title: 'Explicación breve', why: '¿Por qué es correcta esta respuesta?', source: 'Fuente', reviewed: 'Fecha de revisión', fallback: '' },
+  ps: { legalBasis: 'قانوني بنسټ', title: 'لنډه تشریح', why: 'ولې دا ځواب سم دی؟', source: 'سرچینه', reviewed: 'د کتنې نېټه', fallback: '' },
   ru: { legalBasis: 'Правовое основание', title: 'Краткое объяснение', why: 'Почему этот ответ верный?', source: 'Источник', reviewed: 'Дата проверки', fallback: '' },
   ua: { legalBasis: 'Правова підстава', title: 'Коротке пояснення', why: 'Чому ця відповідь правильна?', source: 'Джерело', reviewed: 'Дата перевірки', fallback: '' },
   de: { title: 'Kurz erklärt', why: 'Warum ist das richtig?', source: 'Quelle', reviewed: 'Geprüft', fallback: '' },
@@ -56,16 +71,21 @@ export const explanationLabels: Record<ExplanationLanguage, { title: string; why
   fa: { legalBasis: 'مبنای قانونی', title: 'توضیح کوتاه', why: 'چرا این پاسخ درست است؟', source: 'منبع', reviewed: 'تاریخ بررسی', fallback: '' },
 };
 
+function hasShortExplanations(lang: string): lang is ShortExplanationLanguage {
+  return Object.prototype.hasOwnProperty.call(localizedExplanations, lang);
+}
+
 export function getQuestionExplanation(id: number, lang: string): QuestionExplanation | undefined {
-  if (lang === 'ar' || lang === 'fa' || lang === 'ru' || lang === 'ua') {
-    const content = localizedExplanations[lang][id];
+  if (hasShortExplanations(lang)) {
+    const entries: Record<string, ExplanationText | undefined> = localizedExplanations[lang];
+    const content = entries[id];
     if (!content) return undefined;
     return {
       ...content,
       language: lang,
       sourceName: sourceName[lang],
       sourceUrl: BAMF_QUESTION_CATALOG,
-      reviewedAt: lang === 'ru' || lang === 'ua' ? '2026-12-31' : id <= 20 ? '2026-10-16' : '2026-12-21',
+      reviewedAt: lang === 'ar' || lang === 'fa' ? (id <= 20 ? '2026-10-16' : '2026-12-21') : '2026-12-31',
       isFallback: false,
     };
   }

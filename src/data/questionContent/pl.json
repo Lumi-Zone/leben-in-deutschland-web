@@ -1,0 +1,1842 @@
+{
+  "1": {
+    "summary": "Prawa podstawowe · Meinungsfreiheit",
+    "whyCorrect": "Wolność słowa chroni także publiczną krytykę rządu."
+  },
+  "2": {
+    "summary": "Prawa podstawowe · Religionsunterricht",
+    "whyCorrect": "Do 14. urodzin rodzice decydują o udziale dziecka w lekcjach religii. Potem decyduje ono samo."
+  },
+  "3": {
+    "summary": "Zasady konstytucyjne · Rechtsstaat",
+    "whyCorrect": "Prawo wiąże zarówno mieszkańców, jak i władze państwa."
+  },
+  "4": {
+    "summary": "Prawa podstawowe · Grundrecht",
+    "whyCorrect": "Artykuł 5 chroni prawo do wyrażania własnych poglądów."
+  },
+  "5": {
+    "summary": "Wybory i udział obywateli · Freie Wahlen",
+    "whyCorrect": "Wyborca sam podejmuje decyzję, bez nacisku i obawy przed karą."
+  },
+  "6": {
+    "summary": "Zasady konstytucyjne · Grundgesetz",
+    "whyCorrect": "Tak brzmi oficjalna nazwa niemieckiej konstytucji od 1949 roku."
+  },
+  "7": {
+    "summary": "Prawa podstawowe · Glaubensfreiheit",
+    "whyCorrect": "Artykuł 4 chroni wolność wiary i sumienia, także prawo do niewyznawania religii."
+  },
+  "8": {
+    "summary": "Prawa podstawowe · Gleichheit",
+    "whyCorrect": "Równość wobec prawa nie oznacza równego majątku."
+  },
+  "9": {
+    "summary": "Prawa podstawowe · Asyl",
+    "whyCorrect": "Azyl służy ochronie cudzoziemców prześladowanych z powodów politycznych."
+  },
+  "10": {
+    "summary": "Prawa podstawowe · Geldstrafe",
+    "whyCorrect": "Sąd może nałożyć grzywnę, jeśli przewiduje ją ustawa."
+  },
+  "11": {
+    "summary": "Zasady konstytucyjne · Verfassung",
+    "whyCorrect": "Słowo Grundgesetz oznacza ustawę zasadniczą. W Niemczech pełni ona funkcję konstytucji."
+  },
+  "12": {
+    "summary": "Prawa podstawowe · Pressefreiheit",
+    "whyCorrect": "Wolność prasy jest prawem podstawowym. Partia nie może jej znieść zwykłą uchwałą."
+  },
+  "13": {
+    "summary": "Organy konstytucyjne · Opposition",
+    "whyCorrect": "Opozycję tworzą posłowie spoza partii rządzących. Kontrolują pracę rządu."
+  },
+  "14": {
+    "summary": "Prawa podstawowe · Meinung im Internet",
+    "whyCorrect": "Wolność słowa obejmuje także publikowanie opinii w sieci."
+  },
+  "15": {
+    "summary": "Prawa podstawowe · Zwangsarbeit",
+    "whyCorrect": "Artykuł 12 zakazuje pracy przymusowej z bardzo wąskimi wyjątkami."
+  },
+  "16": {
+    "summary": "Prawa podstawowe · Persönliche Ehre",
+    "whyCorrect": "Fałszywe twierdzenia o konkretnej osobie mogą naruszać jej dobre imię."
+  },
+  "17": {
+    "summary": "Prawa podstawowe · Gleichbehandlung",
+    "whyCorrect": "Państwo nie może bez uzasadnienia traktować obywateli nierówno."
+  },
+  "18": {
+    "summary": "Prawa podstawowe · Menschenwürde",
+    "whyCorrect": "Artykuł 1 nakazuje władzom szanować i chronić godność każdego człowieka."
+  },
+  "19": {
+    "summary": "Prawa podstawowe · Freizügigkeit",
+    "whyCorrect": "Chodzi o wybór miejsca zamieszkania, na przykład przeprowadzkę z Bonn do Berlina."
+  },
+  "20": {
+    "summary": "Organy konstytucyjne · Verfassungswidrig",
+    "whyCorrect": "Dążenie do dyktatury godzi w demokratyczny porządek konstytucyjny."
+  },
+  "21": {
+    "summary": "Symbole państwowe · Bundeswappen",
+    "whyCorrect": "Na rysunku 1 czarny orzeł ma czerwony dziób i szpony na złotym tle."
+  },
+  "22": {
+    "summary": "Zasady konstytucyjne · Republik",
+    "whyCorrect": "Głowa państwa jest wybierana na określony czas. Urzędu się nie dziedziczy."
+  },
+  "23": {
+    "summary": "Zabezpieczenie społeczne · Erwerbstätige",
+    "whyCorrect": "Większość pracujących otrzymuje wynagrodzenie od pracodawcy, np. firmy lub urzędu."
+  },
+  "24": {
+    "summary": "Federalizm · Bundesländer",
+    "whyCorrect": "Do 13 krajów terytorialnych dochodzą trzy miasta na prawach kraju związkowego."
+  },
+  "25": {
+    "summary": "Federalizm · Elsass-Lothringen",
+    "whyCorrect": "Alzacja i Lotaryngia leżą dziś we Francji."
+  },
+  "26": {
+    "summary": "Zasady konstytucyjne · Artikel 20",
+    "whyCorrect": "Konstytucja łączy demokrację, zasadę państwa socjalnego i federalizm."
+  },
+  "27": {
+    "summary": "Zasady konstytucyjne · Bundesstaat",
+    "whyCorrect": "Federacja i kraje związkowe dzielą się kompetencjami."
+  },
+  "28": {
+    "summary": "Organy konstytucyjne · Bundestagswahl",
+    "whyCorrect": "Uprawnieni obywatele wybierają bezpośrednio posłów do Bundestagu."
+  },
+  "29": {
+    "summary": "Symbole państwowe · Bundesadler",
+    "whyCorrect": "Słowo Adler oznacza orła. Na godle ma rozpostarte skrzydła."
+  },
+  "30": {
+    "summary": "Zasady konstytucyjne · Pressezensur",
+    "whyCorrect": "Wolna prasa publikuje teksty bez uprzedniej zgody władz."
+  },
+  "31": {
+    "summary": "Organy konstytucyjne · Koalition",
+    "whyCorrect": "Partie uzgadniają program, aby wspólnie utworzyć rząd."
+  },
+  "32": {
+    "summary": "Zasady konstytucyjne · Presse",
+    "whyCorrect": "Media kontrolują władzę, ale nie są jedną z jej trzech gałęzi."
+  },
+  "33": {
+    "summary": "Różnorodność religijna · Religionsgemeinschaften",
+    "whyCorrect": "Nie ma kościoła państwowego. Wspólnoty religijne same prowadzą swoje sprawy w granicach prawa."
+  },
+  "34": {
+    "summary": "Zasady konstytucyjne · Monarchie",
+    "whyCorrect": "Na czele Niemiec stoi wybierany prezydent, a nie dziedziczny monarcha."
+  },
+  "35": {
+    "summary": "Zabezpieczenie społeczne · Sozialabgaben",
+    "whyCorrect": "Składki z wynagrodzeń finansują między innymi ubezpieczenie emerytalne."
+  },
+  "36": {
+    "summary": "Zabezpieczenie społeczne · Krankenversicherung",
+    "whyCorrect": "Ubezpieczenie zdrowotne pokrywa koszty leczenia i zmniejsza ryzyko finansowe choroby."
+  },
+  "37": {
+    "summary": "Federalizm · Ministerpräsident",
+    "whyCorrect": "Tak nazywa się szef rządu w większości landów. Miasta-landy mają inne tytuły."
+  },
+  "38": {
+    "summary": "Federalizm · Föderalismus",
+    "whyCorrect": "Niemcy to jedno państwo, w którym landy mają własne parlamenty i prawo stanowienia ustaw."
+  },
+  "39": {
+    "summary": "Federalizm · Landesregierung",
+    "whyCorrect": "Każdy land ma własną władzę wykonawczą odpowiedzialną za sprawy regionalne."
+  },
+  "40": {
+    "summary": "Symbole państwowe · Nationalhymne",
+    "whyCorrect": "Hymnem jest trzecia zwrotka „Pieśni Niemców”. Zaczyna się od trzech wartości."
+  },
+  "41": {
+    "summary": "Zasady konstytucyjne · Parteienvielfalt",
+    "whyCorrect": "Różne partie reprezentują różne poglądy obywateli."
+  },
+  "42": {
+    "summary": "Organy konstytucyjne · Gesetzgebung",
+    "whyCorrect": "Bundestag uchwala ustawy federalne z udziałem Bundesratu."
+  },
+  "43": {
+    "summary": "Organy konstytucyjne · Parteiverbot",
+    "whyCorrect": "O zakazie partii zwalczającej porządek demokratyczny orzeka Federalny Trybunał Konstytucyjny."
+  },
+  "44": {
+    "summary": "Organy konstytucyjne · Bundespräsident",
+    "whyCorrect": "Prezydenta wybiera Zgromadzenie Federalne. Obywatele nie głosują bezpośrednio."
+  },
+  "45": {
+    "summary": "Zabezpieczenie społeczne · Pflegeversicherung",
+    "whyCorrect": "Ubezpieczenie społeczne obejmuje też pomoc w kosztach długotrwałej opieki."
+  },
+  "46": {
+    "summary": "Zadania państwa · Infrastruktur",
+    "whyCorrect": "Budowa dróg i szkół zapewnia dostęp do transportu i edukacji."
+  },
+  "47": {
+    "summary": "Zadania państwa · Urlaubsreisen",
+    "whyCorrect": "Prawo do urlopu nie oznacza wyjazdu na koszt państwa."
+  },
+  "48": {
+    "summary": "Organy konstytucyjne · Bürgerversammlung",
+    "whyCorrect": "Zebranie mieszkańców służy rozmowie o lokalnych sprawach. Nie jest organem federacji."
+  },
+  "49": {
+    "summary": "Federalizm · Schulpolitik",
+    "whyCorrect": "Każdy land ustala programy nauczania, dlatego mogą się one różnić."
+  },
+  "50": {
+    "summary": "Historia po 1945 roku · Soziale Marktwirtschaft",
+    "whyCorrect": "Konkurencję rynkową uzupełnia ochrona socjalna, np. ubezpieczenie na wypadek bezrobocia."
+  },
+  "51": {
+    "summary": "Zasady konstytucyjne · Willkür",
+    "whyCorrect": "Pozbawienie wolności wymaga podstawy prawnej. Prywatna ochrona nie może działać dowolnie."
+  },
+  "52": {
+    "summary": "Zasady konstytucyjne · Volkssouveränität",
+    "whyCorrect": "Źródłem władzy jest naród. W wyborach powierza ją przedstawicielom."
+  },
+  "53": {
+    "summary": "Zasady konstytucyjne · Rechtsstaat",
+    "whyCorrect": "Także urząd musi przestrzegać prawa. Jego decyzję można zaskarżyć."
+  },
+  "54": {
+    "summary": "Zasady konstytucyjne · Gewaltenteilung",
+    "whyCorrect": "Dyrektywa to polecenie. Trzy władze to ustawodawcza, wykonawcza i sądownicza."
+  },
+  "55": {
+    "summary": "Organy konstytucyjne · Reichstag",
+    "whyCorrect": "Szklana kopuła wyróżnia berliński budynek, w którym obraduje Bundestag."
+  },
+  "56": {
+    "summary": "Samorząd lokalny · Ordnungsamt",
+    "whyCorrect": "Ten urząd gminy pilnuje m.in. przestrzegania zasad parkowania."
+  },
+  "57": {
+    "summary": "Organy konstytucyjne · Bundestagspräsident",
+    "whyCorrect": "Tradycyjnie kandydata zgłasza największa frakcja. Głosują posłowie."
+  },
+  "58": {
+    "summary": "Organy konstytucyjne · Ernennung",
+    "whyCorrect": "Kanclerz proponuje ministrów, a prezydent ich powołuje."
+  },
+  "59": {
+    "summary": "Partie polityczne · Jüdische Gemeinde",
+    "whyCorrect": "Dokument z 321 roku potwierdza obecność Żydów w Kolonii już około 1700 lat temu."
+  },
+  "60": {
+    "summary": "Zasady konstytucyjne · Legislative",
+    "whyCorrect": "Bundestag i Bundesrat uczestniczą w tworzeniu prawa. To funkcja ustawodawcza."
+  },
+  "61": {
+    "summary": "Zasady konstytucyjne · Volk",
+    "whyCorrect": "Mandat parlamentu pochodzi od obywateli, którzy go wybierają."
+  },
+  "62": {
+    "summary": "Wybory i udział obywateli · Landtagswahl",
+    "whyCorrect": "Landtag to parlament landu, a Wahl oznacza wybory."
+  },
+  "63": {
+    "summary": "Zasady konstytucyjne · Exekutive",
+    "whyCorrect": "Sądy rozstrzygają spory niezależnie od władzy wykonawczej."
+  },
+  "64": {
+    "summary": "Federalizm · Bund, Länder, Kommunen",
+    "whyCorrect": "To kolejno poziom federalny, regionalny i lokalny."
+  },
+  "65": {
+    "summary": "Organy konstytucyjne · Bundeskabinett",
+    "whyCorrect": "Bundestag wybiera kanclerza. To kanclerz proponuje skład gabinetu."
+  },
+  "66": {
+    "summary": "Symbole państwowe · Berlin und München",
+    "whyCorrect": "Gminy żydowskie w tych dwóch miastach należą do największych pod względem liczby członków."
+  },
+  "67": {
+    "summary": "Federalizm · Bildung",
+    "whyCorrect": "Za organizację szkół odpowiadają ministerstwa edukacji poszczególnych landów."
+  },
+  "68": {
+    "summary": "Zadania państwa · Schulaufsicht",
+    "whyCorrect": "Artykuł 7 powierza państwu nadzór nad całym szkolnictwem."
+  },
+  "69": {
+    "summary": "Samorząd lokalny · Gemeinde",
+    "whyCorrect": "Gmina to szczebel najbliższy mieszkańcom. Zajmuje się sprawami lokalnymi."
+  },
+  "70": {
+    "summary": "Organy konstytucyjne · Kanzlerwahl",
+    "whyCorrect": "Prezydent proponuje kandydata Bundestagowi i po wyborze wręcza mu akt powołania."
+  },
+  "71": {
+    "summary": "Organy konstytucyjne · Bundeskanzleramt",
+    "whyCorrect": "W Berlinie znajdują się zarówno urząd kanclerski, jak i Bundestag."
+  },
+  "72": {
+    "summary": "Organy konstytucyjne · Bundeskanzler",
+    "whyCorrect": "6 maja 2025 roku Bundestag wybrał Friedricha Merza na kanclerza."
+  },
+  "73": {
+    "summary": "Partie polityczne · Fraktionen",
+    "whyCorrect": "Po wyborach w 2025 roku najwięcej mandatów zdobyła wspólna frakcja CDU/CSU, a drugie miejsce zajęła AfD."
+  },
+  "74": {
+    "summary": "Organy konstytucyjne · Bundestag",
+    "whyCorrect": "Bundestag reprezentuje cały kraj, a Landtag jeden land."
+  },
+  "75": {
+    "summary": "Organy konstytucyjne · Staatsoberhaupt",
+    "whyCorrect": "W 2022 roku Frank-Walter Steinmeier został wybrany na drugą kadencję prezydencką."
+  },
+  "76": {
+    "summary": "Partie polityczne · CDU",
+    "whyCorrect": "W nazwie Christlich Demokratische Union ostatnie słowo oznacza unię."
+  },
+  "77": {
+    "summary": "Zadania państwa · Bundeswehr",
+    "whyCorrect": "To siły zbrojne Niemiec. Ich głównym zadaniem jest obrona kraju."
+  },
+  "78": {
+    "summary": "Partie polityczne · SPD",
+    "whyCorrect": "W nazwie Sozialdemokratische Partei Deutschlands litera D odnosi się do Niemiec."
+  },
+  "79": {
+    "summary": "Partie polityczne · FDP",
+    "whyCorrect": "W nazwie Freie Demokratische Partei słowo Freie oznacza „wolna”."
+  },
+  "80": {
+    "summary": "Organy konstytucyjne · Bundesverfassungsgericht",
+    "whyCorrect": "Trybunał interpretuje konstytucję i bada zgodność ustaw z jej przepisami."
+  },
+  "81": {
+    "summary": "Organy konstytucyjne · Kanzlerwahl",
+    "whyCorrect": "Obywatele wybierają posłów, a posłowie wybierają kanclerza."
+  },
+  "82": {
+    "summary": "Organy konstytucyjne · Kabinett",
+    "whyCorrect": "Kanclerz kieruje rządem i wyznacza główne kierunki polityki."
+  },
+  "83": {
+    "summary": "Organy konstytucyjne · Artikel 63",
+    "whyCorrect": "Bundestag wybiera kanclerza, a prezydent formalnie go powołuje."
+  },
+  "84": {
+    "summary": "Organy konstytucyjne · Repräsentation",
+    "whyCorrect": "Podczas wizyt państwowych prezydent występuje w imieniu Niemiec."
+  },
+  "85": {
+    "summary": "Organy konstytucyjne · Bundesrat",
+    "whyCorrect": "Każdy rząd krajowy deleguje do Bundesratu swoich członków."
+  },
+  "86": {
+    "summary": "Organy konstytucyjne · Bundesversammlung",
+    "whyCorrect": "Prezydenta wybierają posłowie Bundestagu i taka sama liczba delegatów landów."
+  },
+  "87": {
+    "summary": "Organy konstytucyjne · Staatsoberhaupt",
+    "whyCorrect": "Prezydent jest głową państwa, kanclerz szefem rządu."
+  },
+  "88": {
+    "summary": "Organy konstytucyjne · Opposition",
+    "whyCorrect": "Posłowie opozycji kontrolują rząd, zadając ministrom pytania."
+  },
+  "89": {
+    "summary": "Organy konstytucyjne · Fraktion",
+    "whyCorrect": "Posłowie jednej partii tworzą grupę do wspólnej pracy w parlamencie."
+  },
+  "90": {
+    "summary": "Organy konstytucyjne · Mitwirkung der Länder",
+    "whyCorrect": "Poprzez Bundesrat landy wpływają na treść ustaw federalnych."
+  },
+  "91": {
+    "summary": "Organy konstytucyjne · Mehrheitswechsel",
+    "whyCorrect": "Nowy rząd landu może głosować inaczej w Bundesracie i zmienić układ większości."
+  },
+  "92": {
+    "summary": "Partie polityczne · CSU",
+    "whyCorrect": "W nazwie Christlich-Soziale Union litera S oznacza „społeczna”."
+  },
+  "93": {
+    "summary": "Wybory i udział obywateli · Zweitstimme",
+    "whyCorrect": "Drugi głos oddaje się na listę partii. Od udziału tych głosów zależy liczba jej mandatów."
+  },
+  "94": {
+    "summary": "Wybory i udział obywateli · Wahlalter",
+    "whyCorrect": "W dniu wyborów do Bundestagu trzeba mieć ukończone 18 lat."
+  },
+  "95": {
+    "summary": "Obowiązki · Schulpflicht",
+    "whyCorrect": "Dzieci w wieku szkolnym mają obowiązek chodzić do szkoły."
+  },
+  "96": {
+    "summary": "Obowiązki · Holocaustleugnung",
+    "whyCorrect": "Za publiczne negowanie Holokaustu mogące zakłócić pokój publiczny grozi grzywna lub do pięciu lat więzienia."
+  },
+  "97": {
+    "summary": "Zabezpieczenie społeczne · Sozialversicherung",
+    "whyCorrect": "Pracodawca zwykle odprowadza obowiązkowe składki wraz z wypłatą pensji."
+  },
+  "98": {
+    "summary": "Organy konstytucyjne · Fraktionswechsel",
+    "whyCorrect": "Poseł zachowuje mandat przy zmianie frakcji. Koalicja może stracić większość."
+  },
+  "99": {
+    "summary": "Zabezpieczenie społeczne · Beiträge",
+    "whyCorrect": "Większość składek dzielą między siebie pracownik i pracodawca."
+  },
+  "100": {
+    "summary": "Zabezpieczenie społeczne · Lebensversicherung",
+    "whyCorrect": "Polisa na życie to zwykle prywatna umowa poza systemem obowiązkowym."
+  },
+  "101": {
+    "summary": "Prawa podstawowe · Gewerkschaften",
+    "whyCorrect": "Związki zawodowe negocjują płace w imieniu pracowników."
+  },
+  "102": {
+    "summary": "Prawo w życiu codziennym · Bundesverdienstkreuz",
+    "whyCorrect": "To odznaczenie za szczególne zasługi dla społeczeństwa, także w kulturze."
+  },
+  "103": {
+    "summary": "Partie polityczne · Ampelkoalition",
+    "whyCorrect": "Kolory sygnalizacji odpowiadają partiom SPD (czerwony), FDP (żółty) i Zielonym."
+  },
+  "104": {
+    "summary": "Prawo w życiu codziennym · Kündigungsschutz",
+    "whyCorrect": "Ciąża pracownicy nie może być powodem jej zwolnienia."
+  },
+  "105": {
+    "summary": "Obowiązki · Auszählung",
+    "whyCorrect": "Po zamknięciu lokalu komisja otwiera urnę i liczy głosy."
+  },
+  "106": {
+    "summary": "Obowiązki · Wahlhelfer",
+    "whyCorrect": "Wolontariusze ustalają wynik w lokalu, sprawdzając i licząc karty."
+  },
+  "107": {
+    "summary": "Wybory i udział obywateli · Wahlperiode",
+    "whyCorrect": "Artykuł 39 przewiduje czteroletnią kadencję Bundestagu."
+  },
+  "108": {
+    "summary": "Wybory i udział obywateli · Wahlberechtigung",
+    "whyCorrect": "W wyborach federalnych liczą się obywatelstwo niemieckie i ukończone 18 lat."
+  },
+  "109": {
+    "summary": "Wybory i udział obywateli · Bundestagswahlen",
+    "whyCorrect": "Zwykły odstęp to cztery lata. Wybory przedterminowe są wyjątkiem."
+  },
+  "110": {
+    "summary": "Wybory i udział obywateli · Amtszeit",
+    "whyCorrect": "Bundestag wybiera się na cztery lata, prezydenta na pięć."
+  },
+  "111": {
+    "summary": "Wybory i udział obywateli · Israel",
+    "whyCorrect": "Zakaz dotyczy publicznego wzywania do zniszczenia Izraela. Krytyka rządu to inna sprawa."
+  },
+  "112": {
+    "summary": "Wybory i udział obywateli · Wahlgeheimnis",
+    "whyCorrect": "Kabina wyborcza pozwala zaznaczyć głos bez świadków."
+  },
+  "113": {
+    "summary": "Wybory i udział obywateli · Stimmenmehrheit",
+    "whyCorrect": "Pierwsze miejsce zajmuje partia z największą liczbą głosów, nawet poniżej 50%."
+  },
+  "114": {
+    "summary": "Wybory i udział obywateli · Wahlrecht",
+    "whyCorrect": "Udział w wyborach jest dobrowolny. Wyborca może nie głosować."
+  },
+  "115": {
+    "summary": "Wybory i udział obywateli · Aktives Wahlrecht",
+    "whyCorrect": "Czynne prawo pozwala głosować, bierne pozwala kandydować."
+  },
+  "116": {
+    "summary": "Wybory i udział obywateli · Wählen",
+    "whyCorrect": "Oddając własny głos, korzystasz z czynnego prawa wyborczego."
+  },
+  "117": {
+    "summary": "Wybory i udział obywateli · Fünfprozenthürde",
+    "whyCorrect": "Zwykły próg to 5% drugich głosów w skali kraju. Istnieją wyjątki."
+  },
+  "118": {
+    "summary": "Wybory i udział obywateli · Makkabi",
+    "whyCorrect": "Kluby mają żydowskie korzenie i przyjmują osoby każdego wyznania i pochodzenia."
+  },
+  "119": {
+    "summary": "Wybory i udział obywateli · Wahlfreiheit",
+    "whyCorrect": "Samodzielnie decydujesz, czy głosować i na kogo."
+  },
+  "120": {
+    "summary": "Wybory i udział obywateli · Wahlsystem",
+    "whyCorrect": "Pierwszy głos wskazuje kandydata z okręgu, drugi decyduje o proporcjach mandatów partii."
+  },
+  "121": {
+    "summary": "Wybory i udział obywateli · Hürde",
+    "whyCorrect": "Słowo Hürde oznacza przeszkodę, tutaj próg 5% głosów."
+  },
+  "122": {
+    "summary": "Wybory i udział obywateli · Wahlgrundsätze",
+    "whyCorrect": "Głosujesz bez nacisku, każdy głos ma równą wagę, wybór jest tajny."
+  },
+  "123": {
+    "summary": "Wybory i udział obywateli · Mindestanteil",
+    "whyCorrect": "Próg określa, jaki odsetek głosów zwykle pozwala uczestniczyć w podziale mandatów."
+  },
+  "124": {
+    "summary": "Wybory i udział obywateli · Bundestagswahl",
+    "whyCorrect": "Nazwa wyborów wskazuje, że chodzi o parlament całych Niemiec."
+  },
+  "125": {
+    "summary": "Wybory i udział obywateli · Regierungswechsel",
+    "whyCorrect": "Regularne wybory pozwalają pokojowo zmienić większość i rząd."
+  },
+  "126": {
+    "summary": "Wybory i udział obywateli · Wahlbenachrichtigung",
+    "whyCorrect": "Gmina zawiadamia wyborcę o terminie i miejscu głosowania."
+  },
+  "127": {
+    "summary": "Wybory i udział obywateli · Regierungsbildung",
+    "whyCorrect": "Przy wielu małych partiach trudniej utworzyć stabilną większość."
+  },
+  "128": {
+    "summary": "Wybory i udział obywateli · Abgeordnete",
+    "whyCorrect": "Tak nazywa się wybranych przez obywateli członków parlamentu."
+  },
+  "129": {
+    "summary": "Organy konstytucyjne · Direktwahl",
+    "whyCorrect": "Obywatele wybierają Bundestag. Do Bundesratu delegują rządy landów."
+  },
+  "130": {
+    "summary": "Wybory i udział obywateli · Stimmzettel",
+    "whyCorrect": "Na karcie 1 w każdej kolumnie jest dokładnie jeden krzyżyk."
+  },
+  "131": {
+    "summary": "Samorząd lokalny · Bürgermeister",
+    "whyCorrect": "Burmistrz stoi na czele gminy i reprezentuje ją na zewnątrz."
+  },
+  "132": {
+    "summary": "Wybory i udział obywateli · Ehrenamt",
+    "whyCorrect": "Przykładem jest dobrowolna, bezpłatna pomoc w klubie sportowym."
+  },
+  "133": {
+    "summary": "Wybory i udział obywateli · Briefwahl",
+    "whyCorrect": "Można wcześniej zamówić kartę i odesłać ją pocztą."
+  },
+  "134": {
+    "summary": "Wybory i udział obywateli · Bürgerinitiative",
+    "whyCorrect": "Mieszkańcy mogą wspólnie zabiegać o zachowanie linii autobusowej."
+  },
+  "135": {
+    "summary": "Prawa podstawowe · Arbeitnehmer",
+    "whyCorrect": "W negocjacjach z pracodawcą związek reprezentuje zatrudnionych."
+  },
+  "136": {
+    "summary": "Prawo w życiu codziennym · Kündigung",
+    "whyCorrect": "Spór o zasadność zwolnienia wynika ze stosunku pracy i trafia do sądu pracy."
+  },
+  "137": {
+    "summary": "Prawo w życiu codziennym · Arbeitsgericht",
+    "whyCorrect": "Sąd pracy rozstrzyga też spory o niewypłacone wynagrodzenie."
+  },
+  "138": {
+    "summary": "Prawo w życiu codziennym · Kündigungsschutzklage",
+    "whyCorrect": "Taki pozew pozwala sądowi zbadać skuteczność wypowiedzenia."
+  },
+  "139": {
+    "summary": "Prawo w życiu codziennym · Anklage",
+    "whyCorrect": "Po dopuszczeniu oskarżenia sąd bada dowody w procesie karnym."
+  },
+  "140": {
+    "summary": "Prawo w życiu codziennym · Schöffen",
+    "whyCorrect": "Ławnicy razem z sędziami zawodowymi decydują o winie i karze."
+  },
+  "141": {
+    "summary": "Prawo w życiu codziennym · Rechtsanwalt",
+    "whyCorrect": "Adwokat udziela porad prawnych i reprezentuje klienta przed sądem."
+  },
+  "142": {
+    "summary": "Prawo w życiu codziennym · Urteil",
+    "whyCorrect": "Sędzia ocenia dowody i wydaje wyrok na podstawie prawa."
+  },
+  "143": {
+    "summary": "Zasady konstytucyjne · Judikative",
+    "whyCorrect": "To niemieckie określenie władzy sądowniczej, do której należą sędziowie."
+  },
+  "144": {
+    "summary": "Zasady konstytucyjne · Rechtsprechende Gewalt",
+    "whyCorrect": "Chodzi o uprawnienie sądów do rozstrzygania sporów prawnych."
+  },
+  "145": {
+    "summary": "Zasady konstytucyjne · Gewaltenteilung",
+    "whyCorrect": "Parlament uchwala ustawy. Sędzia niezależnie stosuje je w konkretnej sprawie."
+  },
+  "146": {
+    "summary": "Prawo w życiu codziennym · Prozess",
+    "whyCorrect": "W języku prawnym to postępowanie przed sądem."
+  },
+  "147": {
+    "summary": "Zasady konstytucyjne · Recht sprechen",
+    "whyCorrect": "Zwrot oznacza sprawowanie wymiaru sprawiedliwości, np. wydawanie wyroków."
+  },
+  "148": {
+    "summary": "Zasady konstytucyjne · Polizei",
+    "whyCorrect": "Policja pilnuje przestrzegania prawa i reaguje na naruszenia."
+  },
+  "149": {
+    "summary": "Prawo w życiu codziennym · Antisemitismus",
+    "whyCorrect": "Negowanie Holokaustu fałszuje historię zagłady europejskich Żydów i znieważa pamięć ofiar."
+  },
+  "150": {
+    "summary": "Prawo w życiu codziennym · Ehrenamtlicher Richter",
+    "whyCorrect": "Ławnik nie wykonuje zawodu sędziego, ale współdecyduje o wyroku."
+  },
+  "151": {
+    "summary": "Historia po 1945 roku · Berliner Mauer",
+    "whyCorrect": "Władze NRD zamknęły granicę, by powstrzymać ucieczki na Zachód."
+  },
+  "152": {
+    "summary": "Nazizm i jego skutki · NS-Herrschaft",
+    "whyCorrect": "Rządy nazistów trwały od dojścia Hitlera do władzy w 1933 roku do kapitulacji w 1945 roku."
+  },
+  "153": {
+    "summary": "Nazizm i jego skutki · 8. Mai 1945",
+    "whyCorrect": "Tego dnia weszła w życie kapitulacja Niemiec i skończyła się wojna w Europie."
+  },
+  "154": {
+    "summary": "Nazizm i jego skutki · Kriegsende",
+    "whyCorrect": "Niemcy skapitulowały w maju, a Japonia we wrześniu 1945 roku."
+  },
+  "155": {
+    "summary": "Nazizm i jego skutki · Nationalsozialismus",
+    "whyCorrect": "Dyktatura trwała od 1933 do 1945 roku. Wojna zaczęła się później, w 1939 roku."
+  },
+  "156": {
+    "summary": "Nazizm i jego skutki · Reichskanzler",
+    "whyCorrect": "30 stycznia 1933 roku prezydent Hindenburg mianował Hitlera kanclerzem."
+  },
+  "157": {
+    "summary": "Nazizm i jego skutki · Diktatur",
+    "whyCorrect": "W 1933 roku naziści ograniczyli prawa podstawowe i zlikwidowali opozycję."
+  },
+  "158": {
+    "summary": "Nazizm i jego skutki · Drittes Reich",
+    "whyCorrect": "Tak określano dyktaturę, w której Hitler skupił władzę w swoich rękach."
+  },
+  "159": {
+    "summary": "Nazizm i jego skutki · Freie Wahlen",
+    "whyCorrect": "Zakaz innych partii pozbawił wyborców rzeczywistego wyboru."
+  },
+  "160": {
+    "summary": "Nazizm i jego skutki · Zweiter Weltkrieg",
+    "whyCorrect": "Wojna w Europie zaczęła się od napaści Niemiec na Polskę we wrześniu 1939 roku."
+  },
+  "161": {
+    "summary": "Nazizm i jego skutki · Staatlicher Rassismus",
+    "whyCorrect": "Naziści zapisali dyskryminację rasową w ustawach i prześladowali ludzi ze względu na pochodzenie."
+  },
+  "162": {
+    "summary": "Nazizm i jego skutki · Stauffenberg",
+    "whyCorrect": "Stauffenberg uczestniczył w nieudanym zamachu na Hitlera 20 lipca 1944 roku."
+  },
+  "163": {
+    "summary": "Nazizm i jego skutki · Novemberpogrome",
+    "whyCorrect": "Masowe ataki na synagogi i żydowskie sklepy miały miejsce w listopadzie 1938 roku, jeszcze przed wojną."
+  },
+  "164": {
+    "summary": "Nazizm i jego skutki · 9. November 1938",
+    "whyCorrect": "W nocy z 9 na 10 listopada naziści palili synagogi i niszczyli żydowskie sklepy."
+  },
+  "165": {
+    "summary": "Historia po 1945 roku · Erster Bundeskanzler",
+    "whyCorrect": "We wrześniu 1949 roku pierwszy Bundestag wybrał Konrada Adenauera."
+  },
+  "166": {
+    "summary": "Historia po 1945 roku · Montagsdemonstrationen",
+    "whyCorrect": "W 1989 roku podczas poniedziałkowych protestów w NRD demonstranci domagali się zmian politycznych."
+  },
+  "167": {
+    "summary": "Historia po 1945 roku · Besatzungsmächte",
+    "whyCorrect": "Po wojnie swoje strefy miały USA, ZSRR, Wielka Brytania i Francja."
+  },
+  "168": {
+    "summary": "Historia po 1945 roku · Japan",
+    "whyCorrect": "Japonia była sojusznikiem Niemiec i nie otrzymała strefy okupacyjnej."
+  },
+  "169": {
+    "summary": "Historia po 1945 roku · Gründung der Bundesrepublik",
+    "whyCorrect": "23 maja 1949 roku ogłoszono ustawę zasadniczą. To data powstania RFN."
+  },
+  "170": {
+    "summary": "Nazizm i jego skutki · Parteienverbot",
+    "whyCorrect": "W lipcu 1933 roku zakazano tworzenia nowych partii. Legalna pozostała tylko NSDAP."
+  },
+  "171": {
+    "summary": "Historia po 1945 roku · Angebot und Nachfrage",
+    "whyCorrect": "Popyt i podaż kształtują ceny, a państwo łagodzi nierówności społeczne."
+  },
+  "172": {
+    "summary": "Historia po 1945 roku · Sowjetische Zone",
+    "whyCorrect": "W 1949 roku na obszarze radzieckiej strefy okupacyjnej powstała NRD."
+  },
+  "173": {
+    "summary": "Niemcy w Europie · Gründungsmitglied",
+    "whyCorrect": "RFN była jednym z sześciu założycieli wspólnot, z których powstała UE."
+  },
+  "174": {
+    "summary": "Historia po 1945 roku · Gründung der DDR",
+    "whyCorrect": "NRD powstała 7 października 1949 roku, kilka miesięcy po RFN."
+  },
+  "175": {
+    "summary": "Nazizm i jego skutki · Besatzungszonen",
+    "whyCorrect": "Każde z czterech mocarstw miało jedną strefę. Berlin podzielono osobno."
+  },
+  "176": {
+    "summary": "Nazizm i jego skutki · Zonenkarte",
+    "whyCorrect": "Północny zachód zajęli Brytyjczycy, wschód ZSRR, południowy wschód USA, południowy zachód Francja."
+  },
+  "177": {
+    "summary": "Nazizm i jego skutki · Vier Sektoren",
+    "whyCorrect": "Berlin leżał w strefie radzieckiej, ale miastem zarządzały wszystkie cztery mocarstwa."
+  },
+  "178": {
+    "summary": "Historia po 1945 roku · Luftbrücke",
+    "whyCorrect": "Po radzieckiej blokadzie dróg lądowych samoloty dostarczały żywność do Berlina Zachodniego."
+  },
+  "179": {
+    "summary": "Nazizm i jego skutki · Bedingungslose Kapitulation",
+    "whyCorrect": "W maju 1945 roku dowództwo niemieckie przyjęło warunki aliantów bez zastrzeżeń."
+  },
+  "180": {
+    "summary": "Historia po 1945 roku · Konrad Adenauer",
+    "whyCorrect": "Adenauer kierował pierwszym rządem RFN i był kanclerzem od 1949 do 1963 roku."
+  },
+  "181": {
+    "summary": "Historia po 1945 roku · Kniefall von Warschau",
+    "whyCorrect": "Klękając w Warszawie, Brandt prosił Polaków i polskich Żydów o wybaczenie zbrodni nazistów."
+  },
+  "182": {
+    "summary": "Historia po 1945 roku · Synagoge",
+    "whyCorrect": "Tu społeczność żydowska spotyka się na modlitwie i studiuje Torę."
+  },
+  "183": {
+    "summary": "Historia po 1945 roku · Wirtschaftswunder",
+    "whyCorrect": "Tak nazwano szybki wzrost gospodarczy RFN w latach pięćdziesiątych."
+  },
+  "184": {
+    "summary": "Nazizm i jego skutki · UN-Resolution 181",
+    "whyCorrect": "W 1947 roku Zgromadzenie Ogólne ONZ zaproponowało utworzenie państwa żydowskiego i arabskiego."
+  },
+  "185": {
+    "summary": "Historia po 1945 roku · Eiserner Vorhang",
+    "whyCorrect": "Żelazna kurtyna oddzielała blok wschodni od Europy Zachodniej podczas zimnej wojny."
+  },
+  "186": {
+    "summary": "Historia po 1945 roku · Volksaufstand",
+    "whyCorrect": "17 czerwca 1953 roku strajki robotników w NRD przerodziły się w masowe protesty."
+  },
+  "187": {
+    "summary": "Historia po 1945 roku · DDR-Flagge",
+    "whyCorrect": "Młot, cyrkiel i wieniec z kłosów odróżniały flagę NRD od flagi RFN."
+  },
+  "188": {
+    "summary": "Historia po 1945 roku · Mauerbau",
+    "whyCorrect": "Zamykanie granicy w Berlinie zaczęło się 13 sierpnia 1961 roku."
+  },
+  "189": {
+    "summary": "Historia po 1945 roku · Berliner Mauer",
+    "whyCorrect": "Budowa zaczęła się w 1961 roku. Przejścia otwarto w 1989 roku."
+  },
+  "190": {
+    "summary": "Historia po 1945 roku · DDR",
+    "whyCorrect": "Deutsche Demokratische Republik to oficjalna nazwa Niemiec Wschodnich."
+  },
+  "191": {
+    "summary": "Zjednoczenie Niemiec · Mauerfall",
+    "whyCorrect": "Wieczorem 9 listopada 1989 roku otwarto przejścia w murze berlińskim."
+  },
+  "192": {
+    "summary": "Zjednoczenie Niemiec · Brandenburg",
+    "whyCorrect": "Tereny wokół Berlina ze stolicą w Poczdamie należały do NRD."
+  },
+  "193": {
+    "summary": "Historia po 1945 roku · Geteiltes Berlin",
+    "whyCorrect": "Od 1961 do 1989 roku mur oddzielał Berlin Zachodni od wschodniej części miasta i reszty NRD."
+  },
+  "194": {
+    "summary": "Zjednoczenie Niemiec · Tag der Deutschen Einheit",
+    "whyCorrect": "3 października 1990 roku NRD przystąpiła do RFN. To data święta narodowego."
+  },
+  "195": {
+    "summary": "Zjednoczenie Niemiec · Sachsen-Anhalt",
+    "whyCorrect": "Magdeburg i Halle leżały w NRD. Oba miasta należą dziś do tego landu."
+  },
+  "196": {
+    "summary": "Zjednoczenie Niemiec · Die Wende",
+    "whyCorrect": "Przemiany jesienią 1989 roku otworzyły drogę od dyktatury do wolnych wyborów."
+  },
+  "197": {
+    "summary": "Zjednoczenie Niemiec · Thüringen",
+    "whyCorrect": "Erfurt i Weimar leżały w NRD. Oba miasta należą do Turyngii."
+  },
+  "198": {
+    "summary": "Zjednoczenie Niemiec · Sachsen",
+    "whyCorrect": "Drezno i Lipsk to miasta Saksonii, które przed zjednoczeniem leżały w NRD."
+  },
+  "199": {
+    "summary": "Historia po 1945 roku · Stasi",
+    "whyCorrect": "Skrót pochodzi od Staatssicherheit. To ministerstwo NRD inwigilowało obywateli."
+  },
+  "200": {
+    "summary": "Zjednoczenie Niemiec · Mecklenburg-Vorpommern",
+    "whyCorrect": "Wybrzeże Bałtyku z Rostockiem należało do NRD. Dziś leży w tym landzie."
+  },
+  "201": {
+    "summary": "Zjednoczenie Niemiec · Neue Bundesländer",
+    "whyCorrect": "Na terytorium NRD odtworzono pięć landów. Obie części Berlina połączono osobno."
+  },
+  "202": {
+    "summary": "Historia po 1945 roku · Kalter Krieg",
+    "whyCorrect": "W czasie zimnej wojny NRD należała do bloku wschodniego pod przewodnictwem ZSRR."
+  },
+  "203": {
+    "summary": "Historia po 1945 roku · Planwirtschaft",
+    "whyCorrect": "Państwo z góry ustalało, co i w jakiej ilości mają produkować zakłady."
+  },
+  "204": {
+    "summary": "Zjednoczenie Niemiec · Beitritt",
+    "whyCorrect": "W 1990 roku pięć wschodnich landów weszło w skład istniejącej już RFN."
+  },
+  "205": {
+    "summary": "Zjednoczenie Niemiec · Europäische Union",
+    "whyCorrect": "Jako część Niemiec wschodnie landy należą dziś także do UE."
+  },
+  "206": {
+    "summary": "Zjednoczenie Niemiec · Stolpersteine",
+    "whyCorrect": "Tabliczki w chodniku upamiętniają konkretne ofiary nazizmu, które tu mieszkały."
+  },
+  "207": {
+    "summary": "Historia po 1945 roku · Warschauer Pakt",
+    "whyCorrect": "NRD należała do Układu Warszawskiego, a RFN do NATO."
+  },
+  "208": {
+    "summary": "Historia po 1945 roku · Geheimdienst",
+    "whyCorrect": "Stasi zbierała informacje o ludziach przez obserwację i sieć informatorów."
+  },
+  "209": {
+    "summary": "Historia po 1945 roku · DDR-Wappen",
+    "whyCorrect": "Na rysunku 4 wieniec z kłosów otacza młot i cyrkiel."
+  },
+  "210": {
+    "summary": "Historia po 1945 roku · 17. Juni 1953",
+    "whyCorrect": "Protest przeciw podwyższeniu norm pracy przerodził się w powstanie w całej NRD."
+  },
+  "211": {
+    "summary": "Historia po 1945 roku · Ostverträge",
+    "whyCorrect": "Za kanclerza Willy’ego Brandta RFN zawarła w 1970 roku układy z Polską i ZSRR."
+  },
+  "212": {
+    "summary": "Historia po 1945 roku · Bundesrepublik Deutschland",
+    "whyCorrect": "Pełna nazwa wskazuje na republikę o ustroju federalnym."
+  },
+  "213": {
+    "summary": "Niemcy w Europie · Einwohner",
+    "whyCorrect": "Katalog podaje zaokrągloną liczbę 84 milionów mieszkańców, także bez obywatelstwa niemieckiego."
+  },
+  "214": {
+    "summary": "Symbole państwowe · Bundesflagge",
+    "whyCorrect": "Od góry pasy są czarny, czerwony i złoty."
+  },
+  "215": {
+    "summary": "Historia po 1945 roku · Kanzler der Einheit",
+    "whyCorrect": "Helmut Kohl kierował rządem RFN podczas negocjacji o zjednoczeniu w 1990 roku."
+  },
+  "216": {
+    "summary": "Symbole państwowe · Plenarsaal",
+    "whyCorrect": "Za mównicą Bundestagu widać dużego orła federalnego."
+  },
+  "217": {
+    "summary": "Historia po 1945 roku · DDR",
+    "whyCorrect": "NRD powstała w 1949 roku i przestała istnieć po zjednoczeniu w 1990 roku."
+  },
+  "218": {
+    "summary": "Zjednoczenie Niemiec · Fünf Länder",
+    "whyCorrect": "Dołączyło pięć landów. Zjednoczonego Berlina nie liczy się jako szóstego nowego landu."
+  },
+  "219": {
+    "summary": "Zjednoczenie Niemiec · Grenzen",
+    "whyCorrect": "Mur otwarto w 1989 roku. Niemcy w obecnych granicach zjednoczyły się rok później."
+  },
+  "220": {
+    "summary": "Nazizm i jego skutki · 27. Januar",
+    "whyCorrect": "27 stycznia 1945 roku wyzwolono Auschwitz. Tego dnia upamiętnia się ofiary nazizmu."
+  },
+  "221": {
+    "summary": "Niemcy w Europie · Schengen",
+    "whyCorrect": "Na granicach wewnętrznych zwykle nie ma stałych kontroli paszportowych. Możliwe są kontrole tymczasowe."
+  },
+  "222": {
+    "summary": "Niemcy w Europie · Schweiz",
+    "whyCorrect": "Ren wyznacza część południowej granicy Niemiec ze Szwajcarią."
+  },
+  "223": {
+    "summary": "Niemcy w Europie · Polen",
+    "whyCorrect": "Wschodnia granica Niemiec z Polską biegnie wzdłuż Odry i Nysy Łużyckiej."
+  },
+  "224": {
+    "summary": "Niemcy w Europie · EU",
+    "whyCorrect": "Skrót tworzą inicjały niemieckiej nazwy Europäische Union, czyli Unia Europejska."
+  },
+  "225": {
+    "summary": "Niemcy w Europie · Österreich",
+    "whyCorrect": "Niemiecki jest w Austrii językiem urzędowym i ojczystym większości mieszkańców."
+  },
+  "226": {
+    "summary": "Niemcy w Europie · Europaflagge",
+    "whyCorrect": "Na rysunku 2 dwanaście złotych gwiazd tworzy krąg na niebieskim tle."
+  },
+  "227": {
+    "summary": "Niemcy w Europie · Dänemark",
+    "whyCorrect": "Na północy Szlezwiku-Holsztynu przebiega granica lądowa z Danią."
+  },
+  "228": {
+    "summary": "Zjednoczenie Niemiec · Wiedervereinigung",
+    "whyCorrect": "Wieder znaczy „ponownie”. W 1990 roku oba państwa niemieckie znów stały się jednym krajem."
+  },
+  "229": {
+    "summary": "Niemcy w Europie · Luxemburg",
+    "whyCorrect": "Luksemburg graniczy z Niemcami na zachodzie, w pobliżu Trewiru."
+  },
+  "230": {
+    "summary": "Niemcy w Europie · Europawahl",
+    "whyCorrect": "Między wyborami europejskimi w 2019 i 2024 roku upłynęło pięć lat. Tyle trwa kadencja."
+  },
+  "231": {
+    "summary": "Niemcy w Europie · Integration",
+    "whyCorrect": "Państwa europejskie zbliżają się, tworząc wspólne instytucje i przepisy UE."
+  },
+  "232": {
+    "summary": "Niemcy w Europie · Europäisches Parlament",
+    "whyCorrect": "Obywatele UE wybierają bezpośrednio swoich europosłów."
+  },
+  "233": {
+    "summary": "Niemcy w Europie · Tschechien",
+    "whyCorrect": "Czechy mają wspólną granicę z Bawarią i Saksonią."
+  },
+  "234": {
+    "summary": "Niemcy w Europie · Straßburg",
+    "whyCorrect": "W tym francuskim mieście odbywają się główne sesje plenarne Parlamentu Europejskiego."
+  },
+  "235": {
+    "summary": "Niemcy w Europie · Verdun",
+    "whyCorrect": "Wspólne upamiętnienie poległych przez Francję i Niemcy symbolizuje pojednanie i pokój."
+  },
+  "236": {
+    "summary": "Niemcy w Europie · EU-Mitglieder",
+    "whyCorrect": "Po wyjściu Wielkiej Brytanii w 2020 roku z 28 państw pozostało 27."
+  },
+  "237": {
+    "summary": "Niemcy w Europie · Römische Verträge",
+    "whyCorrect": "W 1957 roku sześć państw podpisało traktat tworzący Europejską Wspólnotę Gospodarczą."
+  },
+  "238": {
+    "summary": "Niemcy w Europie · Arbeitsorte",
+    "whyCorrect": "Sesje plenarne odbywają się w Strasburgu i Brukseli, sekretariat mieści się w Luksemburgu."
+  },
+  "239": {
+    "summary": "Niemcy w Europie · EWG",
+    "whyCorrect": "Nazwa traktatów pochodzi od Rzymu, gdzie podpisano je w 1957 roku."
+  },
+  "240": {
+    "summary": "Niemcy w Europie · Euro-Bargeld",
+    "whyCorrect": "Rozliczenia w euro ruszyły w 1999 roku, a monety i banknoty weszły do obiegu w 2002 roku."
+  },
+  "241": {
+    "summary": "Prawo w życiu codziennym · Elterngeld",
+    "whyCorrect": "Świadczenie rodzicielskie nie jest automatyczne. Wniosek przyjmuje Elterngeldstelle."
+  },
+  "242": {
+    "summary": "Prawo w życiu codziennym · Kindergarten",
+    "whyCorrect": "Rodzice lub opiekunowie decydują o zapisaniu dziecka do przedszkola."
+  },
+  "243": {
+    "summary": "Prawo w życiu codziennym · Demonstration",
+    "whyCorrect": "O planowanej demonstracji ulicznej zwykle trzeba wcześniej zawiadomić właściwy urząd."
+  },
+  "244": {
+    "summary": "Edukacja · Abitur",
+    "whyCorrect": "To świadectwo daje ogólne uprawnienie do studiów uniwersyteckich. Istnieją też inne drogi."
+  },
+  "245": {
+    "summary": "Prawo w życiu codziennym · Kinderschutz",
+    "whyCorrect": "Anne ma 13 lat. Prawo szczególnie chroni dzieci poniżej 14 lat przed kontaktami seksualnymi z dorosłymi."
+  },
+  "246": {
+    "summary": "Prawo w życiu codziennym · Volljährigkeit",
+    "whyCorrect": "Od 18. urodzin można co do zasady samodzielnie zawierać umowy."
+  },
+  "247": {
+    "summary": "Prawo w życiu codziennym · Mutterschutz",
+    "whyCorrect": "Ochrona zdrowia matki obejmuje ograniczenia pracy przed porodem i po nim."
+  },
+  "248": {
+    "summary": "Obowiązki · Erziehung",
+    "whyCorrect": "Artykuł 6 uznaje wychowanie dzieci za prawo i obowiązek rodziców."
+  },
+  "249": {
+    "summary": "Obowiązki · Eltern",
+    "whyCorrect": "Szkoła i urzędy wspierają rodzinę. Główna odpowiedzialność spoczywa na rodzicach."
+  },
+  "250": {
+    "summary": "Edukacja · Ausbildung",
+    "whyCorrect": "Kwalifikacje zawodowe zwiększają szanse na lepiej płatną pracę."
+  },
+  "251": {
+    "summary": "Prawo w życiu codziennym · Gewaltfreie Erziehung",
+    "whyCorrect": "Kary cielesne są zakazane. Za uderzenie dziecka można ponieść odpowiedzialność karną."
+  },
+  "252": {
+    "summary": "Prawo w życiu codziennym · Ehe",
+    "whyCorrect": "Dopóki trwa jedno małżeństwo, nie można zawrzeć drugiego."
+  },
+  "253": {
+    "summary": "Samorząd lokalny · Anmeldung",
+    "whyCorrect": "Nowy adres zgłasza się w miejscowym urzędzie ewidencji ludności, często w Bürgeramt."
+  },
+  "254": {
+    "summary": "Prawo w życiu codziennym · Trennungsjahr",
+    "whyCorrect": "Przed rozwodem zwykle trzeba żyć osobno przez rok. Jest to możliwe także w jednym mieszkaniu."
+  },
+  "255": {
+    "summary": "Samorząd lokalny · Jugendamt",
+    "whyCorrect": "Urząd do spraw młodzieży doradza rodzicom w trudnościach wychowawczych."
+  },
+  "256": {
+    "summary": "Samorząd lokalny · Gaststättenerlaubnis",
+    "whyCorrect": "Test pyta o zezwolenie gastronomiczne. W praktyce wymogi zależą od landu i sprzedaży alkoholu."
+  },
+  "257": {
+    "summary": "Edukacja · Abendgymnasium",
+    "whyCorrect": "Szkoła wieczorowa pozwala dorosłym po przerwie przygotować się do matury."
+  },
+  "258": {
+    "summary": "Prawo w życiu codziennym · Inobhutnahme",
+    "whyCorrect": "Gdy dziecku grozi poważne niebezpieczeństwo, Jugendamt może tymczasowo objąć je ochroną."
+  },
+  "259": {
+    "summary": "Samorząd lokalny · Berufsinformationszentrum",
+    "whyCorrect": "BiZ pomaga poznać zawody i znaleźć firmę oferującą naukę zawodu."
+  },
+  "260": {
+    "summary": "Obowiązki · Anwesenheitspflicht",
+    "whyCorrect": "Uczeń musi uczestniczyć w zajęciach, chyba że ma usprawiedliwioną nieobecność."
+  },
+  "261": {
+    "summary": "Edukacja · Zweiter Bildungsweg",
+    "whyCorrect": "W wieku 30 lat można łączyć pracę z przygotowaniem do matury w szkole wieczorowej."
+  },
+  "262": {
+    "summary": "Prawa podstawowe · Gleichbehandlung",
+    "whyCorrect": "Artykuł 3 zakazuje gorszego traktowania z powodu niepełnosprawności."
+  },
+  "263": {
+    "summary": "Prawo w życiu codziennym · Strafmündigkeit",
+    "whyCorrect": "Od 14 lat możliwa jest odpowiedzialność karna nieletnich. Sąd uwzględnia dojrzałość."
+  },
+  "264": {
+    "summary": "Wspólne życie · Rosenmontag",
+    "whyCorrect": "To poniedziałek karnawałowych pochodów przed Wielkim Postem. Uczestnicy noszą maski i kostiumy."
+  },
+  "265": {
+    "summary": "Samorząd lokalny · Standesamt",
+    "whyCorrect": "Ślub cywilny zgłasza się w urzędzie stanu cywilnego."
+  },
+  "266": {
+    "summary": "Prawo w życiu codziennym · Nachtruhe",
+    "whyCorrect": "W teście przyjęto zwykłą godzinę rozpoczęcia ciszy nocnej, 22.00. Lokalne zasady mogą się różnić."
+  },
+  "267": {
+    "summary": "Prawo w życiu codziennym · Volljährigkeit",
+    "whyCorrect": "W wieku 22 lat córka jest pełnoletnia i sama wybiera, z kim mieszka."
+  },
+  "268": {
+    "summary": "Prawo w życiu codziennym · Theorieprüfung",
+    "whyCorrect": "Egzamin teoretyczny jest dostępny w wielu językach. Trzeba sprawdzić, czy własny jest na liście."
+  },
+  "269": {
+    "summary": "Edukacja · Kindergartenplatz",
+    "whyCorrect": "Od trzecich urodzin do rozpoczęcia szkoły dziecko ma prawo do miejsca w przedszkolu. Korzystanie jest dobrowolne."
+  },
+  "270": {
+    "summary": "Edukacja · Volkshochschule",
+    "whyCorrect": "VHS prowadzi kursy dla dorosłych, np. językowe i komputerowe."
+  },
+  "271": {
+    "summary": "Wspólne życie · Weihnachten",
+    "whyCorrect": "Na Boże Narodzenie wiele rodzin zdobi choinkę bombkami i lampkami."
+  },
+  "272": {
+    "summary": "Prawo w życiu codziennym · Doppelehe",
+    "whyCorrect": "W przykładzie mężczyzna zawiera drugie małżeństwo, choć pierwsze nadal trwa. To zabronione."
+  },
+  "273": {
+    "summary": "Samorząd lokalny · Erziehungsberatung",
+    "whyCorrect": "W razie konfliktu z dzieckiem Jugendamt pomaga znaleźć odpowiednią poradnię."
+  },
+  "274": {
+    "summary": "Prawa podstawowe · Briefgeheimnis",
+    "whyCorrect": "Celowe otwarcie cudzego zamkniętego listu bez zgody narusza tajemnicę korespondencji."
+  },
+  "275": {
+    "summary": "Prawo w życiu codziennym · Scheidung",
+    "whyCorrect": "Wniosek o rozwód składa w sądzie rodzinnym adwokat w imieniu małżonka."
+  },
+  "276": {
+    "summary": "Prawo w życiu codziennym · Beschwerde",
+    "whyCorrect": "Złe zachowanie urzędnika można zgłosić kierownictwu urzędu."
+  },
+  "277": {
+    "summary": "Prawa podstawowe · Mutterschaft",
+    "whyCorrect": "Odmowa wyłącznie dlatego, że kandydatka ma dziecko, pomija jej kwalifikacje."
+  },
+  "278": {
+    "summary": "Prawa podstawowe · Behinderung",
+    "whyCorrect": "Korzystanie z wózka nie określa umiejętności prowadzenia księgowości."
+  },
+  "279": {
+    "summary": "Prawo w życiu codziennym · Hausordnung",
+    "whyCorrect": "Regulamin określa wspólne zasady, np. godziny ciszy i korzystanie z klatki schodowej."
+  },
+  "280": {
+    "summary": "Prawo w życiu codziennym · Einspruch",
+    "whyCorrect": "Tak nazywa się formalny sprzeciw wobec błędnej decyzji podatkowej."
+  },
+  "281": {
+    "summary": "Prawa podstawowe · Gleichbehandlung",
+    "whyCorrect": "Odmowa wstępu na basen z powodu koloru skóry narusza zasadę równego traktowania."
+  },
+  "282": {
+    "summary": "Obowiązki · Wahlhelfer",
+    "whyCorrect": "Osoba powołana do komisji wyborczej potrzebuje ważnego powodu, by odmówić."
+  },
+  "283": {
+    "summary": "Prawo w życiu codziennym · Widerspruch",
+    "whyCorrect": "W tym przykładzie sprzeciw składa się w urzędzie, który naliczył błędną kwotę."
+  },
+  "284": {
+    "summary": "Edukacja · Weiterbildung",
+    "whyCorrect": "Dalsza nauka pomaga dostosować umiejętności do zmian w pracy."
+  },
+  "285": {
+    "summary": "Zabezpieczenie społeczne · Umsatzsteuer",
+    "whyCorrect": "VAT wchodzi w cenę wielu produktów. Nie potrąca się go z pensji."
+  },
+  "286": {
+    "summary": "Prawo w życiu codziennym · Betriebsrat",
+    "whyCorrect": "Rada zakładowa reprezentuje pracowników danej firmy wobec kierownictwa."
+  },
+  "287": {
+    "summary": "Prawo w życiu codziennym · Kündigungsfrist",
+    "whyCorrect": "To czas od doręczenia wypowiedzenia do zakończenia stosunku pracy."
+  },
+  "288": {
+    "summary": "Samorząd lokalny · Verantwortung für Israel",
+    "whyCorrect": "Ta historyczna odpowiedzialność wynika z prześladowania i zagłady Żydów przez nazistowskie Niemcy."
+  },
+  "289": {
+    "summary": "Prawa podstawowe · Diskriminierung",
+    "whyCorrect": "Kolor skóry nie wpływa na umiejętności kelnera. Odmowa tylko z tego powodu jest dyskryminacją."
+  },
+  "290": {
+    "summary": "Prawo w życiu codziennym · Reklamation",
+    "whyCorrect": "Wadę telewizora zgłasza się sprzedawcy, prosząc o naprawę lub wymianę."
+  },
+  "291": {
+    "summary": "Prawo w życiu codziennym · Kirchensteuer",
+    "whyCorrect": "Przynależność do kościoła ma znaczenie dla podatku kościelnego powiązanego z podatkiem dochodowym."
+  },
+  "292": {
+    "summary": "Różnorodność religijna · Toleranz",
+    "whyCorrect": "Każdy wybiera własne przekonania i szanuje wybór innych."
+  },
+  "293": {
+    "summary": "Wspólne życie · Ostern",
+    "whyCorrect": "Na Wielkanoc maluje się jajka i chowa je dla dzieci."
+  },
+  "294": {
+    "summary": "Różnorodność religijna · Pfingsten",
+    "whyCorrect": "Zielone Świątki upamiętniają w chrześcijaństwie zesłanie Ducha Świętego."
+  },
+  "295": {
+    "summary": "Różnorodność religijna · Christentum",
+    "whyCorrect": "Wpływ chrześcijaństwa widać w architekturze, sztuce i kalendarzu świąt."
+  },
+  "296": {
+    "summary": "Różnorodność religijna · Advent",
+    "whyCorrect": "Przygotowanie do Bożego Narodzenia obejmuje cztery niedziele. Co tydzień zapala się kolejną świecę."
+  },
+  "297": {
+    "summary": "Historia migracji · Türkei",
+    "whyCorrect": "Odpowiedź dotyczy wieloletniej migracji po umowie o rekrutacji z 1961 roku. Nie chodzi o ostatni rok."
+  },
+  "298": {
+    "summary": "Historia migracji · Vertragsarbeit",
+    "whyCorrect": "Na podstawie umów do NRD przyjeżdżali pracownicy z Wietnamu, Polski i Mozambiku."
+  },
+  "299": {
+    "summary": "Historia migracji · Gastarbeiter",
+    "whyCorrect": "Tak nazywano pracowników rekrutowanych za granicą w czasie niedoboru siły roboczej w RFN."
+  },
+  "300": {
+    "summary": "Historia migracji · Anwerbeabkommen",
+    "whyCorrect": "Pierwszą umowę o rekrutacji pracowników RFN podpisała z Włochami w 1955 roku."
+  },
+  "301": {
+    "summary": "Brandenburg · Herb",
+    "whyCorrect": "Znakiem rozpoznawczym na ilustracji 1 jest motyw herbowy — czerwony orzeł na białej tarczy."
+  },
+  "302": {
+    "summary": "Brandenburg · Podział administracyjny",
+    "whyCorrect": "Do obszaru Prignitz należy m.in. Perleberg."
+  },
+  "303": {
+    "summary": "Brandenburg · Kadencja parlamentu",
+    "whyCorrect": "Zwykła kadencja parlamentu landu Brandenburg (Landtag) trwa 5 lat."
+  },
+  "304": {
+    "summary": "Brandenburg · Wybory lokalne",
+    "whyCorrect": "W tych wyborach w landzie Brandenburg w dniu głosowania trzeba mieć ukończone 16 lat."
+  },
+  "305": {
+    "summary": "Brandenburg · Flaga",
+    "whyCorrect": "Kolory flagi landu Brandenburg od góry to czerwony, biały."
+  },
+  "306": {
+    "summary": "Brandenburg · Edukacja obywatelska",
+    "whyCorrect": "Centrum edukacji obywatelskiej (Landeszentrale) wyjaśnia działanie instytucji i przebieg wyborów w landzie Brandenburg."
+  },
+  "307": {
+    "summary": "Brandenburg · Stolica",
+    "whyCorrect": "Poczdam to siedziba parlamentu i rządu landu Brandenburg."
+  },
+  "308": {
+    "summary": "Brandenburg · Położenie",
+    "whyCorrect": "Szukaj numeru 4 wokół Berlina przy granicy z Polską."
+  },
+  "309": {
+    "summary": "Brandenburg · Szef rządu",
+    "whyCorrect": "W landzie Brandenburg szef rządu nosi tytuł Ministerpräsident. Wybiera go parlament landu."
+  },
+  "310": {
+    "summary": "Brandenburg · Polityka zagraniczna",
+    "whyCorrect": "Polityka zagraniczna należy do federacji. Land Brandenburg nie ma osobnego stanowiska Außenminister."
+  },
+  "311": {
+    "summary": "Berlin · Herb",
+    "whyCorrect": "Znakiem rozpoznawczym na ilustracji 4 jest motyw herbowy — czarny niedźwiedź na tylnych łapach."
+  },
+  "312": {
+    "summary": "Berlin · Podział administracyjny",
+    "whyCorrect": "Do obszaru Pankow należy m.in. Prenzlauer Berg."
+  },
+  "313": {
+    "summary": "Berlin · Kadencja parlamentu",
+    "whyCorrect": "Zwykła kadencja parlamentu landu Berlin (Abgeordnetenhaus) trwa 5 lat."
+  },
+  "314": {
+    "summary": "Berlin · Zgromadzenia dzielnicowe",
+    "whyCorrect": "W tych wyborach w landzie Berlin w dniu głosowania trzeba mieć ukończone 16 lat."
+  },
+  "315": {
+    "summary": "Berlin · Flaga",
+    "whyCorrect": "Białe pole z czerwonymi pasami i niedźwiedziem pośrodku."
+  },
+  "316": {
+    "summary": "Berlin · Edukacja obywatelska",
+    "whyCorrect": "Centrum edukacji obywatelskiej (Landeszentrale) wyjaśnia działanie instytucji i przebieg wyborów w landzie Berlin."
+  },
+  "317": {
+    "summary": "Berlin · Miasto-land",
+    "whyCorrect": "Berlin jest zarazem miastem i odrębnym landem z własnym parlamentem."
+  },
+  "318": {
+    "summary": "Berlin · Położenie",
+    "whyCorrect": "Szukaj numeru 4 wewnątrz Brandenburgii na wschodzie Niemiec."
+  },
+  "319": {
+    "summary": "Berlin · Szef rządu",
+    "whyCorrect": "W landzie Berlin szef rządu nosi tytuł Regierender Bürgermeister. Kieruje senatem."
+  },
+  "320": {
+    "summary": "Berlin · Polityka zagraniczna",
+    "whyCorrect": "Polityka zagraniczna należy do federacji. Land Berlin nie ma osobnego stanowiska Außensenator."
+  },
+  "321": {
+    "summary": "Baden-Württemberg · Herb",
+    "whyCorrect": "Znakiem rozpoznawczym na ilustracji 1 jest motyw herbowy — trzy czarne lwy na złotym tle."
+  },
+  "322": {
+    "summary": "Baden-Württemberg · Podział administracyjny",
+    "whyCorrect": "Do obszaru Neckar-Odenwald-Kreis należy m.in. Mosbach."
+  },
+  "323": {
+    "summary": "Baden-Württemberg · Kadencja parlamentu",
+    "whyCorrect": "Zwykła kadencja parlamentu landu Baden-Württemberg (Landtag) trwa 5 lat."
+  },
+  "324": {
+    "summary": "Baden-Württemberg · Wybory lokalne",
+    "whyCorrect": "W tych wyborach w landzie Baden-Württemberg w dniu głosowania trzeba mieć ukończone 16 lat."
+  },
+  "325": {
+    "summary": "Baden-Württemberg · Flaga",
+    "whyCorrect": "Kolory flagi landu Baden-Württemberg od góry to czarny, złoty."
+  },
+  "326": {
+    "summary": "Baden-Württemberg · Edukacja obywatelska",
+    "whyCorrect": "Centrum edukacji obywatelskiej (Landeszentrale) wyjaśnia działanie instytucji i przebieg wyborów w landzie Baden-Württemberg."
+  },
+  "327": {
+    "summary": "Baden-Württemberg · Stolica",
+    "whyCorrect": "Stuttgart to siedziba parlamentu i rządu landu Baden-Württemberg."
+  },
+  "328": {
+    "summary": "Baden-Württemberg · Położenie",
+    "whyCorrect": "Szukaj numeru 2 na południowym zachodzie przy Francji i Szwajcarii."
+  },
+  "329": {
+    "summary": "Baden-Württemberg · Szef rządu",
+    "whyCorrect": "W landzie Baden-Württemberg szef rządu nosi tytuł Ministerpräsident. Wybiera go parlament landu."
+  },
+  "330": {
+    "summary": "Baden-Württemberg · Polityka zagraniczna",
+    "whyCorrect": "Polityka zagraniczna należy do federacji. Land Baden-Württemberg nie ma osobnego stanowiska Außenminister."
+  },
+  "331": {
+    "summary": "Bayern · Herb",
+    "whyCorrect": "Znakiem rozpoznawczym na ilustracji 2 jest motyw herbowy — biało-niebieskie romby."
+  },
+  "332": {
+    "summary": "Bayern · Podział administracyjny",
+    "whyCorrect": "Do obszaru Altötting należy m.in. Burghausen."
+  },
+  "333": {
+    "summary": "Bayern · Kadencja parlamentu",
+    "whyCorrect": "Zwykła kadencja parlamentu landu Bayern (Landtag) trwa 5 lat."
+  },
+  "334": {
+    "summary": "Bayern · Wybory lokalne",
+    "whyCorrect": "W tych wyborach w landzie Bayern w dniu głosowania trzeba mieć ukończone 18 lat."
+  },
+  "335": {
+    "summary": "Bayern · Flaga",
+    "whyCorrect": "Kolory flagi landu Bayern od góry to biały, niebieski."
+  },
+  "336": {
+    "summary": "Bayern · Edukacja obywatelska",
+    "whyCorrect": "Centrum edukacji obywatelskiej (Landeszentrale) wyjaśnia działanie instytucji i przebieg wyborów w landzie Bayern."
+  },
+  "337": {
+    "summary": "Bayern · Stolica",
+    "whyCorrect": "Monachium to siedziba parlamentu i rządu landu Bayern."
+  },
+  "338": {
+    "summary": "Bayern · Położenie",
+    "whyCorrect": "Szukaj numeru 4 na południowym wschodzie przy Austrii i Czechach."
+  },
+  "339": {
+    "summary": "Bayern · Szef rządu",
+    "whyCorrect": "W landzie Bayern szef rządu nosi tytuł Ministerpräsident. Wybiera go parlament landu."
+  },
+  "340": {
+    "summary": "Bayern · Polityka zagraniczna",
+    "whyCorrect": "Polityka zagraniczna należy do federacji. Land Bayern nie ma osobnego stanowiska Außenminister."
+  },
+  "341": {
+    "summary": "Bremen · Herb",
+    "whyCorrect": "Znakiem rozpoznawczym na ilustracji 3 jest motyw herbowy — srebrny klucz na czerwonym tle."
+  },
+  "342": {
+    "summary": "Bremen · Podział administracyjny",
+    "whyCorrect": "Do obszaru Hemelingen należy m.in. Sebaldsbrück."
+  },
+  "343": {
+    "summary": "Bremen · Kadencja parlamentu",
+    "whyCorrect": "Zwykła kadencja parlamentu landu Bremen (Bürgerschaft) trwa 4 lata."
+  },
+  "344": {
+    "summary": "Bremen · Bürgerschaft",
+    "whyCorrect": "W tych wyborach w landzie Bremen w dniu głosowania trzeba mieć ukończone 16 lat."
+  },
+  "345": {
+    "summary": "Bremen · Flaga",
+    "whyCorrect": "Czerwone i białe pasy tworzą przy drzewcu szachownicę."
+  },
+  "346": {
+    "summary": "Bremen · Edukacja obywatelska",
+    "whyCorrect": "Centrum edukacji obywatelskiej (Landeszentrale) wyjaśnia działanie instytucji i przebieg wyborów w landzie Bremen."
+  },
+  "347": {
+    "summary": "Bremen · Miasto-land",
+    "whyCorrect": "Land Brema obejmuje dwa miasta, Bremę i Bremerhaven."
+  },
+  "348": {
+    "summary": "Bremen · Położenie",
+    "whyCorrect": "Szukaj numeru 1 na północnym zachodzie nad Wezerą, na zachód od Hamburga."
+  },
+  "349": {
+    "summary": "Bremen · Szef rządu",
+    "whyCorrect": "W landzie Bremen szef rządu nosi tytuł Präsident des Senats. Kieruje senatem."
+  },
+  "350": {
+    "summary": "Bremen · Polityka zagraniczna",
+    "whyCorrect": "Polityka zagraniczna należy do federacji. Land Bremen nie ma osobnego stanowiska Außensenator."
+  },
+  "351": {
+    "summary": "Hessen · Herb",
+    "whyCorrect": "Znakiem rozpoznawczym na ilustracji 1 jest motyw herbowy — pasiasty lew na niebieskim tle bez gwiazd."
+  },
+  "352": {
+    "summary": "Hessen · Podział administracyjny",
+    "whyCorrect": "Do obszaru Main-Taunus-Kreis należy m.in. Hofheim am Taunus."
+  },
+  "353": {
+    "summary": "Hessen · Kadencja parlamentu",
+    "whyCorrect": "Zwykła kadencja parlamentu landu Hessen (Landtag) trwa 5 lat."
+  },
+  "354": {
+    "summary": "Hessen · Wybory lokalne",
+    "whyCorrect": "W tych wyborach w landzie Hessen w dniu głosowania trzeba mieć ukończone 18 lat."
+  },
+  "355": {
+    "summary": "Hessen · Flaga",
+    "whyCorrect": "Kolory flagi landu Hessen od góry to czerwony, biały."
+  },
+  "356": {
+    "summary": "Hessen · Edukacja obywatelska",
+    "whyCorrect": "Centrum edukacji obywatelskiej (Landeszentrale) wyjaśnia działanie instytucji i przebieg wyborów w landzie Hessen."
+  },
+  "357": {
+    "summary": "Hessen · Stolica",
+    "whyCorrect": "Wiesbaden to siedziba parlamentu i rządu landu Hessen."
+  },
+  "358": {
+    "summary": "Hessen · Położenie",
+    "whyCorrect": "Szukaj numeru 3 w centrum, na północ od Badenii-Wirtembergii."
+  },
+  "359": {
+    "summary": "Hessen · Szef rządu",
+    "whyCorrect": "W landzie Hessen szef rządu nosi tytuł Ministerpräsident. Wybiera go parlament landu."
+  },
+  "360": {
+    "summary": "Hessen · Polityka zagraniczna",
+    "whyCorrect": "Polityka zagraniczna należy do federacji. Land Hessen nie ma osobnego stanowiska Außenminister."
+  },
+  "361": {
+    "summary": "Hamburg · Herb",
+    "whyCorrect": "Znakiem rozpoznawczym na ilustracji 2 jest motyw herbowy — biały zamek z trzema wieżami."
+  },
+  "362": {
+    "summary": "Hamburg · Podział administracyjny",
+    "whyCorrect": "Do obszaru Altona należy m.in. Ottensen."
+  },
+  "363": {
+    "summary": "Hamburg · Kadencja parlamentu",
+    "whyCorrect": "Zwykła kadencja parlamentu landu Hamburg (Bürgerschaft) trwa 5 lat."
+  },
+  "364": {
+    "summary": "Hamburg · Zgromadzenia dzielnicowe",
+    "whyCorrect": "W tych wyborach w landzie Hamburg w dniu głosowania trzeba mieć ukończone 16 lat."
+  },
+  "365": {
+    "summary": "Hamburg · Flaga",
+    "whyCorrect": "Na czerwonym tle wyróżnia się biały zamek."
+  },
+  "366": {
+    "summary": "Hamburg · Edukacja obywatelska",
+    "whyCorrect": "Centrum edukacji obywatelskiej (Landeszentrale) wyjaśnia działanie instytucji i przebieg wyborów w landzie Hamburg."
+  },
+  "367": {
+    "summary": "Hamburg · Miasto-land",
+    "whyCorrect": "Hamburg jest zarazem miastem i odrębnym landem z własnym parlamentem."
+  },
+  "368": {
+    "summary": "Hamburg · Położenie",
+    "whyCorrect": "Szukaj numeru 3 nad Łabą między Dolną Saksonią a Szlezwikiem-Holsztynem."
+  },
+  "369": {
+    "summary": "Hamburg · Szef rządu",
+    "whyCorrect": "W landzie Hamburg szef rządu nosi tytuł Erster Bürgermeister. Kieruje senatem."
+  },
+  "370": {
+    "summary": "Hamburg · Polityka zagraniczna",
+    "whyCorrect": "Polityka zagraniczna należy do federacji. Land Hamburg nie ma osobnego stanowiska Außensenator."
+  },
+  "371": {
+    "summary": "Mecklenburg-Vorpommern · Herb",
+    "whyCorrect": "Znakiem rozpoznawczym na ilustracji 3 jest motyw herbowy — głowa byka i czerwony gryf."
+  },
+  "372": {
+    "summary": "Mecklenburg-Vorpommern · Podział administracyjny",
+    "whyCorrect": "Do obszaru Mecklenburgische Seenplatte należy m.in. Neubrandenburg."
+  },
+  "373": {
+    "summary": "Mecklenburg-Vorpommern · Kadencja parlamentu",
+    "whyCorrect": "Zwykła kadencja parlamentu landu Mecklenburg-Vorpommern (Landtag) trwa 5 lat."
+  },
+  "374": {
+    "summary": "Mecklenburg-Vorpommern · Wybory lokalne",
+    "whyCorrect": "W tych wyborach w landzie Mecklenburg-Vorpommern w dniu głosowania trzeba mieć ukończone 16 lat."
+  },
+  "375": {
+    "summary": "Mecklenburg-Vorpommern · Flaga",
+    "whyCorrect": "Cienki żółty pas leży między dwoma białymi. U góry jest niebieski, u dołu czerwony."
+  },
+  "376": {
+    "summary": "Mecklenburg-Vorpommern · Edukacja obywatelska",
+    "whyCorrect": "Centrum edukacji obywatelskiej (Landeszentrale) wyjaśnia działanie instytucji i przebieg wyborów w landzie Mecklenburg-Vorpommern."
+  },
+  "377": {
+    "summary": "Mecklenburg-Vorpommern · Stolica",
+    "whyCorrect": "Schwerin to siedziba parlamentu i rządu landu Mecklenburg-Vorpommern."
+  },
+  "378": {
+    "summary": "Mecklenburg-Vorpommern · Położenie",
+    "whyCorrect": "Szukaj numeru 3 na północnym wschodzie nad Bałtykiem, przy Polsce."
+  },
+  "379": {
+    "summary": "Mecklenburg-Vorpommern · Szef rządu",
+    "whyCorrect": "W landzie Mecklenburg-Vorpommern szef rządu nosi tytuł Ministerpräsident. Wybiera go parlament landu."
+  },
+  "380": {
+    "summary": "Mecklenburg-Vorpommern · Polityka zagraniczna",
+    "whyCorrect": "Polityka zagraniczna należy do federacji. Land Mecklenburg-Vorpommern nie ma osobnego stanowiska Außenminister."
+  },
+  "381": {
+    "summary": "Niedersachsen · Herb",
+    "whyCorrect": "Znakiem rozpoznawczym na ilustracji 3 jest motyw herbowy — biały koń na czerwonym tle."
+  },
+  "382": {
+    "summary": "Niedersachsen · Podział administracyjny",
+    "whyCorrect": "Do obszaru Ammerland należy m.in. Bad Zwischenahn."
+  },
+  "383": {
+    "summary": "Niedersachsen · Kadencja parlamentu",
+    "whyCorrect": "Zwykła kadencja parlamentu landu Niedersachsen (Landtag) trwa 5 lat."
+  },
+  "384": {
+    "summary": "Niedersachsen · Wybory lokalne",
+    "whyCorrect": "W tych wyborach w landzie Niedersachsen w dniu głosowania trzeba mieć ukończone 16 lat."
+  },
+  "385": {
+    "summary": "Niedersachsen · Flaga",
+    "whyCorrect": "Kolory flagi landu Niedersachsen od góry to czarny, czerwony, złoty."
+  },
+  "386": {
+    "summary": "Niedersachsen · Edukacja obywatelska",
+    "whyCorrect": "Centrum edukacji obywatelskiej (Landeszentrale) wyjaśnia działanie instytucji i przebieg wyborów w landzie Niedersachsen."
+  },
+  "387": {
+    "summary": "Niedersachsen · Stolica",
+    "whyCorrect": "Hanower to siedziba parlamentu i rządu landu Niedersachsen."
+  },
+  "388": {
+    "summary": "Niedersachsen · Położenie",
+    "whyCorrect": "Szukaj numeru 1 na północnym zachodzie przy Holandii i Morzu Północnym."
+  },
+  "389": {
+    "summary": "Niedersachsen · Szef rządu",
+    "whyCorrect": "W landzie Niedersachsen szef rządu nosi tytuł Ministerpräsident. Wybiera go parlament landu."
+  },
+  "390": {
+    "summary": "Niedersachsen · Polityka zagraniczna",
+    "whyCorrect": "Polityka zagraniczna należy do federacji. Land Niedersachsen nie ma osobnego stanowiska Außenminister."
+  },
+  "391": {
+    "summary": "Nordrhein-Westfalen · Herb",
+    "whyCorrect": "Znakiem rozpoznawczym na ilustracji 2 jest motyw herbowy — falista linia Renu, biały koń i róża."
+  },
+  "392": {
+    "summary": "Nordrhein-Westfalen · Podział administracyjny",
+    "whyCorrect": "Do obszaru Rhein-Sieg-Kreis należy m.in. Siegburg."
+  },
+  "393": {
+    "summary": "Nordrhein-Westfalen · Kadencja parlamentu",
+    "whyCorrect": "Zwykła kadencja parlamentu landu Nordrhein-Westfalen (Landtag) trwa 5 lat."
+  },
+  "394": {
+    "summary": "Nordrhein-Westfalen · Wybory lokalne",
+    "whyCorrect": "W tych wyborach w landzie Nordrhein-Westfalen w dniu głosowania trzeba mieć ukończone 16 lat."
+  },
+  "395": {
+    "summary": "Nordrhein-Westfalen · Flaga",
+    "whyCorrect": "Kolory flagi landu Nordrhein-Westfalen od góry to zielony, biały, czerwony."
+  },
+  "396": {
+    "summary": "Nordrhein-Westfalen · Edukacja obywatelska",
+    "whyCorrect": "Centrum edukacji obywatelskiej (Landeszentrale) wyjaśnia działanie instytucji i przebieg wyborów w landzie Nordrhein-Westfalen."
+  },
+  "397": {
+    "summary": "Nordrhein-Westfalen · Stolica",
+    "whyCorrect": "Düsseldorf to siedziba parlamentu i rządu landu Nordrhein-Westfalen."
+  },
+  "398": {
+    "summary": "Nordrhein-Westfalen · Położenie",
+    "whyCorrect": "Szukaj numeru 3 na zachodzie przy Belgii i Holandii."
+  },
+  "399": {
+    "summary": "Nordrhein-Westfalen · Szef rządu",
+    "whyCorrect": "W landzie Nordrhein-Westfalen szef rządu nosi tytuł Ministerpräsident. Wybiera go parlament landu."
+  },
+  "400": {
+    "summary": "Nordrhein-Westfalen · Polityka zagraniczna",
+    "whyCorrect": "Polityka zagraniczna należy do federacji. Land Nordrhein-Westfalen nie ma osobnego stanowiska Außenminister."
+  },
+  "401": {
+    "summary": "Rheinland-Pfalz · Herb",
+    "whyCorrect": "Znakiem rozpoznawczym na ilustracji 1 jest motyw herbowy — czerwony krzyż, srebrne koło i złoty lew."
+  },
+  "402": {
+    "summary": "Rheinland-Pfalz · Podział administracyjny",
+    "whyCorrect": "Do obszaru Westerwaldkreis należy m.in. Montabaur."
+  },
+  "403": {
+    "summary": "Rheinland-Pfalz · Kadencja parlamentu",
+    "whyCorrect": "Zwykła kadencja parlamentu landu Rheinland-Pfalz (Landtag) trwa 5 lat."
+  },
+  "404": {
+    "summary": "Rheinland-Pfalz · Wybory lokalne",
+    "whyCorrect": "W tych wyborach w landzie Rheinland-Pfalz w dniu głosowania trzeba mieć ukończone 18 lat."
+  },
+  "405": {
+    "summary": "Rheinland-Pfalz · Flaga",
+    "whyCorrect": "Kolory flagi landu Rheinland-Pfalz od góry to czarny, czerwony, złoty."
+  },
+  "406": {
+    "summary": "Rheinland-Pfalz · Edukacja obywatelska",
+    "whyCorrect": "Centrum edukacji obywatelskiej (Landeszentrale) wyjaśnia działanie instytucji i przebieg wyborów w landzie Rheinland-Pfalz."
+  },
+  "407": {
+    "summary": "Rheinland-Pfalz · Stolica",
+    "whyCorrect": "Moguncja to siedziba parlamentu i rządu landu Rheinland-Pfalz."
+  },
+  "408": {
+    "summary": "Rheinland-Pfalz · Położenie",
+    "whyCorrect": "Szukaj numeru 1 na zachodzie przy Luksemburgu i Francji."
+  },
+  "409": {
+    "summary": "Rheinland-Pfalz · Szef rządu",
+    "whyCorrect": "W landzie Rheinland-Pfalz szef rządu nosi tytuł Ministerpräsident. Wybiera go parlament landu."
+  },
+  "410": {
+    "summary": "Rheinland-Pfalz · Polityka zagraniczna",
+    "whyCorrect": "Polityka zagraniczna należy do federacji. Land Rheinland-Pfalz nie ma osobnego stanowiska Außenminister."
+  },
+  "411": {
+    "summary": "Schleswig-Holstein · Herb",
+    "whyCorrect": "Znakiem rozpoznawczym na ilustracji 3 jest motyw herbowy — dwa niebieskie lwy i biały liść pokrzywy."
+  },
+  "412": {
+    "summary": "Schleswig-Holstein · Podział administracyjny",
+    "whyCorrect": "Do obszaru Nordfriesland należy m.in. Husum."
+  },
+  "413": {
+    "summary": "Schleswig-Holstein · Kadencja parlamentu",
+    "whyCorrect": "Zwykła kadencja parlamentu landu Schleswig-Holstein (Landtag) trwa 5 lat."
+  },
+  "414": {
+    "summary": "Schleswig-Holstein · Wybory lokalne",
+    "whyCorrect": "W tych wyborach w landzie Schleswig-Holstein w dniu głosowania trzeba mieć ukończone 16 lat."
+  },
+  "415": {
+    "summary": "Schleswig-Holstein · Flaga",
+    "whyCorrect": "Kolory flagi landu Schleswig-Holstein od góry to niebieski, biały, czerwony."
+  },
+  "416": {
+    "summary": "Schleswig-Holstein · Edukacja obywatelska",
+    "whyCorrect": "W tym landzie materiały publikuje pełnomocnik ds. edukacji obywatelskiej (Landesbeauftragter)."
+  },
+  "417": {
+    "summary": "Schleswig-Holstein · Stolica",
+    "whyCorrect": "Kilonia to siedziba parlamentu i rządu landu Schleswig-Holstein."
+  },
+  "418": {
+    "summary": "Schleswig-Holstein · Położenie",
+    "whyCorrect": "Szukaj numeru 1 na samej północy, między dwoma morzami przy Danii."
+  },
+  "419": {
+    "summary": "Schleswig-Holstein · Szef rządu",
+    "whyCorrect": "W landzie Schleswig-Holstein szef rządu nosi tytuł Ministerpräsident. Wybiera go parlament landu."
+  },
+  "420": {
+    "summary": "Schleswig-Holstein · Polityka zagraniczna",
+    "whyCorrect": "Polityka zagraniczna należy do federacji. Land Schleswig-Holstein nie ma osobnego stanowiska Außenminister."
+  },
+  "421": {
+    "summary": "Saarland · Herb",
+    "whyCorrect": "Znakiem rozpoznawczym na ilustracji 4 jest motyw herbowy — cztery pola z dwoma lwami, krzyżem i trzema orłami."
+  },
+  "422": {
+    "summary": "Saarland · Podział administracyjny",
+    "whyCorrect": "Do obszaru Neunkirchen należy m.in. Ottweiler."
+  },
+  "423": {
+    "summary": "Saarland · Kadencja parlamentu",
+    "whyCorrect": "Zwykła kadencja parlamentu landu Saarland (Landtag) trwa 5 lat."
+  },
+  "424": {
+    "summary": "Saarland · Wybory lokalne",
+    "whyCorrect": "W tych wyborach w landzie Saarland w dniu głosowania trzeba mieć ukończone 18 lat."
+  },
+  "425": {
+    "summary": "Saarland · Flaga",
+    "whyCorrect": "Kolory flagi landu Saarland od góry to czarny, czerwony, złoty."
+  },
+  "426": {
+    "summary": "Saarland · Edukacja obywatelska",
+    "whyCorrect": "Centrum edukacji obywatelskiej (Landeszentrale) wyjaśnia działanie instytucji i przebieg wyborów w landzie Saarland."
+  },
+  "427": {
+    "summary": "Saarland · Stolica",
+    "whyCorrect": "Saarbrücken to siedziba parlamentu i rządu landu Saarland."
+  },
+  "428": {
+    "summary": "Saarland · Położenie",
+    "whyCorrect": "Szukaj numeru 2 na małym obszarze między Francją a Nadrenią-Palatynatem."
+  },
+  "429": {
+    "summary": "Saarland · Szef rządu",
+    "whyCorrect": "W landzie Saarland szef rządu nosi tytuł Ministerpräsident. Wybiera go parlament landu."
+  },
+  "430": {
+    "summary": "Saarland · Polityka zagraniczna",
+    "whyCorrect": "Polityka zagraniczna należy do federacji. Land Saarland nie ma osobnego stanowiska Außenminister."
+  },
+  "431": {
+    "summary": "Sachsen · Herb",
+    "whyCorrect": "Znakiem rozpoznawczym na ilustracji 4 jest motyw herbowy — zielona ukośna wstęga na czarno-złotych pasach."
+  },
+  "432": {
+    "summary": "Sachsen · Podział administracyjny",
+    "whyCorrect": "Do obszaru Vogtlandkreis należy m.in. Plauen."
+  },
+  "433": {
+    "summary": "Sachsen · Kadencja parlamentu",
+    "whyCorrect": "Zwykła kadencja parlamentu landu Sachsen (Landtag) trwa 5 lat."
+  },
+  "434": {
+    "summary": "Sachsen · Wybory lokalne",
+    "whyCorrect": "W tych wyborach w landzie Sachsen w dniu głosowania trzeba mieć ukończone 18 lat."
+  },
+  "435": {
+    "summary": "Sachsen · Flaga",
+    "whyCorrect": "Kolory flagi landu Sachsen od góry to biały, zielony."
+  },
+  "436": {
+    "summary": "Sachsen · Edukacja obywatelska",
+    "whyCorrect": "Centrum edukacji obywatelskiej (Landeszentrale) wyjaśnia działanie instytucji i przebieg wyborów w landzie Sachsen."
+  },
+  "437": {
+    "summary": "Sachsen · Stolica",
+    "whyCorrect": "Drezno to siedziba parlamentu i rządu landu Sachsen."
+  },
+  "438": {
+    "summary": "Sachsen · Położenie",
+    "whyCorrect": "Szukaj numeru 4 na wschodzie przy Polsce i Czechach."
+  },
+  "439": {
+    "summary": "Sachsen · Szef rządu",
+    "whyCorrect": "W landzie Sachsen szef rządu nosi tytuł Ministerpräsident. Wybiera go parlament landu."
+  },
+  "440": {
+    "summary": "Sachsen · Polityka zagraniczna",
+    "whyCorrect": "Polityka zagraniczna należy do federacji. Land Sachsen nie ma osobnego stanowiska Außenminister."
+  },
+  "441": {
+    "summary": "Sachsen-Anhalt · Herb",
+    "whyCorrect": "Znakiem rozpoznawczym na ilustracji 4 jest motyw herbowy — czarny niedźwiedź na czerwonym murze u dołu tarczy."
+  },
+  "442": {
+    "summary": "Sachsen-Anhalt · Podział administracyjny",
+    "whyCorrect": "Do obszaru Börde należy m.in. Haldensleben."
+  },
+  "443": {
+    "summary": "Sachsen-Anhalt · Kadencja parlamentu",
+    "whyCorrect": "Zwykła kadencja parlamentu landu Sachsen-Anhalt (Landtag) trwa 5 lat."
+  },
+  "444": {
+    "summary": "Sachsen-Anhalt · Wybory lokalne",
+    "whyCorrect": "W tych wyborach w landzie Sachsen-Anhalt w dniu głosowania trzeba mieć ukończone 16 lat."
+  },
+  "445": {
+    "summary": "Sachsen-Anhalt · Flaga",
+    "whyCorrect": "Kolory flagi landu Sachsen-Anhalt od góry to żółty, czarny."
+  },
+  "446": {
+    "summary": "Sachsen-Anhalt · Edukacja obywatelska",
+    "whyCorrect": "Centrum edukacji obywatelskiej (Landeszentrale) wyjaśnia działanie instytucji i przebieg wyborów w landzie Sachsen-Anhalt."
+  },
+  "447": {
+    "summary": "Sachsen-Anhalt · Stolica",
+    "whyCorrect": "Magdeburg to siedziba parlamentu i rządu landu Sachsen-Anhalt."
+  },
+  "448": {
+    "summary": "Sachsen-Anhalt · Położenie",
+    "whyCorrect": "Szukaj numeru 3 w centrum między Dolną Saksonią a Brandenburgią."
+  },
+  "449": {
+    "summary": "Sachsen-Anhalt · Szef rządu",
+    "whyCorrect": "W landzie Sachsen-Anhalt szef rządu nosi tytuł Ministerpräsident. Wybiera go parlament landu."
+  },
+  "450": {
+    "summary": "Sachsen-Anhalt · Polityka zagraniczna",
+    "whyCorrect": "Polityka zagraniczna należy do federacji. Land Sachsen-Anhalt nie ma osobnego stanowiska Außenminister."
+  },
+  "451": {
+    "summary": "Thüringen · Herb",
+    "whyCorrect": "Znakiem rozpoznawczym na ilustracji 4 jest motyw herbowy — pasiasty lew otoczony ośmioma gwiazdami."
+  },
+  "452": {
+    "summary": "Thüringen · Podział administracyjny",
+    "whyCorrect": "Do obszaru Wartburgkreis należy m.in. Eisenach."
+  },
+  "453": {
+    "summary": "Thüringen · Kadencja parlamentu",
+    "whyCorrect": "Zwykła kadencja parlamentu landu Thüringen (Landtag) trwa 5 lat."
+  },
+  "454": {
+    "summary": "Thüringen · Wybory lokalne",
+    "whyCorrect": "W tych wyborach w landzie Thüringen w dniu głosowania trzeba mieć ukończone 16 lat."
+  },
+  "455": {
+    "summary": "Thüringen · Flaga",
+    "whyCorrect": "Kolory flagi landu Thüringen od góry to biały, czerwony."
+  },
+  "456": {
+    "summary": "Thüringen · Edukacja obywatelska",
+    "whyCorrect": "Centrum edukacji obywatelskiej (Landeszentrale) wyjaśnia działanie instytucji i przebieg wyborów w landzie Thüringen."
+  },
+  "457": {
+    "summary": "Thüringen · Stolica",
+    "whyCorrect": "Erfurt to siedziba parlamentu i rządu landu Thüringen."
+  },
+  "458": {
+    "summary": "Thüringen · Położenie",
+    "whyCorrect": "Szukaj numeru 2 w centrum między Hesją a Saksonią."
+  },
+  "459": {
+    "summary": "Thüringen · Szef rządu",
+    "whyCorrect": "W landzie Thüringen szef rządu nosi tytuł Ministerpräsident. Wybiera go parlament landu."
+  },
+  "460": {
+    "summary": "Thüringen · Polityka zagraniczna",
+    "whyCorrect": "Polityka zagraniczna należy do federacji. Land Thüringen nie ma osobnego stanowiska Außenminister."
+  }
+}

@@ -53,11 +53,16 @@ const blogPosts = await getCollection('blog');
 const blogLanguage = getBlogLanguages(blogPosts).includes(lang) ? lang : 'de';
 const explainerLanguage = lang === 'ua' ? 'uk' : lang;
 const nativeGuideCopy = {
+    pl: { title: 'Test na obywatelstwo Niemiec po polsku', description: 'Jak wybrać pytania ze swojego landu, odróżnić dwa głosy w wyborach i sprawdzić wynik próbnego testu.' },
+    ro: { title: 'Testul de cetățenie germană explicat în română', description: 'Cum alegi întrebările despre land, cum recunoști o negație în germană și cum îți verifici răspunsurile.' },
+    it: { title: 'Il test di cittadinanza tedesca spiegato in italiano', description: 'Come scegliere le domande del tuo Land, leggere le date storiche e ripassare gli errori della simulazione.' },
+    es: { title: 'El examen de nacionalidad alemana en español', description: 'Cómo elegir las preguntas de tu estado, interpretar palabras compuestas en alemán y practicar con tiempo limitado.' },
+    ps: { title: 'د جرمني تابعیت ازموینه په پښتو', description: 'د ازموینې بڼه، مهمې جرمني کلمې او د خپل ایالت د پوښتنو تمرین وپېژنئ.' },
     ru: { title: 'Тест на гражданство Германии на русском языке', description: 'Как устроен экзамен, какие немецкие слова стоит запомнить и где найти вопросы с объяснениями.' },
     ua: { title: 'Тест на громадянство Німеччини українською', description: 'Як проходить іспит, які німецькі слова варто запам’ятати й де знайти запитання з поясненнями.' },
     ar: { title: 'الامتحان السياسي (اختبار التجنيس): دليل مبسّط بالعربية', description: 'تعرّف على شكل الاختبار وطريقة الاستعداد له، ثم تدرّب على الأسئلة بالألمانية مع ترجمة مساعدة.' },
     fa: { title: 'راهنمای ساده آزمون تابعیت به فارسی و دری', description: 'با ساختار آزمون و روش آمادگی آشنا شوید، سپس پرسش‌های آلمانی را با ترجمه کمکی تمرین کنید.' },
-}[lang as 'ar' | 'fa' | 'ru' | 'ua'];
+}[lang as 'ar' | 'fa' | 'ru' | 'ua' | 'pl' | 'ps' | 'ro' | 'it' | 'es'];
 const nativeExplainers = blogPosts.filter((post) => post.data.contentLang === explainerLanguage);
 /** The short card copy describes the test explainer; other native-language guides keep their own titles. */
 const isNativeTestExplainer = (post: (typeof blogPosts)[number]) => post.slug.startsWith('einbuergerungstest-auf-');

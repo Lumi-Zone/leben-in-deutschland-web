@@ -27,8 +27,48 @@ const generalQuestions = questions.filter((question) => question.area_code !== '
 const groups = Array.from({ length: Math.ceil(generalQuestions.length / 50) }, (_, index) => generalQuestions.slice(index * 50, (index + 1) * 50));
 const url = new URL(getPath(`${lang}/fragen/`), Astro.site).href;
 const testGuide = getSeoLandingContent('einbuergerungstest-online', lang).copy;
-const guideArrow = lang === 'ar' || lang === 'fa' ? '←' : '→';
+const guideArrow = lang === 'ar' || lang === 'fa' || lang === 'ps' ? '←' : '→';
 const explanationGuide = {
+  pl: {
+    title: 'Dlaczego ta odpowiedź jest prawidłowa?',
+    description: 'Przy każdym z 300 pytań ogólnych i 160 pytań o landy znajdziesz wyjaśnienie po polsku. Wybierz 10 pytań ze swojego landu i porównaj je z niemieckim tekstem.',
+    start: 'Zacznij od pierwszego pytania',
+    example: 'O czym decyduje drugi głos?',
+    history: 'Jak mur podzielił Berlin?',
+    daily: 'Co chroni tajemnica korespondencji?',
+  },
+  ro: {
+    title: 'De ce este corect acest răspuns?',
+    description: 'Cele 300 de întrebări generale și cele 160 despre landuri au explicații în română. Alege cele 10 întrebări ale landului tău și compară traducerea cu textul german.',
+    start: 'Începe cu prima întrebare',
+    example: 'Ce rol are al doilea vot?',
+    history: 'Cum a împărțit zidul Berlinul?',
+    daily: 'Ce protejează secretul corespondenței?',
+  },
+  it: {
+    title: 'Perché questa risposta è corretta?',
+    description: 'Le 300 domande generali e le 160 sui Länder hanno una spiegazione in italiano. Scegli le 10 del tuo Land e confronta la traduzione con il testo tedesco.',
+    start: 'Inizia dalla prima domanda',
+    example: 'A cosa serve il secondo voto?',
+    history: 'In che modo il muro divise Berlino?',
+    daily: 'Cosa tutela la segretezza della corrispondenza?',
+  },
+  es: {
+    title: '¿Por qué es correcta esta respuesta?',
+    description: 'Las 300 preguntas generales y las 160 sobre los estados tienen explicaciones en español. Elige las 10 de tu estado y compara la traducción con el texto alemán.',
+    start: 'Empezar por la primera pregunta',
+    example: '¿Para qué sirve el segundo voto?',
+    history: '¿Cómo dividió el muro a Berlín?',
+    daily: '¿Qué protege el secreto de la correspondencia?',
+  },
+  ps: {
+    title: 'ولې دا ځواب سم دی؟',
+    description: 'د ۳۰۰ عمومي او ۱۶۰ ایالتي پوښتنو لپاره پښتو تشریح شته. د خپل ایالت ۱۰ پوښتنې وټاکئ او ژباړه له جرمني متن سره پرتله کړئ.',
+    start: 'له لومړۍ پوښتنې پیل وکړئ',
+    example: 'دویمه رایه څه ټاکي؟',
+    history: 'دېوال برلین څنګه ووېشه؟',
+    daily: 'د لیکونو محرمیت څه خوندي کوي؟',
+  },
   ru: {
     title: 'Почему ответ правильный?',
     description: 'К каждому из 300 общих вопросов и 160 вопросов о землях есть объяснение на русском языке. Выберите свою землю и разберите её 10 вопросов вместе с немецким текстом.',
@@ -61,7 +101,7 @@ const explanationGuide = {
     history: 'دیوار برلین و تقسیم شهر',
     daily: 'محرمانگی نامه‌ها چیست؟',
   },
-}[lang as 'ar' | 'fa' | 'ru' | 'ua'];
+}[lang as 'ar' | 'fa' | 'ru' | 'ua' | 'pl' | 'ps' | 'ro' | 'it' | 'es'];
 const schema = {
   '@context': 'https://schema.org', '@type': 'CollectionPage',
   '@id': `${url}#collection`, url, name: copy.catalog, description: copy.description,

@@ -1,9 +1,9 @@
 ---
-title: "Einbürgerungstest auf Paschtu 2026: einfach erklärt | په پښتو ساده تشریح"
+title: "Einbürgerungstest auf Paschtu: einfach erklärt | په پښتو ساده تشریح"
 seoTitle: "د آلمان د تابعیت ازموینه په پښتو | Einbürgerungstest"
 description: "د آلمان د تابعیت په ازموینه کې څو سم ځوابونه اړین دي؟ د ازموینې د ۳۳ پوښتنو، ۶۰ دقیقو وخت او د خپل ایالت د پوښتنو د تمرین په اړه ولولئ."
 pubDate: 2026-10-15
-updatedDate: 2026-10-15
+updatedDate: 2026-12-31
 author: "Redaktion LiD"
 contentLang: ps
 image: "/blog/covers/einbuergerungstest-auf-paschtu-erklaert.jpg"
@@ -147,5 +147,12 @@ tags: ["Einbürgerungstest", "Paschtu", "Vorbereitung", "BAMF"]
 ### که بریالی نه شم، بیا ازموینه ورکولای شم؟
 هو. د BAMF د معلوماتو له مخې، که له ۱۷ لږ سم ځوابونه ولرئ، کولای شئ بیا ازموینه ورکړئ.
 
+## په پښتو تشریح سره تمرین
+
+په [کتالوګ](/ps/fragen/) کې ۳۰۰ عمومي او د ټولو ایالتونو ۱۶۰ پوښتنې شته. د خپلې ازموینې لپاره ۳۰۰ عمومي او یوازې د خپل ایالت ۱۰ پوښتنې ولولئ. د جرمني متن تر څنګ د هر سم ځواب دلیل په پښتو لوستلی شئ.
+
+د بېلګې په توګه، په [۹۳مه پوښتنه](/ps/frage/93/) کې د **Zweitstimme** مانا څه ده؟ دویمه رایه د یوه ګوند نوملړ ته ورکول کېږي. د [برلین دېوال](/ps/frage/193/) او [د لیکونو محرمیت](/ps/frage/274/) هم تمرین کړئ.
+
 ## بل ګام
-خپل چمتووالی د **[ټولې ۳۰۰ پوښتنې په پښتو](/ps/fragen/)**، **[Bundesland-Fragen im Einbürgerungstest](/de/blog/bundesland-fragen-erklaert/)** او **[Einbürgerungstest 2026: 33 Fragen einfach erklärt](/de/blog/33-fragen-erklaert/)** سره دوام ورکړئ.
+
+[جرمني او پښتو PDF ډاونلوډ کړئ](/ps/einbuergerungstest-fragen-pdf/). لومړی د پښتو ژباړه پټه کړئ او په جرمني ژبه ځواب ورکړئ. بیا [د ۳۳ پوښتنو تمریني ازموینه](/ps/exam/) وکړئ او هغو پوښتنو ته بېرته ورشئ چې ناسم ځواب مو ورکړی دی.

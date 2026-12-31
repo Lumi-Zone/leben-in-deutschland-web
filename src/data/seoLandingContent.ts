@@ -366,7 +366,7 @@ const variants = {
       description: 'Bezpłatnie przygotuj się do testu Leben in Deutschland po polsku: 300 pytań ogólnych, 10 pytań twojego landu, próbny egzamin z 33 pytań i aplikacja.',
       keywords: 'Leben in Deutschland po polsku, test LiD, test Życie w Niemczech, 460 pytań, 310 pytań',
       eyebrow: 'Bezpłatne przygotowanie do LiD', heading: 'Ćwicz test Leben in Deutschland online',
-      directAnswer: 'Tak. Tutaj możesz bezpłatnie w przeglądarce ćwiczyć wszystkie 300 pytań ogólnych i 10 pytań twojego kraju związkowego, a potem rozwiązać próbny egzamin z 33 pytań.',
+      directAnswer: 'Tak. Tutaj możesz bezpłatnie w przeglądarce ćwiczyć wszystkie 300 pytań ogólnych i 10 pytań twojego kraju związkowego, a potem rozwiązać próbny egzamin z 33 pytań. Każde pytanie ma wyjaśnienie po polsku.',
       officialExamNote: 'Ważne: uznawany egzamin odbywa się w akredytowanym ośrodku egzaminacyjnym. Ta strona i aplikacja służą wyłącznie do przygotowania.',
       practiceCta: 'Ćwicz pytania', examCta: 'Rozpocznij test z 33 pytań', appCta: 'Zobacz aplikację',
       faq: [
@@ -394,7 +394,7 @@ const variants = {
       description: 'د Leben in Deutschland ازموینې لپاره وړیا چمتووالی په پښتو: ۳۰۰ عمومي پوښتنې، ستاسو د ایالت ۱۰ پوښتنې، د ۳۳ پوښتنو ازمایښتي ازموینه او اپلیکېشن.',
       keywords: 'Leben in Deutschland په پښتو, د آلمان ژوند ازموینه, LiD ازموینه, ۴۶۰ پوښتنې, ۳۱۰ پوښتنې',
       eyebrow: 'د LiD ازموینې لپاره وړیا چمتووالی', heading: 'د Leben in Deutschland ازموینه آنلاین تمرین کړئ',
-      directAnswer: 'هو. دلته کولای شئ ټولې ۳۰۰ عمومي پوښتنې او د خپل ایالت ۱۰ پوښتنې وړیا په براوزر کې تمرین کړئ، او بیا د ۳۳ پوښتنو ازمایښتي ازموینه ورکړئ.',
+      directAnswer: 'هو. دلته کولای شئ ټولې ۳۰۰ عمومي پوښتنې او د خپل ایالت ۱۰ پوښتنې وړیا په براوزر کې تمرین کړئ، او بیا د ۳۳ پوښتنو ازمایښتي ازموینه ورکړئ. د هرې پوښتنې تشریح په پښتو شته.',
       officialExamNote: 'مهم: منل شوې ازموینه په یوه مجاز ازموینځي کې اخیستل کېږي. دا وېب‌پاڼه او اپلیکېشن یوازې د چمتووالي لپاره دي.',
       practiceCta: 'پوښتنې تمرین کړئ', examCta: 'د ۳۳ پوښتنو ازموینه پیل کړئ', appCta: 'اپلیکېشن وګورئ',
       faq: [
@@ -408,7 +408,7 @@ const variants = {
       description: 'Pregătește-te gratuit pentru testul Leben in Deutschland în română: 300 de întrebări generale, 10 întrebări ale landului tău, simulare cu 33 de întrebări și aplicație.',
       keywords: 'Leben in Deutschland în română, test LiD, testul Viața în Germania, 460 întrebări, 310 întrebări',
       eyebrow: 'Pregătire gratuită pentru LiD', heading: 'Exersează testul Leben in Deutschland online',
-      directAnswer: 'Da. Aici poți exersa gratuit în browser toate cele 300 de întrebări generale și cele 10 întrebări ale landului tău, apoi poți da o simulare de examen cu 33 de întrebări.',
+      directAnswer: 'Da. Aici poți exersa gratuit în browser toate cele 300 de întrebări generale și cele 10 întrebări ale landului tău, apoi poți da o simulare de examen cu 33 de întrebări. Fiecare întrebare are o explicație în română.',
       officialExamNote: 'Important: examenul recunoscut se susține la un centru de examinare autorizat. Acest site și aplicația servesc doar pregătirii.',
       practiceCta: 'Exersează întrebările', examCta: 'Începe testul cu 33 de întrebări', appCta: 'Vezi aplicația',
       faq: [
@@ -422,7 +422,7 @@ const variants = {
       description: 'Preparati gratis al test Leben in Deutschland in italiano: 300 domande generali, le 10 domande del tuo Land, simulazione da 33 domande e app.',
       keywords: 'Leben in Deutschland in italiano, test LiD, test Vivere in Germania, 460 domande, 310 domande',
       eyebrow: 'Preparazione gratuita al LiD', heading: 'Esercitati online per il test Leben in Deutschland',
-      directAnswer: 'Sì. Qui puoi esercitarti gratis nel browser su tutte le 300 domande generali e sulle 10 domande del tuo Land, poi fare una simulazione d’esame con 33 domande.',
+      directAnswer: 'Sì. Qui puoi esercitarti gratis nel browser su tutte le 300 domande generali e sulle 10 domande del tuo Land, poi fare una simulazione d’esame con 33 domande. Ogni domanda ha una spiegazione in italiano.',
       officialExamNote: 'Importante: l’esame riconosciuto si svolge presso un centro d’esame autorizzato. Questo sito e l’app servono solo alla preparazione.',
       practiceCta: 'Esercitati con le domande', examCta: 'Inizia il test da 33 domande', appCta: 'Scopri l’app',
       faq: [
@@ -436,7 +436,7 @@ const variants = {
       description: 'Prepárate gratis para el test Leben in Deutschland en español: 300 preguntas generales, las 10 de tu estado federado, simulacro de 33 preguntas y app.',
       keywords: 'Leben in Deutschland en español, test LiD, test Vivir en Alemania, 460 preguntas, 310 preguntas',
       eyebrow: 'Preparación gratuita para el LiD', heading: 'Practica el test Leben in Deutschland online',
-      directAnswer: 'Sí. Aquí puedes practicar gratis en el navegador las 300 preguntas generales y las 10 preguntas de tu estado federado, y después hacer un simulacro de examen de 33 preguntas.',
+      directAnswer: 'Sí. Aquí puedes practicar gratis en el navegador las 300 preguntas generales y las 10 preguntas de tu estado federado, y después hacer un simulacro de examen de 33 preguntas. Cada pregunta incluye una explicación en español.',
       officialExamNote: 'Importante: el examen reconocido se realiza en un centro de examen autorizado. Esta web y la app sirven solo para prepararte.',
       practiceCta: 'Practicar preguntas', examCta: 'Empezar test de 33 preguntas', appCta: 'Ver la app',
       faq: [
@@ -536,7 +536,7 @@ const variants = {
       description: 'Bezpłatnie ćwicz test na obywatelstwo Niemiec (Einbürgerungstest) po polsku: 300 pytań ogólnych BAMF, 10 pytań landu, test z 33 pytań i aplikacja.',
       keywords: 'test na obywatelstwo Niemiec, Einbürgerungstest po polsku, pytania na obywatelstwo, 310 pytań, 460 pytań',
       eyebrow: 'Przygotowanie do testu na obywatelstwo', heading: 'Ćwicz test na obywatelstwo Niemiec online',
-      directAnswer: 'Możesz bezpłatnie ćwiczyć 310 pytań, które dotyczą właśnie ciebie: 300 ogólnych i 10 pytań twojego kraju związkowego. Próbny egzamin losuje z nich 33 pytania.',
+      directAnswer: 'Możesz bezpłatnie ćwiczyć 310 pytań, które dotyczą właśnie ciebie: 300 ogólnych i 10 pytań twojego kraju związkowego. Próbny egzamin losuje z nich 33 pytania. Każde pytanie ma wyjaśnienie po polsku.',
       officialExamNote: 'Próbny egzamin online nie jest oficjalnym egzaminem. Zapisy i uznawany egzamin odbywają się w akredytowanym ośrodku egzaminacyjnym.',
       practiceCta: 'Ćwicz pytania', examCta: 'Wypróbuj egzamin', appCta: 'Aplikacja na iOS i Androida',
       faq: [
@@ -564,7 +564,7 @@ const variants = {
       description: 'د آلمان د تابعیت ازموینه (Einbürgerungstest) په پښتو وړیا تمرین کړئ: د BAMF ۳۰۰ عمومي پوښتنې، د ایالت ۱۰ پوښتنې، د ۳۳ پوښتنو ازموینه او اپلیکېشن.',
       keywords: 'د آلمان د تابعیت ازموینه, Einbürgerungstest په پښتو, د تابعیت پوښتنې, ۳۱۰ پوښتنې, ۴۶۰ پوښتنې',
       eyebrow: 'د تابعیت ازموینې ته چمتووالی', heading: 'د آلمان د تابعیت ازموینه آنلاین تمرین کړئ',
-      directAnswer: 'تاسو کولای شئ هغه ۳۱۰ پوښتنې وړیا تمرین کړئ چې تاسو پورې اړه لري: ۳۰۰ عمومي پوښتنې او د خپل ایالت ۱۰ پوښتنې. ازمایښتي ازموینه له دې منځه ۳۳ پوښتنې ټاکي.',
+      directAnswer: 'تاسو کولای شئ هغه ۳۱۰ پوښتنې وړیا تمرین کړئ چې تاسو پورې اړه لري: ۳۰۰ عمومي پوښتنې او د خپل ایالت ۱۰ پوښتنې. ازمایښتي ازموینه له دې منځه ۳۳ پوښتنې ټاکي. د هرې پوښتنې تشریح په پښتو شته.',
       officialExamNote: 'آنلاین ازمایښتي ازموینه رسمي ازموینه نه ده. نوم‌لیکنه او منل شوې ازموینه په یوه مجاز ازموینځي کې کېږي.',
       practiceCta: 'د تابعیت پوښتنې تمرین کړئ', examCta: 'ازموینه وازمویئ', appCta: 'د iOS او Android اپلیکېشن',
       faq: [
@@ -578,7 +578,7 @@ const variants = {
       description: 'Exersează gratuit testul de cetățenie germană (Einbürgerungstest) în română: 300 de întrebări generale BAMF, 10 întrebări ale landului, test cu 33 de întrebări și aplicație.',
       keywords: 'testul de cetățenie germană, Einbürgerungstest în română, întrebări cetățenie Germania, 310 întrebări, 460 întrebări',
       eyebrow: 'Pregătire pentru testul de cetățenie', heading: 'Exersează testul de cetățenie germană online',
-      directAnswer: 'Poți exersa gratuit cele 310 întrebări relevante pentru tine: 300 de întrebări generale și cele 10 întrebări ale landului tău. Simularea alege dintre ele 33 de întrebări.',
+      directAnswer: 'Poți exersa gratuit cele 310 întrebări relevante pentru tine: 300 de întrebări generale și cele 10 întrebări ale landului tău. Simularea alege dintre ele 33 de întrebări. Fiecare întrebare are o explicație în română.',
       officialExamNote: 'Simularea online nu este un examen oficial. Înscrierea și examenul recunoscut au loc la un centru de examinare autorizat.',
       practiceCta: 'Exersează întrebările', examCta: 'Simulează examenul', appCta: 'Aplicația pentru iOS și Android',
       faq: [
@@ -592,7 +592,7 @@ const variants = {
       description: 'Esercitati gratis per il test di cittadinanza tedesca (Einbürgerungstest) in italiano: 300 domande generali BAMF, 10 domande del Land, test da 33 domande e app.',
       keywords: 'test di cittadinanza tedesca, Einbürgerungstest in italiano, domande cittadinanza Germania, 310 domande, 460 domande',
       eyebrow: 'Preparazione al test di cittadinanza', heading: 'Esercitati online per il test di cittadinanza tedesca',
-      directAnswer: 'Puoi esercitarti gratis sulle 310 domande che ti riguardano: 300 domande generali e le 10 domande del tuo Land. La simulazione ne sceglie 33.',
+      directAnswer: 'Puoi esercitarti gratis sulle 310 domande che ti riguardano: 300 domande generali e le 10 domande del tuo Land. La simulazione ne sceglie 33. Ogni domanda ha una spiegazione in italiano.',
       officialExamNote: 'La simulazione online non è un esame ufficiale. L’iscrizione e l’esame riconosciuto avvengono presso un centro d’esame autorizzato.',
       practiceCta: 'Esercitati con le domande', examCta: 'Simula l’esame', appCta: 'App per iOS e Android',
       faq: [
@@ -606,7 +606,7 @@ const variants = {
       description: 'Practica gratis el examen de ciudadanía alemana (Einbürgerungstest) en español: 300 preguntas generales del BAMF, 10 de tu estado, test de 33 preguntas y app.',
       keywords: 'examen de ciudadanía alemana, Einbürgerungstest en español, preguntas nacionalidad alemana, 310 preguntas, 460 preguntas',
       eyebrow: 'Preparación para el examen de ciudadanía', heading: 'Practica el examen de ciudadanía alemana online',
-      directAnswer: 'Puedes practicar gratis las 310 preguntas que te corresponden: 300 preguntas generales y las 10 de tu estado federado. El simulacro elige 33 de ellas.',
+      directAnswer: 'Puedes practicar gratis las 310 preguntas que te corresponden: 300 preguntas generales y las 10 de tu estado federado. El simulacro elige 33 de ellas. Cada pregunta incluye una explicación en español.',
       officialExamNote: 'El simulacro online no es un examen oficial. La inscripción y el examen reconocido se realizan en un centro de examen autorizado.',
       practiceCta: 'Practicar preguntas', examCta: 'Simular el examen', appCta: 'App para iOS y Android',
       faq: [

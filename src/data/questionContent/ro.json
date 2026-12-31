@@ -1,0 +1,1842 @@
+{
+  "1": {
+    "summary": "Drepturi fundamentale · Meinungsfreiheit",
+    "whyCorrect": "Libertatea de exprimare protejează inclusiv criticile publice la adresa guvernului."
+  },
+  "2": {
+    "summary": "Drepturi fundamentale · Religionsunterricht",
+    "whyCorrect": "Până la 14 ani, părinții decid participarea la orele de religie. Apoi decide copilul."
+  },
+  "3": {
+    "summary": "Principii constituționale · Rechtsstaat",
+    "whyCorrect": "Atât locuitorii, cât și autoritățile trebuie să respecte legea."
+  },
+  "4": {
+    "summary": "Drepturi fundamentale · Grundrecht",
+    "whyCorrect": "Articolul 5 garantează dreptul de a exprima opinii proprii."
+  },
+  "5": {
+    "summary": "Alegeri și participare · Freie Wahlen",
+    "whyCorrect": "Alegătorul decide singur, fără presiuni sau teamă de represalii."
+  },
+  "6": {
+    "summary": "Principii constituționale · Grundgesetz",
+    "whyCorrect": "Aceasta este denumirea oficială a Constituției Germaniei din 1949."
+  },
+  "7": {
+    "summary": "Drepturi fundamentale · Glaubensfreiheit",
+    "whyCorrect": "Articolul 4 protejează libertatea credinței și a conștiinței, inclusiv dreptul de a nu avea o religie."
+  },
+  "8": {
+    "summary": "Drepturi fundamentale · Gleichheit",
+    "whyCorrect": "Egalitatea în fața legii nu garantează averi egale."
+  },
+  "9": {
+    "summary": "Drepturi fundamentale · Asyl",
+    "whyCorrect": "Azilul protejează străinii persecutați din motive politice."
+  },
+  "10": {
+    "summary": "Drepturi fundamentale · Geldstrafe",
+    "whyCorrect": "Instanța poate aplica o amendă prevăzută de lege."
+  },
+  "11": {
+    "summary": "Principii constituționale · Verfassung",
+    "whyCorrect": "Grundgesetz înseamnă „Lege fundamentală”. Ea este constituția statului german."
+  },
+  "12": {
+    "summary": "Drepturi fundamentale · Pressefreiheit",
+    "whyCorrect": "Libertatea presei este un drept fundamental. Un partid nu o poate elimina printr-o simplă decizie."
+  },
+  "13": {
+    "summary": "Organe constituționale · Opposition",
+    "whyCorrect": "Deputații din afara partidelor de guvernământ formează opoziția și controlează activitatea guvernului."
+  },
+  "14": {
+    "summary": "Drepturi fundamentale · Meinung im Internet",
+    "whyCorrect": "Libertatea de exprimare se aplică și opiniilor publicate online."
+  },
+  "15": {
+    "summary": "Drepturi fundamentale · Zwangsarbeit",
+    "whyCorrect": "Articolul 12 interzice munca forțată, cu excepții strict limitate."
+  },
+  "16": {
+    "summary": "Drepturi fundamentale · Persönliche Ehre",
+    "whyCorrect": "Afirmațiile false despre o persoană îi pot afecta reputația."
+  },
+  "17": {
+    "summary": "Drepturi fundamentale · Gleichbehandlung",
+    "whyCorrect": "Statul nu poate trata cetățenii diferit fără o justificare obiectivă."
+  },
+  "18": {
+    "summary": "Drepturi fundamentale · Menschenwürde",
+    "whyCorrect": "Articolul 1 obligă autoritățile să respecte și să protejeze demnitatea fiecărei persoane."
+  },
+  "19": {
+    "summary": "Drepturi fundamentale · Freizügigkeit",
+    "whyCorrect": "Este libertatea de a alege unde locuiești, de exemplu să te muți din Bonn la Berlin."
+  },
+  "20": {
+    "summary": "Organe constituționale · Verfassungswidrig",
+    "whyCorrect": "Instaurarea unei dictaturi ar distruge ordinea democratică protejată de Constituție."
+  },
+  "21": {
+    "summary": "Simboluri naționale · Bundeswappen",
+    "whyCorrect": "În imaginea 1, acvila neagră are ciocul și ghearele roșii pe fond auriu."
+  },
+  "22": {
+    "summary": "Principii constituționale · Republik",
+    "whyCorrect": "Șeful statului este ales pentru un mandat limitat. Funcția nu se moștenește."
+  },
+  "23": {
+    "summary": "Protecție socială · Erwerbstätige",
+    "whyCorrect": "Majoritatea persoanelor care lucrează sunt salariate la o firmă sau instituție."
+  },
+  "24": {
+    "summary": "Federalism · Bundesländer",
+    "whyCorrect": "Cele 13 landuri teritoriale și cele 3 orașe-land însumează 16 landuri."
+  },
+  "25": {
+    "summary": "Federalism · Elsass-Lothringen",
+    "whyCorrect": "Alsacia și Lorena se află astăzi în Franța."
+  },
+  "26": {
+    "summary": "Principii constituționale · Artikel 20",
+    "whyCorrect": "Constituția îmbină democrația, protecția socială și federalismul."
+  },
+  "27": {
+    "summary": "Principii constituționale · Bundesstaat",
+    "whyCorrect": "Competențele sunt împărțite între federație și landuri."
+  },
+  "28": {
+    "summary": "Organe constituționale · Bundestagswahl",
+    "whyCorrect": "Cetățenii cu drept de vot aleg direct deputații din Bundestag."
+  },
+  "29": {
+    "summary": "Simboluri naționale · Bundesadler",
+    "whyCorrect": "Adler înseamnă acvilă. Pe stemă apare cu aripile întinse."
+  },
+  "30": {
+    "summary": "Principii constituționale · Pressezensur",
+    "whyCorrect": "Presa liberă publică articole fără aprobarea prealabilă a autorităților."
+  },
+  "31": {
+    "summary": "Organe constituționale · Koalition",
+    "whyCorrect": "Partidele convin asupra unui program pentru a guverna împreună."
+  },
+  "32": {
+    "summary": "Principii constituționale · Presse",
+    "whyCorrect": "Presa supraveghează autoritățile fără a fi una dintre cele trei puteri ale statului."
+  },
+  "33": {
+    "summary": "Diversitate religioasă · Religionsgemeinschaften",
+    "whyCorrect": "Nu există biserică de stat. Comunitățile religioase se administrează singure în limitele legii."
+  },
+  "34": {
+    "summary": "Principii constituționale · Monarchie",
+    "whyCorrect": "Germania are un președinte ales, nu un monarh ereditar."
+  },
+  "35": {
+    "summary": "Protecție socială · Sozialabgaben",
+    "whyCorrect": "Contribuțiile din salarii finanțează, de exemplu, sistemul public de pensii."
+  },
+  "36": {
+    "summary": "Protecție socială · Krankenversicherung",
+    "whyCorrect": "Asigurarea de sănătate acoperă costuri de tratament și reduce riscul financiar al bolii."
+  },
+  "37": {
+    "summary": "Federalism · Ministerpräsident",
+    "whyCorrect": "Acesta este titlul șefului guvernului în majoritatea landurilor. Orașele-land folosesc alte titluri."
+  },
+  "38": {
+    "summary": "Federalism · Föderalismus",
+    "whyCorrect": "Germania este un singur stat în care landurile au parlamente și competențe legislative proprii."
+  },
+  "39": {
+    "summary": "Federalism · Landesregierung",
+    "whyCorrect": "Fiecare land are un executiv propriu care se ocupă de problemele regionale."
+  },
+  "40": {
+    "summary": "Simboluri naționale · Nationalhymne",
+    "whyCorrect": "Imnul este a treia strofă din „Cântecul germanilor”. La început sunt enumerate trei valori."
+  },
+  "41": {
+    "summary": "Principii constituționale · Parteienvielfalt",
+    "whyCorrect": "Partidele reprezintă opiniile diferite ale cetățenilor."
+  },
+  "42": {
+    "summary": "Organe constituționale · Gesetzgebung",
+    "whyCorrect": "Bundestagul adoptă legile federale cu participarea Bundesratului."
+  },
+  "43": {
+    "summary": "Organe constituționale · Parteiverbot",
+    "whyCorrect": "Curtea Constituțională Federală decide dacă interzice un partid care combate ordinea democratică."
+  },
+  "44": {
+    "summary": "Organe constituționale · Bundespräsident",
+    "whyCorrect": "Președintele este ales de Adunarea Federală, prin vot indirect."
+  },
+  "45": {
+    "summary": "Protecție socială · Pflegeversicherung",
+    "whyCorrect": "Asigurările sociale includ sprijin pentru îngrijirea de lungă durată."
+  },
+  "46": {
+    "summary": "Atribuțiile statului · Infrastruktur",
+    "whyCorrect": "Drumurile și școlile asigură accesul la transport și educație."
+  },
+  "47": {
+    "summary": "Atribuțiile statului · Urlaubsreisen",
+    "whyCorrect": "Dreptul la concediu nu obligă statul să plătească excursii."
+  },
+  "48": {
+    "summary": "Organe constituționale · Bürgerversammlung",
+    "whyCorrect": "Adunarea cetățenilor discută probleme locale și nu este un organ constituțional federal."
+  },
+  "49": {
+    "summary": "Federalism · Schulpolitik",
+    "whyCorrect": "Fiecare land stabilește programele școlare, de aceea ele pot varia."
+  },
+  "50": {
+    "summary": "Istoria după 1945 · Soziale Marktwirtschaft",
+    "whyCorrect": "Concurența se combină cu protecția socială, de exemplu asigurarea de șomaj."
+  },
+  "51": {
+    "summary": "Principii constituționale · Willkür",
+    "whyCorrect": "Privarea de libertate necesită un temei legal. Paza privată nu poate acționa arbitrar."
+  },
+  "52": {
+    "summary": "Principii constituționale · Volkssouveränität",
+    "whyCorrect": "Puterea vine de la popor, care își alege reprezentanții."
+  },
+  "53": {
+    "summary": "Principii constituționale · Rechtsstaat",
+    "whyCorrect": "Și autoritățile respectă legea. Deciziile lor pot fi contestate."
+  },
+  "54": {
+    "summary": "Principii constituționale · Gewaltenteilung",
+    "whyCorrect": "O directivă este o instrucțiune. Puterile sunt legislativă, executivă și judecătorească."
+  },
+  "55": {
+    "summary": "Organe constituționale · Reichstag",
+    "whyCorrect": "Cupola de sticlă identifică sediul Bundestagului din Berlin."
+  },
+  "56": {
+    "summary": "Administrație locală · Ordnungsamt",
+    "whyCorrect": "Acest serviciu municipal verifică, de exemplu, respectarea regulilor de parcare."
+  },
+  "57": {
+    "summary": "Organe constituționale · Bundestagspräsident",
+    "whyCorrect": "Prin tradiție, grupul cel mai numeros propune candidatul. Deputații votează."
+  },
+  "58": {
+    "summary": "Organe constituționale · Ernennung",
+    "whyCorrect": "Cancelarul propune miniștrii, iar președintele îi numește."
+  },
+  "59": {
+    "summary": "Partide politice · Jüdische Gemeinde",
+    "whyCorrect": "Un document din 321 atestă prezența evreilor la Köln acum circa 1700 de ani."
+  },
+  "60": {
+    "summary": "Principii constituționale · Legislative",
+    "whyCorrect": "Bundestagul și Bundesratul participă la elaborarea legilor. Aceasta este funcția legislativă."
+  },
+  "61": {
+    "summary": "Principii constituționale · Volk",
+    "whyCorrect": "Parlamentul își primește mandatul de la cetățenii care îl aleg."
+  },
+  "62": {
+    "summary": "Alegeri și participare · Landtagswahl",
+    "whyCorrect": "Landtag este parlamentul unui land, iar Wahl înseamnă alegeri."
+  },
+  "63": {
+    "summary": "Principii constituționale · Exekutive",
+    "whyCorrect": "Instanțele judecă independent de puterea executivă."
+  },
+  "64": {
+    "summary": "Federalism · Bund, Länder, Kommunen",
+    "whyCorrect": "Sunt nivelurile federal, regional și local, în această ordine."
+  },
+  "65": {
+    "summary": "Organe constituționale · Bundeskabinett",
+    "whyCorrect": "Bundestagul alege cancelarul. Cancelarul propune miniștrii."
+  },
+  "66": {
+    "summary": "Simboluri naționale · Berlin und München",
+    "whyCorrect": "Comunitățile evreiești din aceste două orașe sunt printre cele mai mari după numărul de membri."
+  },
+  "67": {
+    "summary": "Federalism · Bildung",
+    "whyCorrect": "Ministerele educației din fiecare land organizează sistemul școlar."
+  },
+  "68": {
+    "summary": "Atribuțiile statului · Schulaufsicht",
+    "whyCorrect": "Articolul 7 încredințează statului supravegherea întregului sistem școlar."
+  },
+  "69": {
+    "summary": "Administrație locală · Gemeinde",
+    "whyCorrect": "Comuna este nivelul cel mai apropiat de locuitori și rezolvă probleme locale."
+  },
+  "70": {
+    "summary": "Organe constituționale · Kanzlerwahl",
+    "whyCorrect": "Președintele propune candidatul Bundestagului și îi înmânează actul de numire după alegere."
+  },
+  "71": {
+    "summary": "Organe constituționale · Bundeskanzleramt",
+    "whyCorrect": "La Berlin se află atât Cancelaria Federală, cât și Bundestagul."
+  },
+  "72": {
+    "summary": "Organe constituționale · Bundeskanzler",
+    "whyCorrect": "La 6 mai 2025, Bundestagul l-a ales cancelar pe Friedrich Merz."
+  },
+  "73": {
+    "summary": "Partide politice · Fraktionen",
+    "whyCorrect": "După alegerile din 2025, grupul comun CDU/CSU are cele mai multe mandate, urmat de AfD."
+  },
+  "74": {
+    "summary": "Organe constituționale · Bundestag",
+    "whyCorrect": "Bundestagul reprezintă toată țara, iar Landtagul un singur land."
+  },
+  "75": {
+    "summary": "Organe constituționale · Staatsoberhaupt",
+    "whyCorrect": "În 2022 Frank-Walter Steinmeier a fost reales președinte pentru al doilea mandat."
+  },
+  "76": {
+    "summary": "Partide politice · CDU",
+    "whyCorrect": "În Christlich Demokratische Union, ultimul cuvânt înseamnă uniune."
+  },
+  "77": {
+    "summary": "Atribuțiile statului · Bundeswehr",
+    "whyCorrect": "Sunt forțele armate germane. Misiunea principală este apărarea țării."
+  },
+  "78": {
+    "summary": "Partide politice · SPD",
+    "whyCorrect": "În Sozialdemokratische Partei Deutschlands litera D se referă la Germania."
+  },
+  "79": {
+    "summary": "Partide politice · FDP",
+    "whyCorrect": "În Freie Demokratische Partei, Freie înseamnă „liber”."
+  },
+  "80": {
+    "summary": "Organe constituționale · Bundesverfassungsgericht",
+    "whyCorrect": "Curtea interpretează Constituția și verifică dacă legile o respectă."
+  },
+  "81": {
+    "summary": "Organe constituționale · Kanzlerwahl",
+    "whyCorrect": "Cetățenii aleg deputații, iar deputații aleg cancelarul."
+  },
+  "82": {
+    "summary": "Organe constituționale · Kabinett",
+    "whyCorrect": "Cancelarul conduce guvernul și stabilește liniile politicii sale."
+  },
+  "83": {
+    "summary": "Organe constituționale · Artikel 63",
+    "whyCorrect": "Bundestagul alege cancelarul, iar președintele îl numește oficial."
+  },
+  "84": {
+    "summary": "Organe constituționale · Repräsentation",
+    "whyCorrect": "În vizitele de stat, președintele reprezintă Germania."
+  },
+  "85": {
+    "summary": "Organe constituționale · Bundesrat",
+    "whyCorrect": "Fiecare guvern de land trimite membri în Bundesrat."
+  },
+  "86": {
+    "summary": "Organe constituționale · Bundesversammlung",
+    "whyCorrect": "Președintele este ales de deputații Bundestagului și un număr egal de delegați ai landurilor."
+  },
+  "87": {
+    "summary": "Organe constituționale · Staatsoberhaupt",
+    "whyCorrect": "Președintele este șeful statului, cancelarul conduce guvernul."
+  },
+  "88": {
+    "summary": "Organe constituționale · Opposition",
+    "whyCorrect": "Deputații opoziției controlează guvernul adresând întrebări miniștrilor."
+  },
+  "89": {
+    "summary": "Organe constituționale · Fraktion",
+    "whyCorrect": "Deputații unui partid formează un grup pentru a lucra împreună în parlament."
+  },
+  "90": {
+    "summary": "Organe constituționale · Mitwirkung der Länder",
+    "whyCorrect": "Prin Bundesrat, landurile participă la adoptarea legilor federale."
+  },
+  "91": {
+    "summary": "Organe constituționale · Mehrheitswechsel",
+    "whyCorrect": "Un nou guvern de land poate vota diferit și schimba majoritatea în Bundesrat."
+  },
+  "92": {
+    "summary": "Partide politice · CSU",
+    "whyCorrect": "În Christlich-Soziale Union, S înseamnă „socială”."
+  },
+  "93": {
+    "summary": "Alegeri și participare · Zweitstimme",
+    "whyCorrect": "Al doilea vot merge la lista unui partid. Ponderea acestor voturi determină proporția mandatelor."
+  },
+  "94": {
+    "summary": "Alegeri și participare · Wahlalter",
+    "whyCorrect": "La data alegerilor pentru Bundestag trebuie să ai 18 ani împliniți."
+  },
+  "95": {
+    "summary": "Obligații · Schulpflicht",
+    "whyCorrect": "Copiii de vârstă școlară au obligația să frecventeze școala."
+  },
+  "96": {
+    "summary": "Obligații · Holocaustleugnung",
+    "whyCorrect": "Negarea publică a Holocaustului care poate tulbura pacea publică se pedepsește cu amendă sau până la cinci ani de închisoare."
+  },
+  "97": {
+    "summary": "Protecție socială · Sozialversicherung",
+    "whyCorrect": "Angajatorul virează de regulă contribuțiile obligatorii la plata salariului."
+  },
+  "98": {
+    "summary": "Organe constituționale · Fraktionswechsel",
+    "whyCorrect": "Deputatul își păstrează mandatul când schimbă grupul. Coaliția poate pierde majoritatea."
+  },
+  "99": {
+    "summary": "Protecție socială · Beiträge",
+    "whyCorrect": "Cele mai multe contribuții sociale sunt împărțite între angajat și angajator."
+  },
+  "100": {
+    "summary": "Protecție socială · Lebensversicherung",
+    "whyCorrect": "Asigurarea de viață este de regulă un contract privat, separat de sistemul obligatoriu."
+  },
+  "101": {
+    "summary": "Drepturi fundamentale · Gewerkschaften",
+    "whyCorrect": "Sindicatele negociază salariile în numele angajaților."
+  },
+  "102": {
+    "summary": "Dreptul în viața de zi cu zi · Bundesverdienstkreuz",
+    "whyCorrect": "Distincția răsplătește merite deosebite pentru societate, inclusiv în cultură."
+  },
+  "103": {
+    "summary": "Partide politice · Ampelkoalition",
+    "whyCorrect": "Culorile semaforului corespund SPD (roșu), FDP (galben) și Verzilor."
+  },
+  "104": {
+    "summary": "Dreptul în viața de zi cu zi · Kündigungsschutz",
+    "whyCorrect": "Sarcina angajatei nu poate fi motivul concedierii."
+  },
+  "105": {
+    "summary": "Obligații · Auszählung",
+    "whyCorrect": "După închiderea secției, comisia deschide urna și numără voturile."
+  },
+  "106": {
+    "summary": "Obligații · Wahlhelfer",
+    "whyCorrect": "Voluntarii stabilesc rezultatul secției verificând și numărând buletinele."
+  },
+  "107": {
+    "summary": "Alegeri și participare · Wahlperiode",
+    "whyCorrect": "Articolul 39 stabilește un mandat de patru ani pentru Bundestag."
+  },
+  "108": {
+    "summary": "Alegeri și participare · Wahlberechtigung",
+    "whyCorrect": "La alegerile federale contează cetățenia germană și vârsta de cel puțin 18 ani."
+  },
+  "109": {
+    "summary": "Alegeri și participare · Bundestagswahlen",
+    "whyCorrect": "Intervalul normal este de patru ani. Alegerile anticipate sunt o excepție."
+  },
+  "110": {
+    "summary": "Alegeri și participare · Amtszeit",
+    "whyCorrect": "Bundestagul este ales pentru patru ani, președintele pentru cinci."
+  },
+  "111": {
+    "summary": "Alegeri și participare · Israel",
+    "whyCorrect": "Este interzis apelul public la distrugerea Israelului. Critica unui guvern este altceva."
+  },
+  "112": {
+    "summary": "Alegeri și participare · Wahlgeheimnis",
+    "whyCorrect": "Cabina permite alegătorului să voteze fără să fie văzut."
+  },
+  "113": {
+    "summary": "Alegeri și participare · Stimmenmehrheit",
+    "whyCorrect": "Partidul cu cele mai multe voturi este primul chiar și sub 50%."
+  },
+  "114": {
+    "summary": "Alegeri și participare · Wahlrecht",
+    "whyCorrect": "Participarea este voluntară. Alegătorul poate să se abțină."
+  },
+  "115": {
+    "summary": "Alegeri și participare · Aktives Wahlrecht",
+    "whyCorrect": "Dreptul activ permite să votezi, cel pasiv să candidezi."
+  },
+  "116": {
+    "summary": "Alegeri și participare · Wählen",
+    "whyCorrect": "Când îți dai votul, îți exerciți dreptul electoral activ."
+  },
+  "117": {
+    "summary": "Alegeri și participare · Fünfprozenthürde",
+    "whyCorrect": "Pragul obișnuit este de 5% din voturile secunde la nivel național. Există excepții."
+  },
+  "118": {
+    "summary": "Alegeri și participare · Makkabi",
+    "whyCorrect": "Cluburile au rădăcini evreiești și primesc oameni de orice religie și origine."
+  },
+  "119": {
+    "summary": "Alegeri și participare · Wahlfreiheit",
+    "whyCorrect": "Decizi liber dacă votezi și pe cine alegi."
+  },
+  "120": {
+    "summary": "Alegeri și participare · Wahlsystem",
+    "whyCorrect": "Primul vot alege un candidat local, al doilea determină proporția mandatelor partidelor."
+  },
+  "121": {
+    "summary": "Alegeri și participare · Hürde",
+    "whyCorrect": "Hürde înseamnă obstacol, aici pragul electoral de 5%."
+  },
+  "122": {
+    "summary": "Alegeri și participare · Wahlgrundsätze",
+    "whyCorrect": "Votezi liber, fiecare vot are aceeași greutate, iar alegerea e secretă."
+  },
+  "123": {
+    "summary": "Alegeri și participare · Mindestanteil",
+    "whyCorrect": "Pragul indică procentul minim necesar de regulă pentru repartizarea mandatelor."
+  },
+  "124": {
+    "summary": "Alegeri și participare · Bundestagswahl",
+    "whyCorrect": "Denumirea alegerilor arată că este ales parlamentul întregii Germanii."
+  },
+  "125": {
+    "summary": "Alegeri și participare · Regierungswechsel",
+    "whyCorrect": "Alegerile periodice permit schimbarea pașnică a majorității și a guvernului."
+  },
+  "126": {
+    "summary": "Alegeri și participare · Wahlbenachrichtigung",
+    "whyCorrect": "Primăria anunță alegătorul când și unde poate vota."
+  },
+  "127": {
+    "summary": "Alegeri și participare · Regierungsbildung",
+    "whyCorrect": "Cu multe partide mici este mai greu să se formeze o majoritate stabilă."
+  },
+  "128": {
+    "summary": "Alegeri și participare · Abgeordnete",
+    "whyCorrect": "Termenul desemnează membrii parlamentului aleși de cetățeni."
+  },
+  "129": {
+    "summary": "Organe constituționale · Direktwahl",
+    "whyCorrect": "Cetățenii aleg Bundestagul. Guvernele landurilor desemnează membrii Bundesratului."
+  },
+  "130": {
+    "summary": "Alegeri și participare · Stimmzettel",
+    "whyCorrect": "Buletinul 1 are câte o singură cruce în fiecare coloană."
+  },
+  "131": {
+    "summary": "Administrație locală · Bürgermeister",
+    "whyCorrect": "Primarul conduce localitatea și o reprezintă."
+  },
+  "132": {
+    "summary": "Alegeri și participare · Ehrenamt",
+    "whyCorrect": "Un exemplu este ajutorul voluntar, fără salariu, într-un club sportiv."
+  },
+  "133": {
+    "summary": "Alegeri și participare · Briefwahl",
+    "whyCorrect": "Poți solicita din timp buletinul și îl poți trimite prin poștă."
+  },
+  "134": {
+    "summary": "Alegeri și participare · Bürgerinitiative",
+    "whyCorrect": "Locuitorii se pot organiza pentru a păstra linia de autobuz."
+  },
+  "135": {
+    "summary": "Drepturi fundamentale · Arbeitnehmer",
+    "whyCorrect": "În negocierile cu angajatorul, sindicatul reprezintă salariații."
+  },
+  "136": {
+    "summary": "Dreptul în viața de zi cu zi · Kündigung",
+    "whyCorrect": "Legalitatea concedierii ține de raportul de muncă și se verifică la instanța de muncă."
+  },
+  "137": {
+    "summary": "Dreptul în viața de zi cu zi · Arbeitsgericht",
+    "whyCorrect": "Instanța de muncă judecă și litigiile privind salariile neplătite."
+  },
+  "138": {
+    "summary": "Dreptul în viața de zi cu zi · Kündigungsschutzklage",
+    "whyCorrect": "Prin această acțiune ceri instanței să verifice valabilitatea concedierii."
+  },
+  "139": {
+    "summary": "Dreptul în viața de zi cu zi · Anklage",
+    "whyCorrect": "După admiterea acuzației, instanța examinează probele în procesul penal."
+  },
+  "140": {
+    "summary": "Dreptul în viața de zi cu zi · Schöffen",
+    "whyCorrect": "Judecătorii laici decid împreună cu cei profesioniști asupra vinovăției și pedepsei."
+  },
+  "141": {
+    "summary": "Dreptul în viața de zi cu zi · Rechtsanwalt",
+    "whyCorrect": "Avocatul oferă consultanță juridică și reprezintă clientul în instanță."
+  },
+  "142": {
+    "summary": "Dreptul în viața de zi cu zi · Urteil",
+    "whyCorrect": "Judecătorul evaluează probele și pronunță hotărârea conform legii."
+  },
+  "143": {
+    "summary": "Principii constituționale · Judikative",
+    "whyCorrect": "Termenul desemnează puterea judecătorească, din care fac parte judecătorii."
+  },
+  "144": {
+    "summary": "Principii constituționale · Rechtsprechende Gewalt",
+    "whyCorrect": "Expresia descrie puterea instanțelor de a soluționa litigii."
+  },
+  "145": {
+    "summary": "Principii constituționale · Gewaltenteilung",
+    "whyCorrect": "Parlamentul adoptă legile. Judecătorul le aplică independent într-un caz concret."
+  },
+  "146": {
+    "summary": "Dreptul în viața de zi cu zi · Prozess",
+    "whyCorrect": "În limbaj juridic, cuvântul desemnează procedura în fața instanței."
+  },
+  "147": {
+    "summary": "Principii constituționale · Recht sprechen",
+    "whyCorrect": "Expresia înseamnă a înfăptui justiția, de exemplu prin pronunțarea unei sentințe."
+  },
+  "148": {
+    "summary": "Principii constituționale · Polizei",
+    "whyCorrect": "Poliția urmărește respectarea legii și intervine la încălcarea ei."
+  },
+  "149": {
+    "summary": "Dreptul în viața de zi cu zi · Antisemitismus",
+    "whyCorrect": "Negarea Holocaustului falsifică istoria exterminării evreilor europeni și insultă memoria victimelor."
+  },
+  "150": {
+    "summary": "Dreptul în viața de zi cu zi · Ehrenamtlicher Richter",
+    "whyCorrect": "Judecătorul laic participă la verdict fără a fi magistrat de profesie."
+  },
+  "151": {
+    "summary": "Istoria după 1945 · Berliner Mauer",
+    "whyCorrect": "Autoritățile RDG au închis granița pentru a opri fuga spre Vest."
+  },
+  "152": {
+    "summary": "Nazismul și urmările sale · NS-Herrschaft",
+    "whyCorrect": "Regimul nazist a durat de la venirea lui Hitler la putere în 1933 până la capitularea din 1945."
+  },
+  "153": {
+    "summary": "Nazismul și urmările sale · 8. Mai 1945",
+    "whyCorrect": "În acea zi a intrat în vigoare capitularea Germaniei, încheind războiul în Europa."
+  },
+  "154": {
+    "summary": "Nazismul și urmările sale · Kriegsende",
+    "whyCorrect": "Germania a capitulat în mai, iar Japonia în septembrie 1945."
+  },
+  "155": {
+    "summary": "Nazismul și urmările sale · Nationalsozialismus",
+    "whyCorrect": "Dictatura a durat din 1933 până în 1945. Războiul a început mai târziu, în 1939."
+  },
+  "156": {
+    "summary": "Nazismul și urmările sale · Reichskanzler",
+    "whyCorrect": "La 30 ianuarie 1933, președintele Hindenburg l-a numit cancelar pe Hitler."
+  },
+  "157": {
+    "summary": "Nazismul și urmările sale · Diktatur",
+    "whyCorrect": "În 1933 naziștii au restrâns drepturile fundamentale și au eliminat opoziția."
+  },
+  "158": {
+    "summary": "Nazismul și urmările sale · Drittes Reich",
+    "whyCorrect": "Denumirea se referă la dictatura în care Hitler a concentrat puterea."
+  },
+  "159": {
+    "summary": "Nazismul și urmările sale · Freie Wahlen",
+    "whyCorrect": "Interzicerea celorlalte partide a eliminat posibilitatea unei alegeri reale."
+  },
+  "160": {
+    "summary": "Nazismul și urmările sale · Zweiter Weltkrieg",
+    "whyCorrect": "Războiul în Europa a început cu invadarea Poloniei de către Germania în septembrie 1939."
+  },
+  "161": {
+    "summary": "Nazismul și urmările sale · Staatlicher Rassismus",
+    "whyCorrect": "Naziștii au impus discriminarea rasială prin lege și au persecutat oameni din cauza originii lor."
+  },
+  "162": {
+    "summary": "Nazismul și urmările sale · Stauffenberg",
+    "whyCorrect": "Stauffenberg a participat la atentatul eșuat împotriva lui Hitler din 20 iulie 1944."
+  },
+  "163": {
+    "summary": "Nazismul și urmările sale · Novemberpogrome",
+    "whyCorrect": "Atacurile în masă asupra sinagogilor și magazinelor evreiești au avut loc în noiembrie 1938, înainte de război."
+  },
+  "164": {
+    "summary": "Nazismul și urmările sale · 9. November 1938",
+    "whyCorrect": "În noaptea de 9 spre 10 noiembrie naziștii au incendiat sinagogi și au distrus magazine evreiești."
+  },
+  "165": {
+    "summary": "Istoria după 1945 · Erster Bundeskanzler",
+    "whyCorrect": "În septembrie 1949 primul Bundestag l-a ales pe Konrad Adenauer."
+  },
+  "166": {
+    "summary": "Istoria după 1945 · Montagsdemonstrationen",
+    "whyCorrect": "În 1989, la protestele de luni din RDG, oamenii cereau schimbări politice."
+  },
+  "167": {
+    "summary": "Istoria după 1945 · Besatzungsmächte",
+    "whyCorrect": "După război, SUA, URSS, Regatul Unit și Franța au administrat câte o zonă."
+  },
+  "168": {
+    "summary": "Istoria după 1945 · Japan",
+    "whyCorrect": "Japonia fusese aliata Germaniei și nu a primit o zonă de ocupație."
+  },
+  "169": {
+    "summary": "Istoria după 1945 · Gründung der Bundesrepublik",
+    "whyCorrect": "La 23 mai 1949 a fost promulgată Legea fundamentală, marcând înființarea RFG."
+  },
+  "170": {
+    "summary": "Nazismul și urmările sale · Parteienverbot",
+    "whyCorrect": "În iulie 1933 a fost interzisă formarea altor partide. Doar NSDAP a rămas legal."
+  },
+  "171": {
+    "summary": "Istoria după 1945 · Angebot und Nachfrage",
+    "whyCorrect": "Cererea și oferta influențează prețurile, iar statul reduce inegalitățile sociale."
+  },
+  "172": {
+    "summary": "Istoria după 1945 · Sowjetische Zone",
+    "whyCorrect": "În 1949 RDG a luat naștere în zona de ocupație sovietică."
+  },
+  "173": {
+    "summary": "Germania în Europa · Gründungsmitglied",
+    "whyCorrect": "RFG a fost unul dintre cei șase fondatori ai comunităților care au dus la UE."
+  },
+  "174": {
+    "summary": "Istoria după 1945 · Gründung der DDR",
+    "whyCorrect": "RDG a fost proclamată la 7 octombrie 1949, la câteva luni după RFG."
+  },
+  "175": {
+    "summary": "Nazismul și urmările sale · Besatzungszonen",
+    "whyCorrect": "Fiecare dintre cele patru puteri avea o zonă. Berlinul a fost împărțit separat."
+  },
+  "176": {
+    "summary": "Nazismul și urmările sale · Zonenkarte",
+    "whyCorrect": "Nord-vestul era britanic, estul sovietic, sud-estul american și sud-vestul francez."
+  },
+  "177": {
+    "summary": "Nazismul și urmările sale · Vier Sektoren",
+    "whyCorrect": "Berlinul se afla în zona sovietică, dar era administrat de toate cele patru puteri."
+  },
+  "178": {
+    "summary": "Istoria după 1945 · Luftbrücke",
+    "whyCorrect": "După blocarea de către sovietici a rutelor terestre, avioanele aprovizionau Berlinul de Vest."
+  },
+  "179": {
+    "summary": "Nazismul și urmările sale · Bedingungslose Kapitulation",
+    "whyCorrect": "În mai 1945 comandamentul german a acceptat fără condiții cererile aliaților."
+  },
+  "180": {
+    "summary": "Istoria după 1945 · Konrad Adenauer",
+    "whyCorrect": "Adenauer a condus primul guvern al RFG și a fost cancelar între 1949 și 1963."
+  },
+  "181": {
+    "summary": "Istoria după 1945 · Kniefall von Warschau",
+    "whyCorrect": "Îngenunchind la Varșovia, Brandt a cerut iertare polonezilor și evreilor polonezi pentru crimele naziste."
+  },
+  "182": {
+    "summary": "Istoria după 1945 · Synagoge",
+    "whyCorrect": "Aici comunitatea evreiască se adună pentru rugăciune și studiul Torei."
+  },
+  "183": {
+    "summary": "Istoria după 1945 · Wirtschaftswunder",
+    "whyCorrect": "Termenul descrie creșterea economică rapidă din Germania de Vest în anii 1950."
+  },
+  "184": {
+    "summary": "Nazismul și urmările sale · UN-Resolution 181",
+    "whyCorrect": "În 1947 Adunarea Generală a ONU a propus crearea unui stat evreu și a unui stat arab."
+  },
+  "185": {
+    "summary": "Istoria după 1945 · Eiserner Vorhang",
+    "whyCorrect": "Cortina de Fier separa blocul estic de Europa Occidentală în timpul Războiului Rece."
+  },
+  "186": {
+    "summary": "Istoria după 1945 · Volksaufstand",
+    "whyCorrect": "La 17 iunie 1953 grevele muncitorilor din RDG au devenit proteste de masă."
+  },
+  "187": {
+    "summary": "Istoria după 1945 · DDR-Flagge",
+    "whyCorrect": "Ciocanul, compasul și cununa de spice deosebeau steagul RDG de cel al RFG."
+  },
+  "188": {
+    "summary": "Istoria după 1945 · Mauerbau",
+    "whyCorrect": "Închiderea graniței din Berlin a început la 13 august 1961."
+  },
+  "189": {
+    "summary": "Istoria după 1945 · Berliner Mauer",
+    "whyCorrect": "Construcția a început în 1961. Punctele de trecere s-au deschis în 1989."
+  },
+  "190": {
+    "summary": "Istoria după 1945 · DDR",
+    "whyCorrect": "Deutsche Demokratische Republik era denumirea oficială a Germaniei de Est."
+  },
+  "191": {
+    "summary": "Reunificarea Germaniei · Mauerfall",
+    "whyCorrect": "În seara de 9 noiembrie 1989 s-au deschis punctele de trecere ale Zidului Berlinului."
+  },
+  "192": {
+    "summary": "Reunificarea Germaniei · Brandenburg",
+    "whyCorrect": "Teritoriul din jurul Berlinului, cu capitala la Potsdam, făcea parte din RDG."
+  },
+  "193": {
+    "summary": "Istoria după 1945 · Geteiltes Berlin",
+    "whyCorrect": "Între 1961 și 1989 zidul separa Berlinul de Vest de partea estică a orașului și de restul RDG."
+  },
+  "194": {
+    "summary": "Reunificarea Germaniei · Tag der Deutschen Einheit",
+    "whyCorrect": "La 3 octombrie 1990 RDG a aderat la RFG. Data a devenit sărbătoare națională."
+  },
+  "195": {
+    "summary": "Reunificarea Germaniei · Sachsen-Anhalt",
+    "whyCorrect": "Magdeburg și Halle se aflau în RDG. Ambele orașe fac parte azi din acest land."
+  },
+  "196": {
+    "summary": "Reunificarea Germaniei · Die Wende",
+    "whyCorrect": "Schimbările din toamna lui 1989 au deschis calea de la dictatură la alegeri libere."
+  },
+  "197": {
+    "summary": "Reunificarea Germaniei · Thüringen",
+    "whyCorrect": "Erfurt și Weimar se aflau în RDG. Ambele sunt în Turingia."
+  },
+  "198": {
+    "summary": "Reunificarea Germaniei · Sachsen",
+    "whyCorrect": "Dresda și Leipzig sunt orașe săsești care înainte de reunificare făceau parte din RDG."
+  },
+  "199": {
+    "summary": "Istoria după 1945 · Stasi",
+    "whyCorrect": "Prescurtarea vine de la Staatssicherheit. Acest minister al RDG supraveghea populația."
+  },
+  "200": {
+    "summary": "Reunificarea Germaniei · Mecklenburg-Vorpommern",
+    "whyCorrect": "Coasta baltică a RDG, cu orașul Rostock, aparține azi acestui land."
+  },
+  "201": {
+    "summary": "Reunificarea Germaniei · Neue Bundesländer",
+    "whyCorrect": "Pe teritoriul RDG au fost reînființate cinci landuri. Cele două părți ale Berlinului s-au unit separat."
+  },
+  "202": {
+    "summary": "Istoria după 1945 · Kalter Krieg",
+    "whyCorrect": "În Războiul Rece RDG aparținea blocului estic condus de URSS."
+  },
+  "203": {
+    "summary": "Istoria după 1945 · Planwirtschaft",
+    "whyCorrect": "Statul stabilea dinainte ce și cât trebuiau să producă întreprinderile."
+  },
+  "204": {
+    "summary": "Reunificarea Germaniei · Beitritt",
+    "whyCorrect": "În 1990 cele cinci landuri estice au intrat în Republica Federală deja existentă."
+  },
+  "205": {
+    "summary": "Reunificarea Germaniei · Europäische Union",
+    "whyCorrect": "Ca parte a Germaniei, landurile estice fac parte astăzi și din UE."
+  },
+  "206": {
+    "summary": "Reunificarea Germaniei · Stolpersteine",
+    "whyCorrect": "Plăcuțele din trotuar amintesc de victimele nazismului care au locuit acolo."
+  },
+  "207": {
+    "summary": "Istoria după 1945 · Warschauer Pakt",
+    "whyCorrect": "RDG făcea parte din Pactul de la Varșovia, iar RFG din NATO."
+  },
+  "208": {
+    "summary": "Istoria după 1945 · Geheimdienst",
+    "whyCorrect": "Stasi strângea informații despre oameni prin supraveghere și o rețea de informatori."
+  },
+  "209": {
+    "summary": "Istoria după 1945 · DDR-Wappen",
+    "whyCorrect": "În imaginea 4 o cunună de spice înconjoară ciocanul și compasul."
+  },
+  "210": {
+    "summary": "Istoria după 1945 · 17. Juni 1953",
+    "whyCorrect": "Protestul împotriva creșterii normelor de muncă a devenit o revoltă în întreaga RDG."
+  },
+  "211": {
+    "summary": "Istoria după 1945 · Ostverträge",
+    "whyCorrect": "În 1970, sub cancelarul Willy Brandt, RFG a încheiat tratate cu Polonia și URSS."
+  },
+  "212": {
+    "summary": "Istoria după 1945 · Bundesrepublik Deutschland",
+    "whyCorrect": "Numele complet arată că Germania este o republică organizată federal."
+  },
+  "213": {
+    "summary": "Germania în Europa · Einwohner",
+    "whyCorrect": "Catalogul folosește cifra rotunjită de 84 de milioane de locuitori, inclusiv cei fără cetățenie germană."
+  },
+  "214": {
+    "summary": "Simboluri naționale · Bundesflagge",
+    "whyCorrect": "De sus în jos, benzile sunt neagră, roșie și aurie."
+  },
+  "215": {
+    "summary": "Istoria după 1945 · Kanzler der Einheit",
+    "whyCorrect": "Helmut Kohl conducea guvernul federal în timpul negocierilor pentru reunificarea din 1990."
+  },
+  "216": {
+    "summary": "Simboluri naționale · Plenarsaal",
+    "whyCorrect": "În spatele tribunei Bundestagului se vede acvila federală."
+  },
+  "217": {
+    "summary": "Istoria după 1945 · DDR",
+    "whyCorrect": "RDG a fost fondată în 1949 și a încetat să existe la reunificarea din 1990."
+  },
+  "218": {
+    "summary": "Reunificarea Germaniei · Fünf Länder",
+    "whyCorrect": "S-au alăturat cinci landuri. Berlinul reunit nu se numără ca al șaselea land nou."
+  },
+  "219": {
+    "summary": "Reunificarea Germaniei · Grenzen",
+    "whyCorrect": "Zidul s-a deschis în 1989. Germania s-a reunificat în granițele actuale un an mai târziu."
+  },
+  "220": {
+    "summary": "Nazismul și urmările sale · 27. Januar",
+    "whyCorrect": "La 27 ianuarie 1945 a fost eliberat Auschwitz. Ziua comemorează victimele nazismului."
+  },
+  "221": {
+    "summary": "Germania în Europa · Schengen",
+    "whyCorrect": "La frontierele interne nu se verifică de regulă pașapoartele. Pot exista controale temporare."
+  },
+  "222": {
+    "summary": "Germania în Europa · Schweiz",
+    "whyCorrect": "Rinul formează o parte din granița sudică a Germaniei cu Elveția."
+  },
+  "223": {
+    "summary": "Germania în Europa · Polen",
+    "whyCorrect": "Granița de est cu Polonia urmează râurile Oder și Neisse."
+  },
+  "224": {
+    "summary": "Germania în Europa · EU",
+    "whyCorrect": "Inițialele denumirii germane Europäische Union corespund abrevierii românești UE."
+  },
+  "225": {
+    "summary": "Germania în Europa · Österreich",
+    "whyCorrect": "Germana este limba oficială a Austriei și limba maternă a majorității locuitorilor."
+  },
+  "226": {
+    "summary": "Germania în Europa · Europaflagge",
+    "whyCorrect": "În imaginea 2, douăsprezece stele aurii formează un cerc pe fond albastru."
+  },
+  "227": {
+    "summary": "Germania în Europa · Dänemark",
+    "whyCorrect": "În nordul landului Schleswig-Holstein se află granița terestră cu Danemarca."
+  },
+  "228": {
+    "summary": "Reunificarea Germaniei · Wiedervereinigung",
+    "whyCorrect": "Wieder înseamnă „din nou”. În 1990 cele două state germane au redevenit o singură țară."
+  },
+  "229": {
+    "summary": "Germania în Europa · Luxemburg",
+    "whyCorrect": "Luxemburg se învecinează cu Germania la vest, lângă Trier."
+  },
+  "230": {
+    "summary": "Germania în Europa · Europawahl",
+    "whyCorrect": "Între alegerile europene din 2019 și 2024 au trecut cinci ani, durata unui mandat."
+  },
+  "231": {
+    "summary": "Germania în Europa · Integration",
+    "whyCorrect": "Statele europene se apropie prin instituțiile și normele comune ale UE."
+  },
+  "232": {
+    "summary": "Germania în Europa · Europäisches Parlament",
+    "whyCorrect": "Cetățenii UE își aleg direct eurodeputații."
+  },
+  "233": {
+    "summary": "Germania în Europa · Tschechien",
+    "whyCorrect": "Cehia se învecinează cu Bavaria și Saxonia."
+  },
+  "234": {
+    "summary": "Germania în Europa · Straßburg",
+    "whyCorrect": "Acest oraș francez găzduiește principalele sesiuni plenare ale Parlamentului European."
+  },
+  "235": {
+    "summary": "Germania în Europa · Verdun",
+    "whyCorrect": "Comemorarea comună a morților de către Franța și Germania simbolizează reconcilierea și pacea."
+  },
+  "236": {
+    "summary": "Germania în Europa · EU-Mitglieder",
+    "whyCorrect": "După ieșirea Regatului Unit în 2020, din 28 de state au rămas 27."
+  },
+  "237": {
+    "summary": "Germania în Europa · Römische Verträge",
+    "whyCorrect": "În 1957 șase state au semnat tratatul de instituire a Comunității Economice Europene."
+  },
+  "238": {
+    "summary": "Germania în Europa · Arbeitsorte",
+    "whyCorrect": "Ședințele plenare au loc la Strasbourg și Bruxelles, iar secretariatul este la Luxemburg."
+  },
+  "239": {
+    "summary": "Germania în Europa · EWG",
+    "whyCorrect": "Tratatele poartă numele Romei, unde au fost semnate în 1957."
+  },
+  "240": {
+    "summary": "Germania în Europa · Euro-Bargeld",
+    "whyCorrect": "Plățile în conturi euro au început în 1999, iar monedele și bancnotele au apărut în 2002."
+  },
+  "241": {
+    "summary": "Dreptul în viața de zi cu zi · Elterngeld",
+    "whyCorrect": "Indemnizația parentală nu se acordă automat. Cererea se depune la Elterngeldstelle."
+  },
+  "242": {
+    "summary": "Dreptul în viața de zi cu zi · Kindergarten",
+    "whyCorrect": "Părinții sau reprezentanții legali decid înscrierea la grădiniță."
+  },
+  "243": {
+    "summary": "Dreptul în viața de zi cu zi · Demonstration",
+    "whyCorrect": "O demonstrație stradală planificată trebuie de regulă notificată din timp autorității competente."
+  },
+  "244": {
+    "summary": "Educație · Abitur",
+    "whyCorrect": "Diploma oferă acces general la studii universitare. Există și alte căi."
+  },
+  "245": {
+    "summary": "Dreptul în viața de zi cu zi · Kinderschutz",
+    "whyCorrect": "Anne are 13 ani. Legea protejează în mod special copiii sub 14 ani de contactele sexuale cu adulți."
+  },
+  "246": {
+    "summary": "Dreptul în viața de zi cu zi · Volljährigkeit",
+    "whyCorrect": "De la 18 ani poți, de regulă, să închei singur contracte."
+  },
+  "247": {
+    "summary": "Dreptul în viața de zi cu zi · Mutterschutz",
+    "whyCorrect": "Protecția maternității include restricții privind munca înainte și după naștere."
+  },
+  "248": {
+    "summary": "Obligații · Erziehung",
+    "whyCorrect": "Articolul 6 recunoaște educarea copiilor ca drept și obligație a părinților."
+  },
+  "249": {
+    "summary": "Obligații · Eltern",
+    "whyCorrect": "Școala și instituțiile sprijină familia. Responsabilitatea principală revine părinților."
+  },
+  "250": {
+    "summary": "Educație · Ausbildung",
+    "whyCorrect": "Calificarea profesională crește șansele de a găsi un loc de muncă bine plătit."
+  },
+  "251": {
+    "summary": "Dreptul în viața de zi cu zi · Gewaltfreie Erziehung",
+    "whyCorrect": "Pedepsele corporale sunt interzise. Lovirea unui copil poate atrage răspundere penală."
+  },
+  "252": {
+    "summary": "Dreptul în viața de zi cu zi · Ehe",
+    "whyCorrect": "Cât timp o căsătorie este în vigoare, nu se poate încheia alta."
+  },
+  "253": {
+    "summary": "Administrație locală · Anmeldung",
+    "whyCorrect": "Noua adresă se declară la evidența locală a populației, adesea la Bürgeramt."
+  },
+  "254": {
+    "summary": "Dreptul în viața de zi cu zi · Trennungsjahr",
+    "whyCorrect": "Înainte de divorț soții trăiesc de regulă separat un an. Pot locui separat și în aceeași locuință."
+  },
+  "255": {
+    "summary": "Administrație locală · Jugendamt",
+    "whyCorrect": "Serviciul pentru copii și tineret consiliază părinții care au dificultăți în educarea copiilor."
+  },
+  "256": {
+    "summary": "Administrație locală · Gaststättenerlaubnis",
+    "whyCorrect": "Testul vizează autorizația pentru local. Cerințele concrete depind de land și de vânzarea alcoolului."
+  },
+  "257": {
+    "summary": "Educație · Abendgymnasium",
+    "whyCorrect": "La liceul seral adulții se pot pregăti pentru Abitur după o pauză de studii."
+  },
+  "258": {
+    "summary": "Dreptul în viața de zi cu zi · Inobhutnahme",
+    "whyCorrect": "În caz de pericol grav, Jugendamt poate lua temporar copilul sub protecție."
+  },
+  "259": {
+    "summary": "Administrație locală · Berufsinformationszentrum",
+    "whyCorrect": "BiZ oferă informații despre meserii și firme care oferă formare profesională."
+  },
+  "260": {
+    "summary": "Obligații · Anwesenheitspflicht",
+    "whyCorrect": "Elevul trebuie să participe la ore în lipsa unui motiv justificat de absență."
+  },
+  "261": {
+    "summary": "Educație · Zweiter Bildungsweg",
+    "whyCorrect": "La 30 de ani poți combina munca și pregătirea pentru Abitur la seral."
+  },
+  "262": {
+    "summary": "Drepturi fundamentale · Gleichbehandlung",
+    "whyCorrect": "Articolul 3 interzice dezavantajarea unei persoane din cauza dizabilității."
+  },
+  "263": {
+    "summary": "Dreptul în viața de zi cu zi · Strafmündigkeit",
+    "whyCorrect": "De la 14 ani poate exista răspundere penală juvenilă. Instanța ține cont de maturitate."
+  },
+  "264": {
+    "summary": "Conviețuire · Rosenmontag",
+    "whyCorrect": "Este lunea paradelor de carnaval dinaintea Postului Mare. Participanții poartă măști și costume."
+  },
+  "265": {
+    "summary": "Administrație locală · Standesamt",
+    "whyCorrect": "Căsătoria civilă se declară la serviciul de stare civilă."
+  },
+  "266": {
+    "summary": "Dreptul în viața de zi cu zi · Nachtruhe",
+    "whyCorrect": "Testul folosește ora obișnuită de începere a liniștii nocturne, 22.00. Regulile locale pot varia."
+  },
+  "267": {
+    "summary": "Dreptul în viața de zi cu zi · Volljährigkeit",
+    "whyCorrect": "La 22 de ani fiica este majoră și decide singură cu cine locuiește."
+  },
+  "268": {
+    "summary": "Dreptul în viața de zi cu zi · Theorieprüfung",
+    "whyCorrect": "Proba teoretică este disponibilă în mai multe limbi. Verifică dacă limba ta este pe listă."
+  },
+  "269": {
+    "summary": "Educație · Kindergartenplatz",
+    "whyCorrect": "De la trei ani până la școală copilul are dreptul la un loc la grădiniță. Frecventarea este voluntară."
+  },
+  "270": {
+    "summary": "Educație · Volkshochschule",
+    "whyCorrect": "VHS oferă cursuri pentru adulți, de exemplu de limbi străine sau informatică."
+  },
+  "271": {
+    "summary": "Conviețuire · Weihnachten",
+    "whyCorrect": "De Crăciun multe familii împodobesc bradul cu globuri și luminițe."
+  },
+  "272": {
+    "summary": "Dreptul în viața de zi cu zi · Doppelehe",
+    "whyCorrect": "În exemplu bărbatul se căsătorește din nou cât prima căsătorie este încă valabilă. Este interzis."
+  },
+  "273": {
+    "summary": "Administrație locală · Erziehungsberatung",
+    "whyCorrect": "În caz de conflict cu copilul, Jugendamt poate găsi un serviciu de consiliere potrivit."
+  },
+  "274": {
+    "summary": "Drepturi fundamentale · Briefgeheimnis",
+    "whyCorrect": "Deschiderea intenționată, fără permisiune, a scrisorii sigilate a altcuiva încalcă secretul corespondenței."
+  },
+  "275": {
+    "summary": "Dreptul în viața de zi cu zi · Scheidung",
+    "whyCorrect": "Cererea de divorț este depusă la instanța de familie de avocatul soțului solicitant."
+  },
+  "276": {
+    "summary": "Dreptul în viața de zi cu zi · Beschwerde",
+    "whyCorrect": "Comportamentul nepotrivit al unui funcționar poate fi reclamat conducerii instituției."
+  },
+  "277": {
+    "summary": "Drepturi fundamentale · Mutterschaft",
+    "whyCorrect": "Refuzul doar pentru că o candidată este mamă ignoră calificările ei."
+  },
+  "278": {
+    "summary": "Drepturi fundamentale · Behinderung",
+    "whyCorrect": "Folosirea unui scaun rulant nu determină competențele de contabilitate."
+  },
+  "279": {
+    "summary": "Dreptul în viața de zi cu zi · Hausordnung",
+    "whyCorrect": "Regulamentul stabilește reguli comune precum orele de liniște și folosirea scării."
+  },
+  "280": {
+    "summary": "Dreptul în viața de zi cu zi · Einspruch",
+    "whyCorrect": "Acesta este termenul pentru contestația împotriva unei decizii fiscale greșite."
+  },
+  "281": {
+    "summary": "Drepturi fundamentale · Gleichbehandlung",
+    "whyCorrect": "Refuzul accesului la piscină din cauza culorii pielii încalcă dreptul la tratament egal."
+  },
+  "282": {
+    "summary": "Obligații · Wahlhelfer",
+    "whyCorrect": "O persoană desemnată în comisia electorală are nevoie de un motiv întemeiat pentru a refuza."
+  },
+  "283": {
+    "summary": "Dreptul în viața de zi cu zi · Widerspruch",
+    "whyCorrect": "În acest exemplu contestația se depune la autoritatea care a calculat greșit suma."
+  },
+  "284": {
+    "summary": "Educație · Weiterbildung",
+    "whyCorrect": "Formarea continuă ajută la adaptarea competențelor la cerințele noi ale muncii."
+  },
+  "285": {
+    "summary": "Protecție socială · Umsatzsteuer",
+    "whyCorrect": "TVA intră în prețul multor produse. Nu se reține din salariu."
+  },
+  "286": {
+    "summary": "Dreptul în viața de zi cu zi · Betriebsrat",
+    "whyCorrect": "Consiliul angajaților reprezintă personalul firmei în relația cu conducerea."
+  },
+  "287": {
+    "summary": "Dreptul în viața de zi cu zi · Kündigungsfrist",
+    "whyCorrect": "Este perioada dintre primirea notificării și încetarea raportului de muncă."
+  },
+  "288": {
+    "summary": "Administrație locală · Verantwortung für Israel",
+    "whyCorrect": "Responsabilitatea istorică provine din persecutarea și exterminarea evreilor de către Germania nazistă."
+  },
+  "289": {
+    "summary": "Drepturi fundamentale · Diskriminierung",
+    "whyCorrect": "Culoarea pielii nu afectează aptitudinile unui ospătar. Refuzul doar din acest motiv este discriminare."
+  },
+  "290": {
+    "summary": "Dreptul în viața de zi cu zi · Reklamation",
+    "whyCorrect": "Defectul televizorului se semnalează vânzătorului, cerând repararea sau înlocuirea."
+  },
+  "291": {
+    "summary": "Dreptul în viața de zi cu zi · Kirchensteuer",
+    "whyCorrect": "Apartenența religioasă contează pentru impozitul bisericesc legat de impozitul pe venit."
+  },
+  "292": {
+    "summary": "Diversitate religioasă · Toleranz",
+    "whyCorrect": "Fiecare își alege convingerile și respectă alegerea celorlalți."
+  },
+  "293": {
+    "summary": "Conviețuire · Ostern",
+    "whyCorrect": "De Paște se vopsesc ouă și se ascund pentru copii."
+  },
+  "294": {
+    "summary": "Diversitate religioasă · Pfingsten",
+    "whyCorrect": "Rusaliile comemorează în creștinism coborârea Duhului Sfânt."
+  },
+  "295": {
+    "summary": "Diversitate religioasă · Christentum",
+    "whyCorrect": "Influența creștinismului se vede în arhitectură, artă și calendarul sărbătorilor."
+  },
+  "296": {
+    "summary": "Diversitate religioasă · Advent",
+    "whyCorrect": "Pregătirea pentru Crăciun cuprinde patru duminici. În fiecare se aprinde încă o lumânare."
+  },
+  "297": {
+    "summary": "Istoria migrației · Türkei",
+    "whyCorrect": "Răspunsul privește migrația de durată după acordul de recrutare din 1961, nu doar sosirile din ultimul an."
+  },
+  "298": {
+    "summary": "Istoria migrației · Vertragsarbeit",
+    "whyCorrect": "Prin acorduri între state, în RDG au venit lucrători din Vietnam, Polonia și Mozambic."
+  },
+  "299": {
+    "summary": "Istoria migrației · Gastarbeiter",
+    "whyCorrect": "Așa erau numiți lucrătorii recrutați din străinătate când RFG avea nevoie de forță de muncă."
+  },
+  "300": {
+    "summary": "Istoria migrației · Anwerbeabkommen",
+    "whyCorrect": "Primul acord de recrutare a lucrătorilor a fost semnat de RFG cu Italia în 1955."
+  },
+  "301": {
+    "summary": "Brandenburg · Stema",
+    "whyCorrect": "În imaginea 1 observă acvila roșie pe scut alb."
+  },
+  "302": {
+    "summary": "Brandenburg · Împărțire administrativă",
+    "whyCorrect": "Din zona Prignitz face parte și Perleberg."
+  },
+  "303": {
+    "summary": "Brandenburg · Mandatul parlamentului",
+    "whyCorrect": "Mandatul obișnuit al parlamentului din Brandenburg (Landtag) este de 5 ani."
+  },
+  "304": {
+    "summary": "Brandenburg · Alegeri locale",
+    "whyCorrect": "La acest scrutin din Brandenburg alegătorul trebuie să fi împlinit 16 ani până în ziua votului."
+  },
+  "305": {
+    "summary": "Brandenburg · Drapel",
+    "whyCorrect": "Pe drapelul landului Brandenburg culorile de sus în jos sunt roșu, alb."
+  },
+  "306": {
+    "summary": "Brandenburg · Educație politică",
+    "whyCorrect": "Centrul de educație politică (Landeszentrale) explică instituțiile și alegerile din Brandenburg."
+  },
+  "307": {
+    "summary": "Brandenburg · Capitala",
+    "whyCorrect": "Potsdam este sediul parlamentului și al guvernului landului Brandenburg."
+  },
+  "308": {
+    "summary": "Brandenburg · Poziție pe hartă",
+    "whyCorrect": "Caută numărul 4 în jurul Berlinului, la granița cu Polonia."
+  },
+  "309": {
+    "summary": "Brandenburg · Șeful guvernului",
+    "whyCorrect": "În Brandenburg, șeful guvernului poartă titlul Ministerpräsident. Este ales de parlamentul landului."
+  },
+  "310": {
+    "summary": "Brandenburg · Politica externă",
+    "whyCorrect": "Politica externă ține de federație. Landul Brandenburg nu are un post separat de Außenminister."
+  },
+  "311": {
+    "summary": "Berlin · Stema",
+    "whyCorrect": "În imaginea 4 observă ursul negru ridicat în două labe."
+  },
+  "312": {
+    "summary": "Berlin · Împărțire administrativă",
+    "whyCorrect": "Din zona Pankow face parte și Prenzlauer Berg."
+  },
+  "313": {
+    "summary": "Berlin · Mandatul parlamentului",
+    "whyCorrect": "Mandatul obișnuit al parlamentului din Berlin (Abgeordnetenhaus) este de 5 ani."
+  },
+  "314": {
+    "summary": "Berlin · Adunări de sector",
+    "whyCorrect": "La acest scrutin din Berlin alegătorul trebuie să fi împlinit 16 ani până în ziua votului."
+  },
+  "315": {
+    "summary": "Berlin · Drapel",
+    "whyCorrect": "Câmp alb cu benzi roșii și un urs în centru."
+  },
+  "316": {
+    "summary": "Berlin · Educație politică",
+    "whyCorrect": "Centrul de educație politică (Landeszentrale) explică instituțiile și alegerile din Berlin."
+  },
+  "317": {
+    "summary": "Berlin · Oraș-land",
+    "whyCorrect": "Berlin este atât oraș, cât și land cu parlament propriu."
+  },
+  "318": {
+    "summary": "Berlin · Poziție pe hartă",
+    "whyCorrect": "Caută numărul 4 în interiorul Brandenburgului, în estul Germaniei."
+  },
+  "319": {
+    "summary": "Berlin · Șeful guvernului",
+    "whyCorrect": "În Berlin, șeful guvernului poartă titlul Regierender Bürgermeister. Conduce Senatul."
+  },
+  "320": {
+    "summary": "Berlin · Politica externă",
+    "whyCorrect": "Politica externă ține de federație. Landul Berlin nu are un post separat de Außensenator."
+  },
+  "321": {
+    "summary": "Baden-Württemberg · Stema",
+    "whyCorrect": "În imaginea 1 observă cei trei lei negri pe fond auriu."
+  },
+  "322": {
+    "summary": "Baden-Württemberg · Împărțire administrativă",
+    "whyCorrect": "Din zona Neckar-Odenwald-Kreis face parte și Mosbach."
+  },
+  "323": {
+    "summary": "Baden-Württemberg · Mandatul parlamentului",
+    "whyCorrect": "Mandatul obișnuit al parlamentului din Baden-Württemberg (Landtag) este de 5 ani."
+  },
+  "324": {
+    "summary": "Baden-Württemberg · Alegeri locale",
+    "whyCorrect": "La acest scrutin din Baden-Württemberg alegătorul trebuie să fi împlinit 16 ani până în ziua votului."
+  },
+  "325": {
+    "summary": "Baden-Württemberg · Drapel",
+    "whyCorrect": "Pe drapelul landului Baden-Württemberg culorile de sus în jos sunt negru, auriu."
+  },
+  "326": {
+    "summary": "Baden-Württemberg · Educație politică",
+    "whyCorrect": "Centrul de educație politică (Landeszentrale) explică instituțiile și alegerile din Baden-Württemberg."
+  },
+  "327": {
+    "summary": "Baden-Württemberg · Capitala",
+    "whyCorrect": "Stuttgart este sediul parlamentului și al guvernului landului Baden-Württemberg."
+  },
+  "328": {
+    "summary": "Baden-Württemberg · Poziție pe hartă",
+    "whyCorrect": "Caută numărul 2 în sud-vest, lângă Franța și Elveția."
+  },
+  "329": {
+    "summary": "Baden-Württemberg · Șeful guvernului",
+    "whyCorrect": "În Baden-Württemberg, șeful guvernului poartă titlul Ministerpräsident. Este ales de parlamentul landului."
+  },
+  "330": {
+    "summary": "Baden-Württemberg · Politica externă",
+    "whyCorrect": "Politica externă ține de federație. Landul Baden-Württemberg nu are un post separat de Außenminister."
+  },
+  "331": {
+    "summary": "Bayern · Stema",
+    "whyCorrect": "În imaginea 2 observă romburile albe și albastre."
+  },
+  "332": {
+    "summary": "Bayern · Împărțire administrativă",
+    "whyCorrect": "Din zona Altötting face parte și Burghausen."
+  },
+  "333": {
+    "summary": "Bayern · Mandatul parlamentului",
+    "whyCorrect": "Mandatul obișnuit al parlamentului din Bayern (Landtag) este de 5 ani."
+  },
+  "334": {
+    "summary": "Bayern · Alegeri locale",
+    "whyCorrect": "La acest scrutin din Bayern alegătorul trebuie să fi împlinit 18 ani până în ziua votului."
+  },
+  "335": {
+    "summary": "Bayern · Drapel",
+    "whyCorrect": "Pe drapelul landului Bayern culorile de sus în jos sunt alb, albastru."
+  },
+  "336": {
+    "summary": "Bayern · Educație politică",
+    "whyCorrect": "Centrul de educație politică (Landeszentrale) explică instituțiile și alegerile din Bayern."
+  },
+  "337": {
+    "summary": "Bayern · Capitala",
+    "whyCorrect": "München este sediul parlamentului și al guvernului landului Bayern."
+  },
+  "338": {
+    "summary": "Bayern · Poziție pe hartă",
+    "whyCorrect": "Caută numărul 4 în sud-est, lângă Austria și Cehia."
+  },
+  "339": {
+    "summary": "Bayern · Șeful guvernului",
+    "whyCorrect": "În Bayern, șeful guvernului poartă titlul Ministerpräsident. Este ales de parlamentul landului."
+  },
+  "340": {
+    "summary": "Bayern · Politica externă",
+    "whyCorrect": "Politica externă ține de federație. Landul Bayern nu are un post separat de Außenminister."
+  },
+  "341": {
+    "summary": "Bremen · Stema",
+    "whyCorrect": "În imaginea 3 observă cheia argintie pe fond roșu."
+  },
+  "342": {
+    "summary": "Bremen · Împărțire administrativă",
+    "whyCorrect": "Din zona Hemelingen face parte și Sebaldsbrück."
+  },
+  "343": {
+    "summary": "Bremen · Mandatul parlamentului",
+    "whyCorrect": "Mandatul obișnuit al parlamentului din Bremen (Bürgerschaft) este de 4 ani."
+  },
+  "344": {
+    "summary": "Bremen · Bürgerschaft",
+    "whyCorrect": "La acest scrutin din Bremen alegătorul trebuie să fi împlinit 16 ani până în ziua votului."
+  },
+  "345": {
+    "summary": "Bremen · Drapel",
+    "whyCorrect": "Benzile roșii și albe formează pătrate lângă hampă."
+  },
+  "346": {
+    "summary": "Bremen · Educație politică",
+    "whyCorrect": "Centrul de educație politică (Landeszentrale) explică instituțiile și alegerile din Bremen."
+  },
+  "347": {
+    "summary": "Bremen · Oraș-land",
+    "whyCorrect": "Landul Bremen cuprinde orașele Bremen și Bremerhaven."
+  },
+  "348": {
+    "summary": "Bremen · Poziție pe hartă",
+    "whyCorrect": "Caută numărul 1 în nord-vest, pe Weser, la vest de Hamburg."
+  },
+  "349": {
+    "summary": "Bremen · Șeful guvernului",
+    "whyCorrect": "În Bremen, șeful guvernului poartă titlul Präsident des Senats. Conduce Senatul."
+  },
+  "350": {
+    "summary": "Bremen · Politica externă",
+    "whyCorrect": "Politica externă ține de federație. Landul Bremen nu are un post separat de Außensenator."
+  },
+  "351": {
+    "summary": "Hessen · Stema",
+    "whyCorrect": "În imaginea 1 observă leul dungat pe fond albastru fără stele."
+  },
+  "352": {
+    "summary": "Hessen · Împărțire administrativă",
+    "whyCorrect": "Din zona Main-Taunus-Kreis face parte și Hofheim am Taunus."
+  },
+  "353": {
+    "summary": "Hessen · Mandatul parlamentului",
+    "whyCorrect": "Mandatul obișnuit al parlamentului din Hessen (Landtag) este de 5 ani."
+  },
+  "354": {
+    "summary": "Hessen · Alegeri locale",
+    "whyCorrect": "La acest scrutin din Hessen alegătorul trebuie să fi împlinit 18 ani până în ziua votului."
+  },
+  "355": {
+    "summary": "Hessen · Drapel",
+    "whyCorrect": "Pe drapelul landului Hessen culorile de sus în jos sunt roșu, alb."
+  },
+  "356": {
+    "summary": "Hessen · Educație politică",
+    "whyCorrect": "Centrul de educație politică (Landeszentrale) explică instituțiile și alegerile din Hessen."
+  },
+  "357": {
+    "summary": "Hessen · Capitala",
+    "whyCorrect": "Wiesbaden este sediul parlamentului și al guvernului landului Hessen."
+  },
+  "358": {
+    "summary": "Hessen · Poziție pe hartă",
+    "whyCorrect": "Caută numărul 3 în centru, la nord de Baden-Württemberg."
+  },
+  "359": {
+    "summary": "Hessen · Șeful guvernului",
+    "whyCorrect": "În Hessen, șeful guvernului poartă titlul Ministerpräsident. Este ales de parlamentul landului."
+  },
+  "360": {
+    "summary": "Hessen · Politica externă",
+    "whyCorrect": "Politica externă ține de federație. Landul Hessen nu are un post separat de Außenminister."
+  },
+  "361": {
+    "summary": "Hamburg · Stema",
+    "whyCorrect": "În imaginea 2 observă castelul alb cu trei turnuri."
+  },
+  "362": {
+    "summary": "Hamburg · Împărțire administrativă",
+    "whyCorrect": "Din zona Altona face parte și Ottensen."
+  },
+  "363": {
+    "summary": "Hamburg · Mandatul parlamentului",
+    "whyCorrect": "Mandatul obișnuit al parlamentului din Hamburg (Bürgerschaft) este de 5 ani."
+  },
+  "364": {
+    "summary": "Hamburg · Adunări de sector",
+    "whyCorrect": "La acest scrutin din Hamburg alegătorul trebuie să fi împlinit 16 ani până în ziua votului."
+  },
+  "365": {
+    "summary": "Hamburg · Drapel",
+    "whyCorrect": "Castelul alb se distinge pe fondul roșu."
+  },
+  "366": {
+    "summary": "Hamburg · Educație politică",
+    "whyCorrect": "Centrul de educație politică (Landeszentrale) explică instituțiile și alegerile din Hamburg."
+  },
+  "367": {
+    "summary": "Hamburg · Oraș-land",
+    "whyCorrect": "Hamburg este atât oraș, cât și land cu parlament propriu."
+  },
+  "368": {
+    "summary": "Hamburg · Poziție pe hartă",
+    "whyCorrect": "Caută numărul 3 pe Elba, între Saxonia Inferioară și Schleswig-Holstein."
+  },
+  "369": {
+    "summary": "Hamburg · Șeful guvernului",
+    "whyCorrect": "În Hamburg, șeful guvernului poartă titlul Erster Bürgermeister. Conduce Senatul."
+  },
+  "370": {
+    "summary": "Hamburg · Politica externă",
+    "whyCorrect": "Politica externă ține de federație. Landul Hamburg nu are un post separat de Außensenator."
+  },
+  "371": {
+    "summary": "Mecklenburg-Vorpommern · Stema",
+    "whyCorrect": "În imaginea 3 observă capul de taur și grifonul roșu."
+  },
+  "372": {
+    "summary": "Mecklenburg-Vorpommern · Împărțire administrativă",
+    "whyCorrect": "Din zona Mecklenburgische Seenplatte face parte și Neubrandenburg."
+  },
+  "373": {
+    "summary": "Mecklenburg-Vorpommern · Mandatul parlamentului",
+    "whyCorrect": "Mandatul obișnuit al parlamentului din Mecklenburg-Vorpommern (Landtag) este de 5 ani."
+  },
+  "374": {
+    "summary": "Mecklenburg-Vorpommern · Alegeri locale",
+    "whyCorrect": "La acest scrutin din Mecklenburg-Vorpommern alegătorul trebuie să fi împlinit 16 ani până în ziua votului."
+  },
+  "375": {
+    "summary": "Mecklenburg-Vorpommern · Drapel",
+    "whyCorrect": "Dunga galbenă subțire este între două benzi albe. Sus e albastru, jos roșu."
+  },
+  "376": {
+    "summary": "Mecklenburg-Vorpommern · Educație politică",
+    "whyCorrect": "Centrul de educație politică (Landeszentrale) explică instituțiile și alegerile din Mecklenburg-Vorpommern."
+  },
+  "377": {
+    "summary": "Mecklenburg-Vorpommern · Capitala",
+    "whyCorrect": "Schwerin este sediul parlamentului și al guvernului landului Mecklenburg-Vorpommern."
+  },
+  "378": {
+    "summary": "Mecklenburg-Vorpommern · Poziție pe hartă",
+    "whyCorrect": "Caută numărul 3 în nord-est, la Marea Baltică și granița cu Polonia."
+  },
+  "379": {
+    "summary": "Mecklenburg-Vorpommern · Șeful guvernului",
+    "whyCorrect": "În Mecklenburg-Vorpommern, șeful guvernului poartă titlul Ministerpräsident. Este ales de parlamentul landului."
+  },
+  "380": {
+    "summary": "Mecklenburg-Vorpommern · Politica externă",
+    "whyCorrect": "Politica externă ține de federație. Landul Mecklenburg-Vorpommern nu are un post separat de Außenminister."
+  },
+  "381": {
+    "summary": "Niedersachsen · Stema",
+    "whyCorrect": "În imaginea 3 observă calul alb pe fond roșu."
+  },
+  "382": {
+    "summary": "Niedersachsen · Împărțire administrativă",
+    "whyCorrect": "Din zona Ammerland face parte și Bad Zwischenahn."
+  },
+  "383": {
+    "summary": "Niedersachsen · Mandatul parlamentului",
+    "whyCorrect": "Mandatul obișnuit al parlamentului din Niedersachsen (Landtag) este de 5 ani."
+  },
+  "384": {
+    "summary": "Niedersachsen · Alegeri locale",
+    "whyCorrect": "La acest scrutin din Niedersachsen alegătorul trebuie să fi împlinit 16 ani până în ziua votului."
+  },
+  "385": {
+    "summary": "Niedersachsen · Drapel",
+    "whyCorrect": "Pe drapelul landului Niedersachsen culorile de sus în jos sunt negru, roșu, auriu."
+  },
+  "386": {
+    "summary": "Niedersachsen · Educație politică",
+    "whyCorrect": "Centrul de educație politică (Landeszentrale) explică instituțiile și alegerile din Niedersachsen."
+  },
+  "387": {
+    "summary": "Niedersachsen · Capitala",
+    "whyCorrect": "Hanovra este sediul parlamentului și al guvernului landului Niedersachsen."
+  },
+  "388": {
+    "summary": "Niedersachsen · Poziție pe hartă",
+    "whyCorrect": "Caută numărul 1 în nord-vest, lângă Țările de Jos și Marea Nordului."
+  },
+  "389": {
+    "summary": "Niedersachsen · Șeful guvernului",
+    "whyCorrect": "În Niedersachsen, șeful guvernului poartă titlul Ministerpräsident. Este ales de parlamentul landului."
+  },
+  "390": {
+    "summary": "Niedersachsen · Politica externă",
+    "whyCorrect": "Politica externă ține de federație. Landul Niedersachsen nu are un post separat de Außenminister."
+  },
+  "391": {
+    "summary": "Nordrhein-Westfalen · Stema",
+    "whyCorrect": "În imaginea 2 observă linia ondulată a Rinului, calul alb și trandafirul."
+  },
+  "392": {
+    "summary": "Nordrhein-Westfalen · Împărțire administrativă",
+    "whyCorrect": "Din zona Rhein-Sieg-Kreis face parte și Siegburg."
+  },
+  "393": {
+    "summary": "Nordrhein-Westfalen · Mandatul parlamentului",
+    "whyCorrect": "Mandatul obișnuit al parlamentului din Nordrhein-Westfalen (Landtag) este de 5 ani."
+  },
+  "394": {
+    "summary": "Nordrhein-Westfalen · Alegeri locale",
+    "whyCorrect": "La acest scrutin din Nordrhein-Westfalen alegătorul trebuie să fi împlinit 16 ani până în ziua votului."
+  },
+  "395": {
+    "summary": "Nordrhein-Westfalen · Drapel",
+    "whyCorrect": "Pe drapelul landului Nordrhein-Westfalen culorile de sus în jos sunt verde, alb, roșu."
+  },
+  "396": {
+    "summary": "Nordrhein-Westfalen · Educație politică",
+    "whyCorrect": "Centrul de educație politică (Landeszentrale) explică instituțiile și alegerile din Nordrhein-Westfalen."
+  },
+  "397": {
+    "summary": "Nordrhein-Westfalen · Capitala",
+    "whyCorrect": "Düsseldorf este sediul parlamentului și al guvernului landului Nordrhein-Westfalen."
+  },
+  "398": {
+    "summary": "Nordrhein-Westfalen · Poziție pe hartă",
+    "whyCorrect": "Caută numărul 3 în vest, lângă Belgia și Țările de Jos."
+  },
+  "399": {
+    "summary": "Nordrhein-Westfalen · Șeful guvernului",
+    "whyCorrect": "În Nordrhein-Westfalen, șeful guvernului poartă titlul Ministerpräsident. Este ales de parlamentul landului."
+  },
+  "400": {
+    "summary": "Nordrhein-Westfalen · Politica externă",
+    "whyCorrect": "Politica externă ține de federație. Landul Nordrhein-Westfalen nu are un post separat de Außenminister."
+  },
+  "401": {
+    "summary": "Rheinland-Pfalz · Stema",
+    "whyCorrect": "În imaginea 1 observă crucea roșie, roata argintie și leul auriu."
+  },
+  "402": {
+    "summary": "Rheinland-Pfalz · Împărțire administrativă",
+    "whyCorrect": "Din zona Westerwaldkreis face parte și Montabaur."
+  },
+  "403": {
+    "summary": "Rheinland-Pfalz · Mandatul parlamentului",
+    "whyCorrect": "Mandatul obișnuit al parlamentului din Rheinland-Pfalz (Landtag) este de 5 ani."
+  },
+  "404": {
+    "summary": "Rheinland-Pfalz · Alegeri locale",
+    "whyCorrect": "La acest scrutin din Rheinland-Pfalz alegătorul trebuie să fi împlinit 18 ani până în ziua votului."
+  },
+  "405": {
+    "summary": "Rheinland-Pfalz · Drapel",
+    "whyCorrect": "Pe drapelul landului Rheinland-Pfalz culorile de sus în jos sunt negru, roșu, auriu."
+  },
+  "406": {
+    "summary": "Rheinland-Pfalz · Educație politică",
+    "whyCorrect": "Centrul de educație politică (Landeszentrale) explică instituțiile și alegerile din Rheinland-Pfalz."
+  },
+  "407": {
+    "summary": "Rheinland-Pfalz · Capitala",
+    "whyCorrect": "Mainz este sediul parlamentului și al guvernului landului Rheinland-Pfalz."
+  },
+  "408": {
+    "summary": "Rheinland-Pfalz · Poziție pe hartă",
+    "whyCorrect": "Caută numărul 1 în vest, lângă Luxemburg și Franța."
+  },
+  "409": {
+    "summary": "Rheinland-Pfalz · Șeful guvernului",
+    "whyCorrect": "În Rheinland-Pfalz, șeful guvernului poartă titlul Ministerpräsident. Este ales de parlamentul landului."
+  },
+  "410": {
+    "summary": "Rheinland-Pfalz · Politica externă",
+    "whyCorrect": "Politica externă ține de federație. Landul Rheinland-Pfalz nu are un post separat de Außenminister."
+  },
+  "411": {
+    "summary": "Schleswig-Holstein · Stema",
+    "whyCorrect": "În imaginea 3 observă cei doi lei albaștri și frunza albă de urzică."
+  },
+  "412": {
+    "summary": "Schleswig-Holstein · Împărțire administrativă",
+    "whyCorrect": "Din zona Nordfriesland face parte și Husum."
+  },
+  "413": {
+    "summary": "Schleswig-Holstein · Mandatul parlamentului",
+    "whyCorrect": "Mandatul obișnuit al parlamentului din Schleswig-Holstein (Landtag) este de 5 ani."
+  },
+  "414": {
+    "summary": "Schleswig-Holstein · Alegeri locale",
+    "whyCorrect": "La acest scrutin din Schleswig-Holstein alegătorul trebuie să fi împlinit 16 ani până în ziua votului."
+  },
+  "415": {
+    "summary": "Schleswig-Holstein · Drapel",
+    "whyCorrect": "Pe drapelul landului Schleswig-Holstein culorile de sus în jos sunt albastru, alb, roșu."
+  },
+  "416": {
+    "summary": "Schleswig-Holstein · Educație politică",
+    "whyCorrect": "În acest land materialele sunt publicate de responsabilul pentru educație politică (Landesbeauftragter)."
+  },
+  "417": {
+    "summary": "Schleswig-Holstein · Capitala",
+    "whyCorrect": "Kiel este sediul parlamentului și al guvernului landului Schleswig-Holstein."
+  },
+  "418": {
+    "summary": "Schleswig-Holstein · Poziție pe hartă",
+    "whyCorrect": "Caută numărul 1 în nordul extrem, între două mări, lângă Danemarca."
+  },
+  "419": {
+    "summary": "Schleswig-Holstein · Șeful guvernului",
+    "whyCorrect": "În Schleswig-Holstein, șeful guvernului poartă titlul Ministerpräsident. Este ales de parlamentul landului."
+  },
+  "420": {
+    "summary": "Schleswig-Holstein · Politica externă",
+    "whyCorrect": "Politica externă ține de federație. Landul Schleswig-Holstein nu are un post separat de Außenminister."
+  },
+  "421": {
+    "summary": "Saarland · Stema",
+    "whyCorrect": "În imaginea 4 observă cele patru câmpuri cu doi lei, o cruce și trei acvile."
+  },
+  "422": {
+    "summary": "Saarland · Împărțire administrativă",
+    "whyCorrect": "Din zona Neunkirchen face parte și Ottweiler."
+  },
+  "423": {
+    "summary": "Saarland · Mandatul parlamentului",
+    "whyCorrect": "Mandatul obișnuit al parlamentului din Saarland (Landtag) este de 5 ani."
+  },
+  "424": {
+    "summary": "Saarland · Alegeri locale",
+    "whyCorrect": "La acest scrutin din Saarland alegătorul trebuie să fi împlinit 18 ani până în ziua votului."
+  },
+  "425": {
+    "summary": "Saarland · Drapel",
+    "whyCorrect": "Pe drapelul landului Saarland culorile de sus în jos sunt negru, roșu, auriu."
+  },
+  "426": {
+    "summary": "Saarland · Educație politică",
+    "whyCorrect": "Centrul de educație politică (Landeszentrale) explică instituțiile și alegerile din Saarland."
+  },
+  "427": {
+    "summary": "Saarland · Capitala",
+    "whyCorrect": "Saarbrücken este sediul parlamentului și al guvernului landului Saarland."
+  },
+  "428": {
+    "summary": "Saarland · Poziție pe hartă",
+    "whyCorrect": "Caută numărul 2 în zona mică dintre Franța și Renania-Palatinat."
+  },
+  "429": {
+    "summary": "Saarland · Șeful guvernului",
+    "whyCorrect": "În Saarland, șeful guvernului poartă titlul Ministerpräsident. Este ales de parlamentul landului."
+  },
+  "430": {
+    "summary": "Saarland · Politica externă",
+    "whyCorrect": "Politica externă ține de federație. Landul Saarland nu are un post separat de Außenminister."
+  },
+  "431": {
+    "summary": "Sachsen · Stema",
+    "whyCorrect": "În imaginea 4 observă banda verde oblică peste dungile negre și aurii."
+  },
+  "432": {
+    "summary": "Sachsen · Împărțire administrativă",
+    "whyCorrect": "Din zona Vogtlandkreis face parte și Plauen."
+  },
+  "433": {
+    "summary": "Sachsen · Mandatul parlamentului",
+    "whyCorrect": "Mandatul obișnuit al parlamentului din Sachsen (Landtag) este de 5 ani."
+  },
+  "434": {
+    "summary": "Sachsen · Alegeri locale",
+    "whyCorrect": "La acest scrutin din Sachsen alegătorul trebuie să fi împlinit 18 ani până în ziua votului."
+  },
+  "435": {
+    "summary": "Sachsen · Drapel",
+    "whyCorrect": "Pe drapelul landului Sachsen culorile de sus în jos sunt alb, verde."
+  },
+  "436": {
+    "summary": "Sachsen · Educație politică",
+    "whyCorrect": "Centrul de educație politică (Landeszentrale) explică instituțiile și alegerile din Sachsen."
+  },
+  "437": {
+    "summary": "Sachsen · Capitala",
+    "whyCorrect": "Dresda este sediul parlamentului și al guvernului landului Sachsen."
+  },
+  "438": {
+    "summary": "Sachsen · Poziție pe hartă",
+    "whyCorrect": "Caută numărul 4 în est, lângă Polonia și Cehia."
+  },
+  "439": {
+    "summary": "Sachsen · Șeful guvernului",
+    "whyCorrect": "În Sachsen, șeful guvernului poartă titlul Ministerpräsident. Este ales de parlamentul landului."
+  },
+  "440": {
+    "summary": "Sachsen · Politica externă",
+    "whyCorrect": "Politica externă ține de federație. Landul Sachsen nu are un post separat de Außenminister."
+  },
+  "441": {
+    "summary": "Sachsen-Anhalt · Stema",
+    "whyCorrect": "În imaginea 4 observă ursul negru pe zidul roșu la baza scutului."
+  },
+  "442": {
+    "summary": "Sachsen-Anhalt · Împărțire administrativă",
+    "whyCorrect": "Din zona Börde face parte și Haldensleben."
+  },
+  "443": {
+    "summary": "Sachsen-Anhalt · Mandatul parlamentului",
+    "whyCorrect": "Mandatul obișnuit al parlamentului din Sachsen-Anhalt (Landtag) este de 5 ani."
+  },
+  "444": {
+    "summary": "Sachsen-Anhalt · Alegeri locale",
+    "whyCorrect": "La acest scrutin din Sachsen-Anhalt alegătorul trebuie să fi împlinit 16 ani până în ziua votului."
+  },
+  "445": {
+    "summary": "Sachsen-Anhalt · Drapel",
+    "whyCorrect": "Pe drapelul landului Sachsen-Anhalt culorile de sus în jos sunt galben, negru."
+  },
+  "446": {
+    "summary": "Sachsen-Anhalt · Educație politică",
+    "whyCorrect": "Centrul de educație politică (Landeszentrale) explică instituțiile și alegerile din Sachsen-Anhalt."
+  },
+  "447": {
+    "summary": "Sachsen-Anhalt · Capitala",
+    "whyCorrect": "Magdeburg este sediul parlamentului și al guvernului landului Sachsen-Anhalt."
+  },
+  "448": {
+    "summary": "Sachsen-Anhalt · Poziție pe hartă",
+    "whyCorrect": "Caută numărul 3 în centru, între Saxonia Inferioară și Brandenburg."
+  },
+  "449": {
+    "summary": "Sachsen-Anhalt · Șeful guvernului",
+    "whyCorrect": "În Sachsen-Anhalt, șeful guvernului poartă titlul Ministerpräsident. Este ales de parlamentul landului."
+  },
+  "450": {
+    "summary": "Sachsen-Anhalt · Politica externă",
+    "whyCorrect": "Politica externă ține de federație. Landul Sachsen-Anhalt nu are un post separat de Außenminister."
+  },
+  "451": {
+    "summary": "Thüringen · Stema",
+    "whyCorrect": "În imaginea 4 observă leul dungat înconjurat de opt stele."
+  },
+  "452": {
+    "summary": "Thüringen · Împărțire administrativă",
+    "whyCorrect": "Din zona Wartburgkreis face parte și Eisenach."
+  },
+  "453": {
+    "summary": "Thüringen · Mandatul parlamentului",
+    "whyCorrect": "Mandatul obișnuit al parlamentului din Thüringen (Landtag) este de 5 ani."
+  },
+  "454": {
+    "summary": "Thüringen · Alegeri locale",
+    "whyCorrect": "La acest scrutin din Thüringen alegătorul trebuie să fi împlinit 16 ani până în ziua votului."
+  },
+  "455": {
+    "summary": "Thüringen · Drapel",
+    "whyCorrect": "Pe drapelul landului Thüringen culorile de sus în jos sunt alb, roșu."
+  },
+  "456": {
+    "summary": "Thüringen · Educație politică",
+    "whyCorrect": "Centrul de educație politică (Landeszentrale) explică instituțiile și alegerile din Thüringen."
+  },
+  "457": {
+    "summary": "Thüringen · Capitala",
+    "whyCorrect": "Erfurt este sediul parlamentului și al guvernului landului Thüringen."
+  },
+  "458": {
+    "summary": "Thüringen · Poziție pe hartă",
+    "whyCorrect": "Caută numărul 2 în centru, între Hessa și Saxonia."
+  },
+  "459": {
+    "summary": "Thüringen · Șeful guvernului",
+    "whyCorrect": "În Thüringen, șeful guvernului poartă titlul Ministerpräsident. Este ales de parlamentul landului."
+  },
+  "460": {
+    "summary": "Thüringen · Politica externă",
+    "whyCorrect": "Politica externă ține de federație. Landul Thüringen nu are un post separat de Außenminister."
+  }
+}
