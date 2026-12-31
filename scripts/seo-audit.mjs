@@ -69,6 +69,7 @@ async function walk(directory) {
         const choices = [answer, ...(quiz?.suggestedAnswer ?? [])];
         assertPage(choices.map((choice) => choice?.position).sort().join() === '1,2,3,4', `${url}: quiz should describe each option once`);
         if (!noindex) {
+          assertPage(explanation?.inLanguage === attr(tags(html, 'html')[0], 'lang'), `${url}: explanation language must match the document`);
           assertPage(explanation?.url === `${url}#explanation` && body.includes('id="explanation"') && explanation.text &&
             decode(body).includes(explanation.text), `${url}: answer explanation must match the visible text`);
         }
@@ -219,7 +220,7 @@ for (const route of priorityPaths) {
   }
 }
 
-for (const lang of ['de', 'tr', 'ar', 'fa']) {
+for (const lang of ['de', 'tr', 'ar', 'fa', 'ru', 'ua']) {
   const targets = [`${origin}/${lang}/fragen/`, ...(lang === 'de' ? answerLandings.map((route) => `${origin}/de/${route}/`) : [])];
   for (const url of targets) {
     const page = pages.get(url);
@@ -241,12 +242,12 @@ for (const lang of ['de', 'en', 'tr', 'ar', 'ua', 'ru', 'pl', 'fa', 'ps', 'ro', 
   const home = pages.get(`${origin}/${lang}/`);
   assertPage(home?.anchors.includes(`/${lang}/fragen/#bundeslaender`), `${lang}: general state shortcut must open the state selector`);
 }
-for (const lang of ['en', 'tr', 'ar', 'fa']) {
+for (const lang of ['en', 'tr', 'ar', 'fa', 'ru', 'ua']) {
   const home = pages.get(`${origin}/${lang}/`);
   const section = home?.body.match(/<section\b[^>]*data-home-guides="[^"]+"[^>]*>([\s\S]*?)<\/section>/)?.[1] ?? '';
   const links = tags(section, 'a').map((tag) => attr(tag, 'href')).filter((href) => /\/blog\/[^/#]+\/$/.test(href));
-  const explainer = { ar: 'arabisch', fa: 'persisch-dari' }[lang];
-  const nativeGuides = new Set(blogFiles.filter((file) => file.contentLang === lang).map((file) => `/de/blog/${file.slug}/`));
+  const explainer = { ar: 'arabisch', fa: 'persisch-dari', ru: 'russisch', ua: 'ukrainisch' }[lang];
+  const nativeGuides = new Set(blogFiles.filter((file) => file.contentLang === (lang === 'ua' ? 'uk' : lang)).map((file) => `/de/blog/${file.slug}/`));
   assertPage(links.length > 0 && links.every((href) => explainer ? nativeGuides.has(href) : href.startsWith(`/${lang}/blog/`)), `${lang}: home guide cards must match the reader's language`);
   if (explainer) assertPage(links.includes(`/de/blog/einbuergerungstest-auf-${explainer}-erklaert/`), `${lang}: home must link the native-language test explainer`);
 }
@@ -281,7 +282,10 @@ for (const lang of priorityLanguages) {
 
 const questions = JSON.parse(await readFile('src/data/questions.json', 'utf8'));
 const reference = JSON.parse(await readFile('src/data/questionContent/de.json', 'utf8'));
-for (const lang of ['ar', 'fa']) {
+const shortExplanations = { ar: 'ar', fa: 'fa', ru: 'ru-RU', ua: 'uk-UA' };
+for (const [lang, locale] of Object.entries(shortExplanations)) {
+  const rtl = lang === 'ar' || lang === 'fa';
+  const script = rtl ? /\p{Script=Arabic}/u : /\p{Script=Cyrillic}/u;
   const explanations = JSON.parse(await readFile(`src/data/questionContent/${lang}.json`, 'utf8'));
   assertPage(Object.keys(explanations).length === 460, `${lang}: expected 460 explanations`);
   for (const question of questions) {
@@ -291,18 +295,19 @@ for (const lang of ['ar', 'fa']) {
     const explanation = explanations[id];
     const section = page?.body.match(/<section[^>]*data-question-explanation[^>]*>([\s\S]*?)<\/section>/)?.[1] ?? '';
     assertPage(page && !page.noindex && sitemapUrls.has(url), `${url}: missing indexable explanation page`);
-    assertPage(page?.html.includes(`<html lang="${lang}" dir="rtl"`) && page.body.includes(`data-explanation-language="${lang}"`), `${url}: incorrect language or direction`);
+    assertPage(page?.html.includes(`<html lang="${locale}" dir="${rtl ? 'rtl' : 'ltr'}"`) && page.body.includes(`data-explanation-language="${lang}"`), `${url}: incorrect language or direction`);
     for (const field of ['summary', 'whyCorrect']) {
       const value = explanation?.[field];
-      assertPage(value && /\p{Script=Arabic}/u.test(value) && decode(section).includes(value), `${url}: missing localized ${field}`);
+      assertPage(value && script.test(value) && decode(section).includes(value), `${url}: missing localized ${field}`);
     }
     const options = [1, 2, 3, 4].map((number) => question[`a${number}_${lang}`]?.trim());
     assertPage(options.every(Boolean) && new Set(options).size === 4, `${url}: missing or duplicate answer choices`);
     for (const { url: law } of reference[id].legalBasis) {
       assertPage(decode(section).includes(law), `${url}: missing legal reference ${law}`);
     }
-    const other = lang === 'ar' ? 'fa' : 'ar';
-    assertPage(page?.alternates.some((item) => item.lang === other && item.href === `${origin}/${other}/frage/${id}/`), `${url}: missing ${other} alternate`);
+    for (const [other, hrefLang] of Object.entries(shortExplanations)) {
+      assertPage(page?.alternates.some((item) => item.lang === hrefLang && item.href === `${origin}/${other}/frage/${id}/`), `${url}: missing ${hrefLang} alternate`);
+    }
   }
   const catalogue = pages.get(`${origin}/${lang}/fragen/`);
   assertPage(catalogue?.body.includes('explanation-guide-title') && [93, 193, 274].every((id) =>
@@ -336,7 +341,7 @@ assertPage(/User-agent: OAI-SearchBot\s+Allow: \//.test(robots), 'ChatGPT Search
 assertPage(/User-agent: Google-Extended\s+Allow: \//.test(robots), 'Gemini grounding and model access must be allowed');
 assertPage(robots.includes(`${origin}/sitemap-index.xml`), 'robots.txt sitemap missing');
 assertPage(/User-agent: \*\s+Allow: \/[\s\S]*?Disallow: \/downloads\//.test(robots), 'PDF files must stay out of the index so searchers land on the PDF pages');
-for (const lang of ['de', 'ar', 'tr', 'ua', 'en']) {
+for (const lang of ['de', 'ar', 'tr', 'ua', 'ru', 'en']) {
   const url = `${origin}/${lang}/einbuergerungstest-fragen-pdf/`;
   const page = pages.get(url);
   assertPage(page && !page.noindex, `${url}: PDF page must be indexable`);

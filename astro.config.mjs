@@ -41,7 +41,7 @@ const primaryBlogTopicRoutes = new Set([
 ]);
 // Question ids with an explanation written in each language. Mirrors hasOwnLanguageExplanation in
 // src/data/questionExplanations.ts: other translated question pages are noindex and stay out of the sitemap.
-const explainedQuestionIds = Object.fromEntries(['de', 'en', 'tr', 'ar', 'fa'].map((lang) => {
+const explainedQuestionIds = Object.fromEntries(['de', 'en', 'tr', 'ar', 'fa', 'ru', 'ua'].map((lang) => {
   const content = JSON.parse(readFileSync(new URL(`./src/data/questionContent/${lang}.json`, import.meta.url), 'utf8'));
   return [lang, new Set(Object.keys(content).filter((id) => content[id]))];
 }));

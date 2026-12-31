@@ -2,7 +2,7 @@ import type { SupportedLang } from '../types/language';
 
 export const PDF_ROUTE = 'einbuergerungstest-fragen-pdf';
 /** Keep in sync with PDF_LANGUAGES in scripts/pdf/catalog-core.mjs. */
-export const PDF_LANGUAGES = ['de', 'ar', 'tr', 'ua', 'en'] as const satisfies readonly SupportedLang[];
+export const PDF_LANGUAGES = ['de', 'ar', 'tr', 'ua', 'ru', 'en'] as const satisfies readonly SupportedLang[];
 export type PdfLanguage = (typeof PDF_LANGUAGES)[number];
 
 export function isPdfLanguage(lang: string): lang is PdfLanguage {
@@ -10,6 +10,7 @@ export function isPdfLanguage(lang: string): lang is PdfLanguage {
 }
 
 interface PdfLandingCopy {
+  translationUpdatedOn?: string;
   title: string;
   description: string;
   keywords: string;
@@ -187,7 +188,56 @@ export const pdfLandingContent: Record<PdfLanguage, PdfLandingCopy> = {
     statesTitle: 'Eyalet eyalet sorular PDF olarak',
     statesText: 'Her eyalet için 10 eyalet sorusunu ve doğru cevaplarını tek A4 sayfada toplayan ayrı bir Almanca PDF var.',
   },
+  ru: {
+    translationUpdatedOn: '2026-12-31',
+    title: 'Leben in Deutschland на русском языке — 460 вопросов и ответов в PDF',
+    description: 'Скачайте бесплатно 300 общих вопросов и 160 вопросов о землях Германии. В PDF рядом с немецким текстом дан русский перевод и отмечены верные ответы.',
+    keywords: 'Leben in Deutschland PDF на русском, вопросы и ответы, тест на гражданство Германии, Einbürgerungstest',
+    eyebrow: 'Бесплатный сборник',
+    heading: 'Все вопросы Leben in Deutschland на немецком и русском в PDF',
+    lead: 'Скачайте сборник для подготовки к тестам Leben in Deutschland и Einbürgerungstest. Сначала прочитайте немецкий вопрос, затем проверьте перевод рядом. Правильный ответ отмечен галочкой.',
+    download: 'Скачать PDF',
+    fileMeta: (pages, size) => `Страниц — ${pages} · ${size} МБ · без регистрации`,
+    note: 'Это независимый учебный материал. Официальный каталог BAMF и сам экзамен составлены на немецком языке. Перевод предназначен для подготовки.',
+    facts: [
+      { value: '460', label: 'вопросов в сборнике' },
+      { value: '300 + 10', label: 'вопросов для подготовки' },
+      { value: '33', label: 'вопроса на экзамене' },
+      { value: '17', label: 'верных ответов для гражданства' },
+    ],
+    includesTitle: 'Что входит в сборник',
+    includes: [
+      'Все 300 общих вопросов с переводом на русский язык',
+      'По 10 вопросов для каждой из 16 федеральных земель',
+      'Верные ответы выделены жирным шрифтом и галочкой',
+      'Карты, гербы и другие иллюстрации к вопросам',
+      'Оглавление со ссылками на разделы',
+    ],
+    checkedTitle: 'Как проверены ответы',
+    checked: (checkedOn, stand) => `Все 460 ответов сверены с онлайн-центром тестирования BAMF ${checkedOn}. Немецкий текст соответствует каталогу BAMF от ${stand}.`,
+    sampleTitle: 'Примеры вопросов',
+    sampleText: 'Сравните немецкий текст с переводом. Объяснения ко всем ответам можно прочитать онлайн.',
+    correctLabel: 'Правильный ответ',
+    appTitle: 'Как проверить себя после чтения',
+    appText: 'Попробуйте ответить на 33 вопроса без подсказок. Тест можно пройти в браузере или в приложении. В приложении удобно повторить вопросы, где вы ошиблись.',
+    examCta: 'Пройти пробный тест',
+    catalogCta: 'Все вопросы с объяснениями',
+    faq: [
+      { question: 'Можно скачать PDF бесплатно?', answer: 'Да. Регистрация и адрес электронной почты не нужны.' },
+      { question: 'Это официальный документ BAMF?', answer: 'Нет. Это независимый сборник с переводом. Оригинал на немецком языке доступен на сайте BAMF.' },
+      { question: 'Нужно ли учить все 460 вопросов?', answer: 'Изучите 300 общих вопросов и 10 вопросов о своей земле. Остальные 150 относятся к другим землям.' },
+      { question: 'Можно распечатать сборник?', answer: 'Да. Страницы имеют формат A4, отметки видны и при чёрно-белой печати.' },
+      { question: 'Где можно узнать, почему ответ верный?', answer: 'Откройте онлайн-каталог и выберите нужный вопрос. Под вариантами ответа есть объяснение на русском и ссылка на источник.' },
+    ],
+    catalogueLink: 'Скачать все вопросы и ответы в PDF',
+    bannerTitle: 'Все 460 вопросов и ответов в одном PDF',
+    bannerText: 'Немецкий текст и русский перевод рядом. Правильные ответы отмечены. Можно читать на телефоне или распечатать.',
+    navLabel: 'Вопросы в PDF',
+    statesTitle: 'Отдельные PDF по землям',
+    statesText: 'Для каждой земли есть отдельный лист A4 на немецком языке с десятью вопросами и правильными ответами.',
+  },
   ua: {
+    translationUpdatedOn: '2026-12-31',
     title: 'Leben in Deutschland PDF українською: 300 запитань з відповідями',
     description: '300 загальних запитань і 160 запитань федеральних земель у безкоштовному PDF. Німецький текст і український переклад поруч, відповіді перевірено в центрі тестування BAMF.',
     keywords: 'leben in deutschland pdf українською, тест leben in deutschland pdf, 300 запитань pdf, тест на громадянство німеччини pdf',

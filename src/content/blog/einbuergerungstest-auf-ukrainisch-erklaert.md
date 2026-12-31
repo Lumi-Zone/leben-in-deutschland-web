@@ -3,7 +3,7 @@ title: "Einbürgerungstest auf Ukrainisch 2026: einfach erklärt | просте 
 seoTitle: "Тест на громадянство Німеччини українською | Einbürgerungstest"
 description: "Як проходить тест на громадянство Німеччини та скільки правильних відповідей потрібно? Дізнайтеся, як підготуватися до 33 запитань і вивчити завдання своєї землі."
 pubDate: 2026-05-11
-updatedDate: 2026-10-20
+updatedDate: 2026-12-31
 author: "Redaktion LiD"
 contentLang: uk
 image: "/blog/covers/einbuergerungstest-auf-ukrainisch-erklaert.jpg"
@@ -159,4 +159,6 @@ tags: ["Einbürgerungstest", "Ukrainisch", "Vorbereitung", "BAMF"]
 ## Наступний крок
 Продовжуйте підготовку з матеріалами **[Einbürgerungstest 2026: 33 Fragen einfach erklärt](/de/blog/33-fragen-erklaert/)**, **[Bundesland-Fragen im Einbürgerungstest](/de/blog/bundesland-fragen-erklaert/)** та **[Einbürgerungstest online üben 2026](/de/blog/einbuergerungstest-online-ueben-2026/)**.
 
-Тренуйтеся на [усіх 300 запитаннях тесту з перекладом українською](/ua/fragen/). Чи можна отримати громадянство з тимчасовим захистом (параграф 24) і які ще умови діють, читайте у статті **[Громадянство Німеччини для українців 2026](/de/blog/einbuergerung-voraussetzungen-auf-ukrainisch/)**.
+У [каталозі з поясненнями українською](/ua/fragen/) є 300 загальних запитань і по 10 для кожної землі. Почніть із прикладу про [другий голос на виборах](/ua/frage/93/) і спробуйте пояснити відповідь своїми словами. Для занять без інтернету [завантажте німецько-український PDF](/ua/einbuergerungstest-fragen-pdf/).
+
+Чи можна отримати громадянство з тимчасовим захистом (параграф 24) і які ще умови діють, читайте у статті **[Громадянство Німеччини для українців 2026](/de/blog/einbuergerung-voraussetzungen-auf-ukrainisch/)**.

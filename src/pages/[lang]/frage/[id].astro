@@ -122,7 +122,7 @@ const schema = {
           '@type': 'WebContent',
           url: `${questionUrl}#explanation`,
           text: renderedExplanation.whyCorrect,
-          inLanguage: lang,
+          inLanguage: getSeoLanguageMeta(lang).htmlLang,
           citation: [renderedExplanation.sourceUrl, ...lawLinks.map(({ url }) => url)],
         },
       } : {}),
@@ -270,7 +270,7 @@ const learningResourceSchema = {
           )}
           {lawLinks.length > 0 && (
             <p class="mt-5 text-sm text-slate-600">
-              {lang === 'ar' ? 'السند القانوني' : lang === 'fa' ? 'مبنای قانونی' : deepDiveCopy.legalBasis}{' '}
+              {explanationCopy.legalBasis ?? deepDiveCopy.legalBasis}{' '}
               {lawLinks.map((basis, index) => (
                 <>{index > 0 && ' · '}<a dir="ltr" lang="de" class="text-link inline-block" href={basis.url} rel="noopener noreferrer">{basis.label} ↗</a></>
               ))}

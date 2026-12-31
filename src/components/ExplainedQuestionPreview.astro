@@ -11,8 +11,10 @@ const copy = {
   de: { title: 'Drei Fragen mit Erklärung ausprobieren', intro: 'Lesen Sie die Frage, überlegen Sie zuerst selbst und öffnen Sie dann die Antwort mit Begründung.', answer: 'Antwort und Erklärung anzeigen', practice: 'Diese Frage üben' },
   tr: { title: 'Açıklamalı üç soruyu deneyin', intro: 'Soruyu okuyup önce kendiniz cevaplayın. Ardından doğru cevabı ve gerekçesini açın.', answer: 'Cevabı ve açıklamayı göster', practice: 'Bu soruyla çalış' },
   ar: { title: 'جرّب ثلاثة أسئلة مع الشرح', intro: 'اقرأ السؤال وحاول الإجابة أولًا، ثم افتح الإجابة الصحيحة وشرحها.', answer: 'عرض الإجابة والشرح', practice: 'تدرّب على هذا السؤال' },
+  ru: { title: 'Три вопроса с объяснениями', intro: 'Попробуйте ответить сами. Затем откройте ответ и проверьте свои рассуждения.', answer: 'Показать ответ и объяснение', practice: 'Решить вопрос' },
+  ua: { title: 'Три запитання з поясненнями', intro: 'Спочатку спробуйте відповісти самостійно. Потім відкрийте відповідь і перевірте свої міркування.', answer: 'Показати відповідь і пояснення', practice: 'Відповісти на запитання' },
   fa: { title: 'سه پرسش را همراه با توضیح امتحان کنید', intro: 'پرسش را بخوانید و ابتدا خودتان پاسخ دهید. سپس پاسخ درست و دلیل آن را باز کنید.', answer: 'نمایش پاسخ و توضیح', practice: 'این پرسش را تمرین کنید' },
-}[lang as 'de' | 'tr' | 'ar' | 'fa'];
+}[lang as 'de' | 'tr' | 'ar' | 'fa' | 'ru' | 'ua'];
 const examples = copy ? [1, 19, 20].map((id) => {
   const question = questions.find((item) => item.id === id)!;
   const session = buildQuestionSessionItem(question, lang);

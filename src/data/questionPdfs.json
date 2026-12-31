@@ -1,7 +1,7 @@
 {
   "catalogueStand": "2025-05-07",
   "answersCheckedOn": "2026-11-02",
-  "sourceHash": "1f5af3c76863029631049f224d7f4f815e70975bd95e277e997c64f99952aa5b",
+  "sourceHash": "a76eca44c6599bc5b45133c677c594abdc0bd1031d141f43ee38a58874c4b24c",
   "files": {
     "de": {
       "path": "/downloads/leben-in-deutschland-fragen-und-antworten-de.pdf",
@@ -20,8 +20,13 @@
     },
     "ua": {
       "path": "/downloads/leben-in-deutschland-fragen-und-antworten-ua.pdf",
-      "bytes": 2938142,
+      "bytes": 2940218,
       "pages": 85
+    },
+    "ru": {
+      "path": "/downloads/leben-in-deutschland-fragen-und-antworten-ru.pdf",
+      "bytes": 2942037,
+      "pages": 86
     },
     "en": {
       "path": "/downloads/leben-in-deutschland-fragen-und-antworten-en.pdf",

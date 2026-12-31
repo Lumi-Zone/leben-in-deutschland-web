@@ -27,7 +27,24 @@ const generalQuestions = questions.filter((question) => question.area_code !== '
 const groups = Array.from({ length: Math.ceil(generalQuestions.length / 50) }, (_, index) => generalQuestions.slice(index * 50, (index + 1) * 50));
 const url = new URL(getPath(`${lang}/fragen/`), Astro.site).href;
 const testGuide = getSeoLandingContent('einbuergerungstest-online', lang).copy;
+const guideArrow = lang === 'ar' || lang === 'fa' ? '←' : '→';
 const explanationGuide = {
+  ru: {
+    title: 'Почему ответ правильный?',
+    description: 'К каждому из 300 общих вопросов и 160 вопросов о землях есть объяснение на русском языке. Выберите свою землю и разберите её 10 вопросов вместе с немецким текстом.',
+    start: 'Начать с первого вопроса',
+    example: 'На что влияет второй голос на выборах?',
+    history: 'Как Берлинская стена разделила город?',
+    daily: 'Что защищает тайна переписки?',
+  },
+  ua: {
+    title: 'Чому відповідь правильна?',
+    description: 'До кожного з 300 загальних запитань і 160 запитань про землі є пояснення українською. Виберіть свою землю й опрацюйте її 10 запитань разом із німецьким текстом.',
+    start: 'Почати з першого запитання',
+    example: 'На що впливає другий голос на виборах?',
+    history: 'Як Берлінський мур розділив місто?',
+    daily: 'Що захищає таємниця листування?',
+  },
   ar: {
     title: 'افهم الإجابات مع شرح بالعربية',
     description: 'لكل سؤال من الأسئلة العامة الـ300 وأسئلة الولايات الـ160 شرح بالعربية. اختر ولايتك وراجع أسئلتها العشرة مع النص الألماني.',
@@ -44,7 +61,7 @@ const explanationGuide = {
     history: 'دیوار برلین و تقسیم شهر',
     daily: 'محرمانگی نامه‌ها چیست؟',
   },
-}[lang as 'ar' | 'fa'];
+}[lang as 'ar' | 'fa' | 'ru' | 'ua'];
 const schema = {
   '@context': 'https://schema.org', '@type': 'CollectionPage',
   '@id': `${url}#collection`, url, name: copy.catalog, description: copy.description,
@@ -82,10 +99,10 @@ const schema = {
         <h2 id="explanation-guide-title" class="text-lg font-bold">{explanationGuide.title}</h2>
         <p class="mt-3 leading-relaxed">{explanationGuide.description}</p>
         <div class="mt-4 flex flex-wrap gap-4">
-          <a class="text-link" href={getPath(`${lang}/frage/1/`)}>{explanationGuide.start} ←</a>
-          <a class="text-link" href={getPath(`${lang}/frage/93/`)}>{explanationGuide.example} ←</a>
-          <a class="text-link" href={getPath(`${lang}/frage/193/`)}>{explanationGuide.history} ←</a>
-          <a class="text-link" href={getPath(`${lang}/frage/274/`)}>{explanationGuide.daily} ←</a>
+          <a class="text-link" href={getPath(`${lang}/frage/1/`)}>{explanationGuide.start} {guideArrow}</a>
+          <a class="text-link" href={getPath(`${lang}/frage/93/`)}>{explanationGuide.example} {guideArrow}</a>
+          <a class="text-link" href={getPath(`${lang}/frage/193/`)}>{explanationGuide.history} {guideArrow}</a>
+          <a class="text-link" href={getPath(`${lang}/frage/274/`)}>{explanationGuide.daily} {guideArrow}</a>
         </div>
       </section>}
       <ExplainedQuestionPreview lang={lang} />

@@ -3,7 +3,7 @@ title: "Einbürgerungstest auf Russisch 2026: einfach erklärt | простое 
 seoTitle: "Тест на гражданство Германии на русском | Einbürgerungstest"
 description: "Как проходит тест на гражданство Германии и сколько правильных ответов нужно? Разбираем 33 вопроса, лимит в 60 минут и подготовку по своей федеральной земле."
 pubDate: 2026-05-11
-updatedDate: 2026-10-20
+updatedDate: 2026-12-31
 author: "Redaktion LiD"
 contentLang: ru
 image: "/blog/covers/einbuergerungstest-auf-russisch-erklaert.jpg"
@@ -159,4 +159,6 @@ tags: ["Einbürgerungstest", "Russisch", "Vorbereitung", "BAMF"]
 ## Следующий шаг
 Продолжите подготовку с материалами **[Einbürgerungstest 2026: 33 Fragen einfach erklärt](/de/blog/33-fragen-erklaert/)**, **[Bundesland-Fragen im Einbürgerungstest](/de/blog/bundesland-fragen-erklaert/)** и **[Einbürgerungstest online üben 2026](/de/blog/einbuergerungstest-online-ueben-2026/)**.
 
-Тренируйтесь на [всех 300 вопросах теста Leben in Deutschland на русском](/ru/fragen/). Остальные условия гражданства — срок проживания, язык, двойное гражданство и отличие от ПМЖ — описаны в статье **[Гражданство Германии 2026: условия](/de/blog/einbuergerung-voraussetzungen-auf-russisch/)**.
+В [каталоге с объяснениями на русском](/ru/fragen/) есть 300 общих вопросов и по 10 для каждой земли. Начните с примера о [втором голосе на выборах](/ru/frage/93/) и попробуйте объяснить ответ своими словами. Для занятий без интернета [скачайте немецко-русский PDF](/ru/einbuergerungstest-fragen-pdf/).
+
+Остальные условия гражданства — срок проживания, язык, двойное гражданство и отличие от ПМЖ — описаны в статье **[Гражданство Германии 2026: условия](/de/blog/einbuergerung-voraussetzungen-auf-russisch/)**.

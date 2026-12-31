@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 // Pure catalogue logic, shared by the generator and the postbuild test. CI runs
 // Node 20, so nothing here may import TypeScript from src/.
 
-export const PDF_LANGUAGES = ['de', 'ar', 'tr', 'ua', 'en'];
+export const PDF_LANGUAGES = ['de', 'ar', 'tr', 'ua', 'ru', 'en'];
 const TRANSLATED_LANGUAGES = PDF_LANGUAGES.filter((lang) => lang !== 'de');
 const RTL_LANGUAGES = new Set(['ar']);
 /** The site routes Ukrainian under /ua/, but the language tag is `uk`. */
@@ -25,6 +25,7 @@ const IMAGE_LABEL = /^(Bild|Nummer|Stimmzettel) (\d)$/;
 const IMAGE_LABELS = {
   ar: { Bild: 'الصورة', Nummer: 'الرقم', Stimmzettel: 'ورقة الاقتراع' },
   tr: { Bild: 'Resim', Nummer: 'Numara', Stimmzettel: 'Oy pusulası' },
+  ru: { Bild: 'Изображение', Nummer: 'Номер', Stimmzettel: 'Бюллетень' },
   ua: { Bild: 'Зображення', Nummer: 'Номер', Stimmzettel: 'Бюлетень' },
   en: { Bild: 'Image', Nummer: 'Number', Stimmzettel: 'Ballot' },
 };
@@ -178,6 +179,33 @@ export const pdfCopy = {
     creditQuestion: (entry) => `Soru ${entry.number}`,
     footer: (stand) => `Leben in Deutschland · Katalog ${stand} · ${SITE_HOST}`,
   },
+  ru: {
+    title: 'Leben in Deutschland и тест на гражданство Германии. Вопросы и ответы на русском языке',
+    eyebrow: 'Leben in Deutschland · Einbürgerungstest · Тест на гражданство',
+    heading: 'Все 460 вопросов с правильными ответами',
+    intro: '300 общих вопросов и по 10 вопросов для каждой из 16 федеральных земель. Рядом с немецким текстом дан русский перевод. Правильный ответ выделен жирным шрифтом и отмечен галочкой.',
+    examTitle: 'Как проходит тест',
+    examFacts: ['33 вопроса, из них 30 общих и 3 о вашей земле', 'Время на выполнение — 60 минут', 'Для гражданства нужно не менее 17 правильных ответов', 'Экзамен проходит на немецком языке. Читайте и немецкий текст.'],
+    studyTitle: 'Как заниматься по этому сборнику',
+    studySteps: ['Изучите 300 общих вопросов.', 'Найдите свою землю и разберите её 10 вопросов.', 'Пройдите пробный тест из 33 вопросов.'],
+    appTitle: 'Практика на телефоне',
+    appText: 'Наведите камеру на код, чтобы открыть приложение. Пройдите пробный экзамен и повторите вопросы, в которых ошиблись.',
+    breakTitle: 'Общие вопросы позади',
+    breakText: 'Попробуйте ответить на 33 вопроса без подсказок. Так вы узнаете, какие темы стоит повторить.',
+    endTitle: 'Готовы к экзамену?',
+    endText: 'Проверьте себя в приложении и разберите ошибки после пробного экзамена.',
+    source: (stand, checked) => `Вопросы из каталога BAMF от ${stand}. Ответы сверены с онлайн-центром тестирования BAMF ${checked}.`,
+    independence: 'Независимый учебный материал. Перевод помогает подготовиться к тесту. Официальный текст опубликован в немецком каталоге BAMF.',
+    latest: 'Актуальная версия',
+    generalHeading: (from, to) => `Общие вопросы ${from}–${to}`,
+    statesHeading: 'Вопросы о федеральных землях',
+    statesIntro: 'На экзамене будут 3 из 10 вопросов о вашей земле. Выберите свою землю.',
+    stateHeading: (state, localNames) => `${localNames[state]} (${state})`,
+    contents: 'Содержание',
+    credits: 'Источники изображений',
+    creditQuestion: (entry) => `Вопрос ${entry.number}`,
+    footer: (stand) => `Leben in Deutschland · Каталог ${stand} · ${SITE_HOST}`,
+  },
   ua: {
     title: 'Тест Leben in Deutschland і тест на громадянство: усі запитання та відповіді',
     eyebrow: 'Leben in Deutschland · Einbürgerungstest · Тест на громадянство',
@@ -307,7 +335,7 @@ a { color: #1f5f47; }
 .promo a { font-size: 9pt; font-weight: 700; direction: ltr; unicode-bidi: isolate; }
 .contents { margin-top: 6mm; }
 .contents h2 { font-size: 11.5pt; margin-bottom: 2mm; }
-.contents ol { columns: ${lang === 'ar' || lang === 'ua' ? 2 : 3}; column-gap: 5mm; list-style: none; }
+.contents ol { columns: ${lang === 'ar' || lang === 'ua' || lang === 'ru' ? 2 : 3}; column-gap: 5mm; list-style: none; }
 .contents li { font-size: 8.4pt; padding: .5mm 0; break-inside: avoid; }
 .contents a { text-decoration: none; }
 .legal { margin-top: 6mm; font-size: 8pt; line-height: 1.45; color: #4a5c55; }

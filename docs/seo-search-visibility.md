@@ -2,6 +2,13 @@
 
 Bu değişiklikler mevcut Astro / GitHub Pages yayını içindir. Yeni alan adına veya farklı bir hosting hizmetine taşımayın; canonical adresler `https://lid-einbuergerung.de` üzerinde kalır.
 
+## 31 Aralık 2026 Rusça ve Ukraynaca soru açıklamaları
+
+- [Rusça katalog](https://lid-einbuergerung.de/ru/fragen/) ve [Ukraynaca katalog](https://lid-einbuergerung.de/ua/fragen/) 300 genel ve 160 eyalet sorusunu açıklıyor. İki dilde de 179 açıklama, BAMF kaynağının yanında ilgili mevzuata bağlantı veriyor.
+- Ukraynaca için sayfa yolu `/ua/`, HTML ve yapılandırılmış veri dili `uk-UA`. Rusça için karşılıkları `/ru/` ve `ru-RU`. Yeni 920 soru sayfasıyla site haritasında yedi dilde 3.220 soru adresi var.
+- Rusça PDF ve indirme sayfası eklendi. Ukraynaca PDF yenilendi. Çeviri güncelleme tarihi ile Almanca cevap anahtarının kontrol tarihi ayrı tutuluyor.
+- Yayın sonrası Search Console’da `/(ru|ua)/frage/[0-9]+/$` filtresiyle gösterim ve tıklamaları, Umami’de aynı sayfalara gelen ChatGPT yönlendirmelerini dil bazında izleyin.
+
 ## 24 Aralık 2026: yapay zekâ asistanlarının siteyi önermesi
 
 Yayın öncesi ölçüm, tek web arama aracıyla 5 sorgu (sonuçlar aramadan aramaya değişebilir):

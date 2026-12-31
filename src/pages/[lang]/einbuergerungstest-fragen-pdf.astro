@@ -10,6 +10,7 @@ import { GERMAN_STATES, getStateDisplayName } from '../../data/germanStates';
 import { PDF_LANGUAGES, PDF_ROUTE, pdfLandingContent, type PdfLanguage } from '../../data/pdfLandingContent';
 import { BAMF_QUESTION_CATALOG, BAMF_TEST_SOURCE } from '../../data/seoLandingContent';
 import { buildStoreUrls } from '../../utils/appLinks';
+import { getSeoLanguageMeta } from '../../utils/seo';
 import { getPath } from '../../utils/navigation';
 import { getLocalizedQuestionText, parseCorrectIndex } from '../../utils/questions';
 
@@ -19,6 +20,7 @@ export function getStaticPaths() {
 const { lang } = Astro.props as { lang: PdfLanguage };
 const copy = pdfLandingContent[lang];
 const file = questionPdfs.files[lang];
+const contentLanguage = getSeoLanguageMeta(lang).htmlLang;
 const siteUrl = Astro.site || 'https://lid-einbuergerung.de';
 const canonicalPath = getPath(`${lang}/${PDF_ROUTE}/`);
 const pageUrl = new URL(canonicalPath, siteUrl).href;
@@ -40,13 +42,14 @@ const stateFiles = GERMAN_STATES.map((state) => ({
   label: `${getStateDisplayName(state, lang)}${lang === 'de' && state.shortName ? ` (${state.shortName})` : ''}`,
   file: statePdfs.files[state.slug as keyof typeof statePdfs.files].path,
 }));
-// The page now also carries the state PDFs, so the newer of the two dates applies.
-const dateModified = [questionPdfs.answersCheckedOn, statePdfs.createdOn].sort().at(-1);
+// A translation update does not change the date the answer key was checked.
+const catalogModified = [copy.translationUpdatedOn ?? '', questionPdfs.answersCheckedOn].sort().at(-1)!;
+const dateModified = [catalogModified, statePdfs.createdOn].sort().at(-1);
 const schema = {
   '@context': 'https://schema.org',
   '@graph': [
-    { '@type': 'WebPage', '@id': `${pageUrl}#webpage`, name: copy.title, description: copy.description, url: pageUrl, inLanguage: lang, dateModified, citation: [BAMF_TEST_SOURCE, BAMF_QUESTION_CATALOG] },
-    { '@type': 'LearningResource', '@id': `${pageUrl}#pdf`, name: copy.heading, description: copy.description, url: pageUrl, inLanguage: lang === 'de' ? 'de' : [lang, 'de'], learningResourceType: 'Study guide', educationalLevel: 'adult education', isAccessibleForFree: true, dateModified: questionPdfs.answersCheckedOn, encoding: { '@type': 'MediaObject', contentUrl: fileUrl, encodingFormat: 'application/pdf', contentSize: `${size} MB` } },
+    { '@type': 'WebPage', '@id': `${pageUrl}#webpage`, name: copy.title, description: copy.description, url: pageUrl, inLanguage: contentLanguage, dateModified, citation: [BAMF_TEST_SOURCE, BAMF_QUESTION_CATALOG] },
+    { '@type': 'LearningResource', '@id': `${pageUrl}#pdf`, name: copy.heading, description: copy.description, url: pageUrl, inLanguage: lang === 'de' ? 'de' : [contentLanguage, 'de'], learningResourceType: 'Study guide', educationalLevel: 'adult education', isAccessibleForFree: true, dateModified: catalogModified, encoding: { '@type': 'MediaObject', contentUrl: fileUrl, encodingFormat: 'application/pdf', contentSize: `${size} MB` } },
     { '@type': 'FAQPage', '@id': `${pageUrl}#faq`, mainEntity: copy.faq.map((item) => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) },
     { '@type': 'BreadcrumbList', '@id': `${pageUrl}#breadcrumb`, itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Leben in Deutschland', item: new URL(getPath(`${lang}/`), siteUrl).href },

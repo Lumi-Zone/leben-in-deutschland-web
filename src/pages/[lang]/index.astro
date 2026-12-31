@@ -53,9 +53,11 @@ const blogPosts = await getCollection('blog');
 const blogLanguage = getBlogLanguages(blogPosts).includes(lang) ? lang : 'de';
 const explainerLanguage = lang === 'ua' ? 'uk' : lang;
 const nativeGuideCopy = {
+    ru: { title: 'Тест на гражданство Германии на русском языке', description: 'Как устроен экзамен, какие немецкие слова стоит запомнить и где найти вопросы с объяснениями.' },
+    ua: { title: 'Тест на громадянство Німеччини українською', description: 'Як проходить іспит, які німецькі слова варто запам’ятати й де знайти запитання з поясненнями.' },
     ar: { title: 'الامتحان السياسي (اختبار التجنيس): دليل مبسّط بالعربية', description: 'تعرّف على شكل الاختبار وطريقة الاستعداد له، ثم تدرّب على الأسئلة بالألمانية مع ترجمة مساعدة.' },
     fa: { title: 'راهنمای ساده آزمون تابعیت به فارسی و دری', description: 'با ساختار آزمون و روش آمادگی آشنا شوید، سپس پرسش‌های آلمانی را با ترجمه کمکی تمرین کنید.' },
-}[lang as 'ar' | 'fa'];
+}[lang as 'ar' | 'fa' | 'ru' | 'ua'];
 const nativeExplainers = blogPosts.filter((post) => post.data.contentLang === explainerLanguage);
 /** The short card copy describes the test explainer; other native-language guides keep their own titles. */
 const isNativeTestExplainer = (post: (typeof blogPosts)[number]) => post.slug.startsWith('einbuergerungstest-auf-');
